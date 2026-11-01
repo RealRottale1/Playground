@@ -91,7 +91,7 @@ public class Main {
             int emptyX = -1;
             int xCounter = 0;
             for (int i = 0; i < 3; i++) {
-                int useIndex = (h == 0) ? (2 - 1) : i;
+                int useIndex = (h == 0) ? (2 - i) : i;
                 if (gameBoard[i][useIndex] == Character) {
                     xCounter += 1;
                 } else if (gameBoard[i][useIndex] == '_') {
