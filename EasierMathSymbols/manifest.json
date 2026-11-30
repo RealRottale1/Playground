@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Converts input into math symbols.",
   "action": {
-    "default_popup": "popup.html",
+    "js": ["popup.js"],
     "default_icon": {
       "48": "icon48.png",
       "128": "icon128.png"
