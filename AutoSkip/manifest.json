@@ -5,8 +5,8 @@
   "content_scripts": [
     {
       "matches": ["*://*.youtube.com/*"],
-      "js": ["skip.js"],
-      "run_at": "document-idle"
+      "js": ["content.js"],
+      "run_at": "document_idle"
     }
   ]
 }

@@ -1,13 +1,11 @@
 const apiKeyInput = document.getElementById("apiKey");
 const saveKeyBtn = document.getElementById("saveKeyBtn");
 const startBtn = document.getElementById("startBtn");
-const statusEl = document.getElementById("status");
 
 let isToggling = false;
 
 function updateToggleUI(isActive) {
-  startBtn.textContent = isActive ? "Disable Auto-Reply Buttons" : "Enable Auto-Reply Buttons";
-  statusEl.textContent = isActive ? "Active on Instagram DMs." : "Paused.";
+  startBtn.textContent = isActive ? "Deactivate" : "Activate";
 }
 
 async function initPopup() {
@@ -28,7 +26,6 @@ async function initPopup() {
 saveKeyBtn.addEventListener("click", async () => {
   const key = apiKeyInput.value.trim();
   await chrome.storage.local.set({ geminiApiKey: key });
-  statusEl.textContent = key ? "API key saved." : "API key cleared.";
 });
 
 startBtn.addEventListener("click", async () => {
