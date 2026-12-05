@@ -1,7 +1,16 @@
 {
   "manifest_version": 3,
   "name": "Auto Skip",
-  "version": "1.0",
+  "version": "2.0",
+  "description": "Automatically clicks the Skip Ad button on YouTube.",
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": ["debugger"],
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
     {
       "matches": ["*://*.youtube.com/*"],

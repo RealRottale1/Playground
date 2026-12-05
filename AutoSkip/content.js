@@ -1,65 +1,61 @@
+// Finds a visible YouTube "Skip" button and asks the background worker to
+// click it with a trusted (real) mouse event via the debugger API.
+
 const SKIP_SELECTORS = [
   '.ytp-skip-ad-button',
   '.ytp-ad-skip-button-modern',
-  '.ytp-ad-skip-button'
+  '.ytp-ad-skip-button',
+  '.ytp-ad-skip-button-container button'
 ].join(', ');
 
-function isActuallyVisible(el) {
-  const rect = el.getBoundingClientRect();
-  if (rect.width === 0 || rect.height === 0) return false;
+let busy = false;
 
-  const style = window.getComputedStyle(el);
-  return (
-    style.display !== 'none' &&
-    style.visibility !== 'hidden' &&
-    style.opacity !== '0' &&
-    style.pointerEvents !== 'none'
-  );
-}
+function findSkipButton() {
+  for (const btn of document.querySelectorAll(SKIP_SELECTORS)) {
+    const rect = btn.getBoundingClientRect();
+    if (rect.width === 0 || rect.height === 0) continue;
 
-function simulateRealClick(el) {
-  const rect = el.getBoundingClientRect();
-  const clientX = rect.left + rect.width / 2;
-  const clientY = rect.top + rect.height / 2;
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    if (x < 0 || y < 0 || x > window.innerWidth || y > window.innerHeight) continue;
 
-  const baseOptions = {
-    bubbles: true,
-    cancelable: true,
-    view: window,
-    clientX,
-    clientY,
-    button: 0
-  };
+    const style = getComputedStyle(btn);
+    if (style.visibility === 'hidden' || parseFloat(style.opacity) < 0.5) continue;
 
-  el.dispatchEvent(new PointerEvent('pointerdown', { ...baseOptions, pointerId: 1, isPrimary: true, buttons: 1 }));
-  el.dispatchEvent(new MouseEvent('mousedown', { ...baseOptions, buttons: 1 }));
-  el.dispatchEvent(new PointerEvent('pointerup', { ...baseOptions, pointerId: 1, isPrimary: true, buttons: 0 }));
-  el.dispatchEvent(new MouseEvent('mouseup', { ...baseOptions, buttons: 0 }));
-  el.dispatchEvent(new MouseEvent('click', { ...baseOptions, buttons: 0 }));
-}
+    // Make sure nothing is covering the button at the point we will click.
+    const topEl = document.elementFromPoint(x, y);
+    if (!topEl || !(btn === topEl || btn.contains(topEl) || topEl.contains(btn))) continue;
 
-let lastClickTime = 0;
-
-function tryClickSkip() {
-  if (!document.querySelector('.html5-video-player.ad-showing')) return;
-  if (Date.now() - lastClickTime < 500) return;
-
-  const buttons = document.querySelectorAll(SKIP_SELECTORS);
-  for (const btn of buttons) {
-    if (isActuallyVisible(btn)) {
-      lastClickTime = Date.now();
-      simulateRealClick(btn);
-      console.log('Skipped ad:', btn);
-      break;
-    }
+    return { x, y };
   }
+  return null;
 }
 
-const observer = new MutationObserver(tryClickSkip);
+function check() {
+  if (busy) return;
+  if (!document.querySelector('.html5-video-player.ad-showing')) return;
 
-observer.observe(document.body, {
+  const point = findSkipButton();
+  if (!point) return;
+
+  busy = true;
+  chrome.runtime.sendMessage({ type: 'click', x: point.x, y: point.y }, (res) => {
+    if (chrome.runtime.lastError || !res?.ok) {
+      console.warn('[AutoSkip] click failed:', chrome.runtime.lastError?.message || res?.error);
+    } else {
+      console.log('[AutoSkip] skipped ad');
+    }
+    // Short cooldown so we don't spam clicks while the ad UI tears down.
+    setTimeout(() => { busy = false; }, 1000);
+  });
+}
+
+new MutationObserver(check).observe(document.documentElement, {
   childList: true,
   subtree: true,
   attributes: true,
-  attributeFilter: ['style', 'class']
+  attributeFilter: ['class', 'style']
 });
+
+// Fallback in case the button becomes visible via a CSS transition only.
+setInterval(check, 500);
