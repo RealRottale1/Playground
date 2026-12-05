@@ -7,6 +7,13 @@
     "48": "icon48.png",
     "128": "icon128.png"
   },
+  "action": {
+    "default_title": "Auto Skip",
+    "default_icon": {
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
   "permissions": ["debugger"],
   "background": {
     "service_worker": "background.js"
