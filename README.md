@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛝 Playground
+# 🧩 Playground 📦
 
 **A multi-language collection of games, algorithms, browser extensions, simulations, and experiments.**
 
@@ -15,8 +15,6 @@ This is where I build most (if not all) of my projects. Most projects stay here,
 ![Verilog](https://img.shields.io/badge/Verilog-6A1B9A?style=for-the-badge)
 ![RISC-V](https://img.shields.io/badge/RISC--V_Assembly-283272?style=for-the-badge&logo=riscv&logoColor=white)
 
-*Enjoy the code!*
-
 </div>
 
 ---
@@ -27,8 +25,6 @@ This is where I build most (if not all) of my projects. Most projects stay here,
 - [Featured Projects](#-featured-projects)
   - [Recursion Tree Simulator](#-recursion-tree-simulator)
   - [Red Battle Overrun](#-red-battle-overrun)
-  - [Minecraft Match Game](#-minecraft-match-game)
-  - [Derivative Calculator](#-derivative-calculator)
   - [Lyrinth Lore](#-lyrinth-lore)
 - [Browser Extensions](#-browser-extensions)
   - [Auto Skip](#-auto-skip)
@@ -45,7 +41,6 @@ This is where I build most (if not all) of my projects. Most projects stay here,
   - [Swift Creations](#-swift-creations)
 - [Data Structures & Algorithms](#-data-structures--algorithms)
   - [UNC Charlotte Prep](#-unc-charlotte-prep)
-- [Miscellaneous](#-miscellaneous)
 - [Getting Started](#-getting-started)
 - [Repository Structure](#-repository-structure)
 
@@ -58,7 +53,7 @@ This is where I build most (if not all) of my projects. Most projects stay here,
 | 🎮 **Games** | Blario Cart, Chess, Battleship, 2048, Minesweeper, Sudoku, Four in a Row, Tic-Tac-Toe (×5 languages), Hangman, Snake, Red Battle Overrun |
 | 🧠 **Algorithms** | A\*, BFS, DFS, Dijkstra, Kruskal, Knapsack, LCS, LRU cache, sorting suites, tries, permutations |
 | 🧪 **Simulations** | Recursion Tree Simulator, Conway's Game of Life (classic + "War" edition), falling-sand physics, DVD logo, bubbles |
-| 🧮 **Math & Science** | Symbolic derivative calculator, expression evaluators, chemical equation balancers (C++ / JS / Swift), base converter, Roman numerals |
+| 🧮 **Math & Science** | Expression evaluators, chemical equation balancers (C++ / JS / Swift), base converter, Roman numerals |
 | 🧩 **Browser Extensions** | Auto Skip, Easier Math Symbols, Enable Copy & Paste, IG Reel Auto-Reply Assistant |
 | 🔌 **Hardware** | Verilog FSMs: UART transmitter, traffic light, microwave, digital safe, vending machine |
 | 📜 **Worldbuilding** | Lyrinth lore bible, world map, and a C word-analysis tool |
@@ -100,54 +95,11 @@ A standalone game distributed as a Windows installer (`RedBattleOverrun_Installe
 
 ---
 
-### ⛏️ Minecraft Match Game
-
-> `minecraftMatchGame/` · C++17 · [nlohmann/json](https://github.com/nlohmann/json)
-
-The data backbone for a recipe-matching puzzle game. `recipeConnector.c++` loads every crafting recipe from `mc_recipes.json` and builds a **similarity graph**: two recipes are linked when they are the same type and are one step apart.
-
-**How recipes are connected**
-
-1. **Recipe type bucketing.** Crafting (`0`), uncrafting (`1`), and furnace (`2`) recipes are never mixed.
-2. **Ingredient set diff.** The recipes' distinct ingredients differ by at most one item. This is a linear-time comparison of sorted ID arrays.
-3. **Grid diff.** The 3×3 crafting grids differ in at most one slot.
-4. **Single-item guard.** One-slot recipes only connect when one directly chains into the other (e.g. `wood_log → wood_planks → wood_button`), so that every single-item recipe doesn't connect to every other.
-
-The result is written to `mc_connections.txt` as deduplicated `itemA itemB type` lines.
-
-| File | Purpose |
-| --- | --- |
-| `mc_recipes.json` | Recipe dataset: name, output amount, craft type, 3×3 shape, ingredients |
-| `recipeConnector.c++` | Parser and graph builder. Item names are interned to `uint16_t` IDs for fast comparisons |
-| `mc_connections.txt` | Generated output (~270 connections) |
-
-▶️ **Build:** requires `nlohmann/json`. The entry point is `recipeConnector()`, so call it from a `main()` and compile with `-std=c++17`.
-
----
-
-### 📐 Derivative Calculator
-
-> `derivativeCalculator/` · C++
-
-A work-in-progress **symbolic math engine** for parsing, simplifying, and differentiating expressions. It went through several iterations, and each file is a self-contained experiment with its own `main()`:
-
-| File | Approach |
-| --- | --- |
-| `main.cpp` | Exact `Fraction` arithmetic with string parsing |
-| `math.cpp` | Token "nugget" representation with references for nested expressions |
-| `algebra.cpp` | Polymorphic expression tree (`Constant`, `Add`, `Multiply`, `Power`, `Root`, `Variable`) using `std::unique_ptr` and recursive `simplify()` |
-| `testing.cpp` | Prototype of the block/value tree |
-| `scrap.cpp` | Snippets (power, root, multiply simplification). Not a standalone program |
-
-▶️ **Build:** `g++ -std=c++17 algebra.cpp -o algebra && ./algebra`
-
----
-
 ### 📜 Lyrinth Lore
 
 > `Lyrinth_Lore/` · Worldbuilding · C
 
-An original fantasy world. It covers the creation myth, spirits, races (such as the *amorians*), and history of the planet **Lyrinth**.
+An original piece of world-building stemming back to when I was in 5th grade. It covers the creation myth, spirits, races, and history of the planet **Lyrinth**.
 
 | File | Description |
 | --- | --- |
@@ -172,13 +124,13 @@ All extensions are **Chrome Manifest V3**. To install one:
 
 > `AutoSkip/` · v2.0
 
-Automatically clicks YouTube's **Skip Ad** button. A content script finds a visible, unobstructed skip button and sends its coordinates to the background service worker. The worker then performs a *trusted* mouse click through the Chrome DevTools Protocol (`chrome.debugger` → `Input.dispatchMouseEvent`), which YouTube accepts as a real click.
+I made a very simple plugin while at college because I got tired of having to pull my phone out while walking in order to skip YouTube ads (I swear they only give me ads when I don't have my phone in my hand).
 
 ### ➗ Easier Math Symbols
 
 > `EasierMathSymbols/` · v1.0
 
-Adds typed shortcuts to MathQuill-based math editors. Typing `sqrt`, `root`, `inf`, `pi`, or `theta` erases the typed text and clicks the matching symbol button.
+I made for my Calculus 2 class so I did not have to open the symbols tab and find the symbol I was looking for every time. Typing `sqrt`, `root`, `inf`, `pi`, or `theta` erases the typed text and clicks the matching symbol button.
 
 ### 📋 Enable Copy & Paste
 
@@ -190,7 +142,7 @@ Restores copy and paste on sites that block it. It stops the page's `copy`/`past
 
 > `VeryHumanRepliesPlugin/` · v1.0 · Google Gemini API
 
-Adds an **auto-reply button** to Reels shared in Instagram DMs. When clicked, it:
+Adds an **auto-reply button** to Reels shared in Instagram DMs so you don't have to watch all 20+ reels your friends send you. When clicked, it:
 
 1. Hearts the Reel
 2. Opens the Reel and collects its top comments
@@ -230,13 +182,12 @@ Digital logic modules, mostly clocked **finite state machines** with synchronous
 
 | Project | Type | Description |
 | --- | --- | --- |
-| **CartRacer** *(Blario Cart)* | 🎮 Canvas game | Top-down kart racer with acceleration, drifting, boosters, oil slicks, ice, fire, bouncers, and tire walls. **Controls:** `W`/`S` accelerate/reverse, `A`/`D` steer, `Shift` drift |
 | **Bubbles** | ✨ Canvas animation | Randomly colored, randomly sized bubbles float up the screen and react to the mouse |
 | **ChemistryBalancing** | 🧪 Web app | Type a chemical equation and get the balancing coefficients |
 | **SnakeGame.js** | 🎮 Injectable | Paste into any page's console to open a Snake game over the page (`WASD` to move) |
-| **mineSweeper/** | 🤖 Solver bot | Scripts that play a browser Minesweeper board automatically, with separate low- and high-density strategies |
-| **Divs/** | 🧰 Utilities | `GrabbableDivs` (drag elements) and `AdjustableDivs.js` (drag + resize from the edges) |
-| **KahootHack/** | 🧰 Console scripts | `GetAnswers.js` copies a quiz's answer key from the page, and `KahootHack.js` uses it to answer during a live game |
+| **mineSweeper** | 🤖 Solver bot | Scripts that play a browser Minesweeper board automatically, with separate low- and high-density strategies |
+| **Divs** | 🧰 Utilities | `GrabbableDivs` (drag elements) and `AdjustableDivs.js` (drag + resize from the edges) |
+| **KahootHack** | 🧰 Console scripts | `GetAnswers.js` copies a quiz's answer key from the page, and `KahootHack.js` uses it to answer during a live game |
 
 ▶️ **Run:** open the `index.html` of any web project, or paste a standalone `.js` script into the browser console.
 
@@ -271,9 +222,6 @@ Digital logic modules, mostly clocked **finite state machines** with synchronous
 | `ticTacToe.java` | Tic-Tac-Toe vs. a computer opponent |
 | `bookCatalogAnalyzer.java` | Library system tracking books, owners, genres, and checkout status |
 | `terminalHackerAssistant.java` | Solver for terminal-hacking word puzzles: narrows the candidate passwords using letter-match feedback |
-| `test.java` | Stream API practice: word frequency and email-domain analysis |
-| `Scrap_Yard/Calculator.java` + `CalculatorTest.java` | Documented calculator (incl. sqrt and power) with a **JUnit 5** test suite (parameterized tests) |
-| `Scrap_Yard/fallingPhysics.java` | Terminal falling-particle physics with momentum |
 
 ▶️ **Run:** most files declare `public class Main`, so copy one to `Main.java`, then `javac Main.java && java Main`.
 
@@ -299,7 +247,7 @@ Digital logic modules, mostly clocked **finite state machines** with synchronous
 
 ---
 
-### 🧡 Swift Creations
+### 🍎 Swift Creations
 
 > `SwiftCreations/` · Swift
 
@@ -370,16 +318,6 @@ A structured study track of core computer-science topics, built in the order lis
 
 ---
 
-## 📦 Miscellaneous
-
-| Path | Description |
-| --- | --- |
-| `other/` | Course exercise (C formatted I/O with `scanf`/`printf`) and its compiled binary |
-| `order.txt` | Planned order for showcasing projects (includes the upcoming **Chaotic Construction**) |
-| `.vscode/` | C/C++ IntelliSense configuration |
-
----
-
 ## 🚀 Getting Started
 
 ```bash
@@ -399,34 +337,8 @@ cd Playground
 
 ---
 
-## 🗺️ Repository Structure
-
-```text
-Playground/
-├── AutoSkip/                 # Chrome extension: auto-click YouTube "Skip Ad"
-├── CPPCreations/             # C++ games, math tools, ciphers, practice
-├── EasierMathSymbols/        # Chrome extension: math-symbol shortcuts
-├── JavaCreations/            # Java games, tools, JUnit tests
-├── JavaScriptCreations/      # Canvas games, web apps, browser scripts
-├── Lyrinth_Lore/             # Worldbuilding bible, map, word analyzer
-├── RecursionTreeSimulator/   # Interactive fractal tree generator
-├── RedBattleOverrun/         # Game installer (Windows)
-├── RustCreations/            # Rust games and pathfinding
-├── SwiftCreations/           # Swift solvers, simulations, algorithms
-├── UNCCharlottePrep/         # DS&A study track (Java, C, RISC-V)
-├── Verilog/                  # Hardware FSM designs
-├── VeryHumanRepliesPlugin/   # Chrome extension: Gemini-powered IG replies
-├── derivativeCalculator/     # Symbolic math / derivative engine (WIP)
-├── enableCopy/               # Chrome extension: re-enable copy & paste
-├── minecraftMatchGame/       # Recipe similarity graph builder
-├── other/                    # Course exercises
-└── order.txt                 # Project showcase order
-```
-
----
-
 <div align="center">
 
-**Thanks for stopping by. Enjoy the code! 🛝**
+**Thanks for stopping by. Enjoy the code!**
 
 </div>
