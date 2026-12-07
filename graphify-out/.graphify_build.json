@@ -1,0 +1,1 @@
+{"excludes": ["minecraftMatchGame/web/textures/**", "minecraftMatchGame/web/render/assets/**", "minecraftMatchGame/web/audio/**", "minecraftMatchGame/web/fonts/**", "minecraftMatchGame/mc_recipes.json", "minecraftMatchGame/mc_connections.txt", "SwiftCreations/boggleSolver/boggleWords.txt", "SwiftCreations/hangmanHelper/allWords.txt", "**/icon*.png", "**/textures/**"]}

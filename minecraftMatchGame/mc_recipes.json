@@ -21,25 +21,6 @@
   {
     "item_name": "wood_planks",
     "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_log"
-    ]
-  },
-  {
-    "item_name": "wood_planks",
-    "item_amount": 4,
     "item_how_craftable": 0,
     "item_shape": [
       0,
@@ -152,25 +133,6 @@
     ]
   },
   {
-    "item_name": "wood",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_log"
-    ]
-  },
-  {
     "item_name": "stripped_wood",
     "item_amount": 3,
     "item_how_craftable": 0,
@@ -190,47 +152,9 @@
     ]
   },
   {
-    "item_name": "stripped_wood",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stripped_wood_log"
-    ]
-  },
-  {
     "item_name": "stick",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "stick",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -323,47 +247,9 @@
     ]
   },
   {
-    "item_name": "bamboo_mosaic",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_slab"
-    ]
-  },
-  {
     "item_name": "bamboo_mosaic_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "bamboo_mosaic"
-    ]
-  },
-  {
-    "item_name": "bamboo_mosaic_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -399,47 +285,9 @@
     ]
   },
   {
-    "item_name": "bamboo_mosaic_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "bamboo_mosaic"
-    ]
-  },
-  {
     "item_name": "wood_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "wood_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -475,48 +323,9 @@
     ]
   },
   {
-    "item_name": "wood_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "wood_fence",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "wood_fence",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -554,48 +363,9 @@
     ]
   },
   {
-    "item_name": "wood_fence_gate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stick",
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "wood_door",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "wood_door",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -631,47 +401,9 @@
     ]
   },
   {
-    "item_name": "wood_trapdoor",
-    "item_amount": 2,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "wood_pressure_plate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "wood_pressure_plate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -707,48 +439,9 @@
     ]
   },
   {
-    "item_name": "wood_button",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "wood_sign",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "wood_sign",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -786,48 +479,9 @@
     ]
   },
   {
-    "item_name": "wood_hanging_sign",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ],
-    "item_ingredients": [
-      "iron_chain",
-      "stripped_wood_log"
-    ]
-  },
-  {
     "item_name": "wood_boat",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "wood_boat",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -864,48 +518,9 @@
     ]
   },
   {
-    "item_name": "wood_chest_boat",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "chest",
-      "wood_boat"
-    ]
-  },
-  {
     "item_name": "wood_shelf",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "stripped_wood_log"
-    ]
-  },
-  {
-    "item_name": "wood_shelf",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -941,25 +556,6 @@
     ]
   },
   {
-    "item_name": "crafting_table",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "chest",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -979,48 +575,9 @@
     ]
   },
   {
-    "item_name": "chest",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "trapped_chest",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "chest",
-      "tripwire_hook"
-    ]
-  },
-  {
-    "item_name": "trapped_chest",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -1058,48 +615,9 @@
     ]
   },
   {
-    "item_name": "barrel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      1,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "wood_slab"
-    ]
-  },
-  {
     "item_name": "bowl",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "bowl",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -1135,48 +653,9 @@
     ]
   },
   {
-    "item_name": "ladder",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "stick"
-    ]
-  },
-  {
     "item_name": "bookshelf",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "book"
-    ]
-  },
-  {
-    "item_name": "bookshelf",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -1214,49 +693,9 @@
     ]
   },
   {
-    "item_name": "chiseled_bookshelf",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "wood_slab"
-    ]
-  },
-  {
     "item_name": "lectern",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_slab",
-      "bookshelf"
-    ]
-  },
-  {
-    "item_name": "lectern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -1293,48 +732,9 @@
     ]
   },
   {
-    "item_name": "composter",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_slab"
-    ]
-  },
-  {
     "item_name": "jukebox",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "diamond"
-    ]
-  },
-  {
-    "item_name": "jukebox",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -1372,49 +772,9 @@
     ]
   },
   {
-    "item_name": "note_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "beehive",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "honeycomb"
-    ]
-  },
-  {
-    "item_name": "beehive",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -1452,49 +812,9 @@
     ]
   },
   {
-    "item_name": "loom",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "string",
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "cartography_table",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      1,
-      1,
-      -1,
-      1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "cartography_table",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -1532,49 +852,9 @@
     ]
   },
   {
-    "item_name": "fletching_table",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      1,
-      1,
-      -1,
-      1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "flint",
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "smithing_table",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      1,
-      1,
-      -1,
-      1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "smithing_table",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -1613,51 +893,9 @@
     ]
   },
   {
-    "item_name": "grindstone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      2,
-      -1,
-      2,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stick",
-      "stone_slab",
-      "wood_planks"
-    ]
-  },
-  {
     "item_name": "campfire",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "stick",
-      "coal",
-      "wood_log"
-    ]
-  },
-  {
-    "item_name": "campfire",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -1700,27 +938,6 @@
     "item_name": "soul_campfire",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "stick",
-      "soul_sand",
-      "wood_log"
-    ]
-  },
-  {
-    "item_name": "soul_campfire",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -1782,26 +999,6 @@
   {
     "item_name": "torch",
     "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "coal",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "torch",
-    "item_amount": 4,
     "item_how_craftable": 0,
     "item_shape": [
       0,
@@ -1823,27 +1020,6 @@
     "item_name": "soul_torch",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      2,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "coal",
-      "stick",
-      "soul_sand"
-    ]
-  },
-  {
-    "item_name": "soul_torch",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -1945,49 +1121,9 @@
     ]
   },
   {
-    "item_name": "item_frame",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "stick",
-      "leather"
-    ]
-  },
-  {
     "item_name": "glow_item_frame",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "item_frame",
-      "glow_ink_sac"
-    ]
-  },
-  {
-    "item_name": "glow_item_frame",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -2025,49 +1161,9 @@
     ]
   },
   {
-    "item_name": "painting",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "stick",
-      "wool"
-    ]
-  },
-  {
     "item_name": "armor_stand",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0
-    ],
-    "item_ingredients": [
-      "stick",
-      "smooth_stone_slab"
-    ]
-  },
-  {
-    "item_name": "armor_stand",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -2105,51 +1201,9 @@
     ]
   },
   {
-    "item_name": "bow",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      1,
-      -1,
-      0,
-      1
-    ],
-    "item_ingredients": [
-      "stick",
-      "string"
-    ]
-  },
-  {
     "item_name": "crossbow",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      0,
-      2,
-      3,
-      2,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "stick",
-      "iron_ingot",
-      "string",
-      "tripwire_hook"
-    ]
-  },
-  {
-    "item_name": "crossbow",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -2190,50 +1244,9 @@
     ]
   },
   {
-    "item_name": "arrow",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      2,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "flint",
-      "stick",
-      "feather"
-    ]
-  },
-  {
     "item_name": "spectral_arrow",
     "item_amount": 2,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "glowstone_dust",
-      "arrow"
-    ]
-  },
-  {
-    "item_name": "spectral_arrow",
-    "item_amount": 2,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -2271,49 +1284,9 @@
     ]
   },
   {
-    "item_name": "fishing_rod",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      1
-    ],
-    "item_ingredients": [
-      "stick",
-      "string"
-    ]
-  },
-  {
     "item_name": "carrot_on_a_stick",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "fishing_rod",
-      "carrot"
-    ]
-  },
-  {
-    "item_name": "carrot_on_a_stick",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -2351,49 +1324,9 @@
     ]
   },
   {
-    "item_name": "warped_fungus_on_a_stick",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "fishing_rod",
-      "warped_fungus"
-    ]
-  },
-  {
     "item_name": "shield",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "shield",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -2431,49 +1364,9 @@
     ]
   },
   {
-    "item_name": "scaffolding",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "bamboo",
-      "string"
-    ]
-  },
-  {
     "item_name": "bed",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wool",
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "bed",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -2511,49 +1404,9 @@
     ]
   },
   {
-    "item_name": "banner",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "wool",
-      "stick"
-    ]
-  },
-  {
     "item_name": "creaking_heart",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      0,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_log",
-      "resin_block"
-    ]
-  },
-  {
-    "item_name": "creaking_heart",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -2591,49 +1444,9 @@
     ]
   },
   {
-    "item_name": "wooden_sword",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
     "item_name": "wooden_shovel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "wooden_shovel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -2671,49 +1484,9 @@
     ]
   },
   {
-    "item_name": "wooden_pickaxe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
     "item_name": "wooden_axe",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "wooden_axe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -2751,49 +1524,9 @@
     ]
   },
   {
-    "item_name": "wooden_hoe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
     "item_name": "wooden_spear",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "wooden_spear",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       -1,
@@ -2831,49 +1564,9 @@
     ]
   },
   {
-    "item_name": "stone_sword",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "stick"
-    ]
-  },
-  {
     "item_name": "stone_shovel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "stone_shovel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -2911,49 +1604,9 @@
     ]
   },
   {
-    "item_name": "stone_pickaxe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "stick"
-    ]
-  },
-  {
     "item_name": "stone_axe",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "stone_axe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -2991,49 +1644,9 @@
     ]
   },
   {
-    "item_name": "stone_hoe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "stick"
-    ]
-  },
-  {
     "item_name": "stone_spear",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "stone_spear",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       -1,
@@ -3071,49 +1684,9 @@
     ]
   },
   {
-    "item_name": "copper_sword",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "copper_shovel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "copper_shovel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -3151,49 +1724,9 @@
     ]
   },
   {
-    "item_name": "copper_pickaxe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "copper_axe",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "copper_axe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -3231,49 +1764,9 @@
     ]
   },
   {
-    "item_name": "copper_hoe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "copper_spear",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "copper_spear",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       -1,
@@ -3311,49 +1804,9 @@
     ]
   },
   {
-    "item_name": "iron_sword",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "iron_shovel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "iron_shovel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -3391,49 +1844,9 @@
     ]
   },
   {
-    "item_name": "iron_pickaxe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "iron_axe",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "iron_axe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -3471,49 +1884,9 @@
     ]
   },
   {
-    "item_name": "iron_hoe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "iron_spear",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "iron_spear",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       -1,
@@ -3551,49 +1924,9 @@
     ]
   },
   {
-    "item_name": "golden_sword",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "golden_shovel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "golden_shovel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -3631,49 +1964,9 @@
     ]
   },
   {
-    "item_name": "golden_pickaxe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "golden_axe",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "golden_axe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -3711,49 +2004,9 @@
     ]
   },
   {
-    "item_name": "golden_hoe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "golden_spear",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "golden_spear",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       -1,
@@ -3791,49 +2044,9 @@
     ]
   },
   {
-    "item_name": "diamond_sword",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond",
-      "stick"
-    ]
-  },
-  {
     "item_name": "diamond_shovel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "diamond_shovel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -3871,49 +2084,9 @@
     ]
   },
   {
-    "item_name": "diamond_pickaxe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond",
-      "stick"
-    ]
-  },
-  {
     "item_name": "diamond_axe",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "diamond_axe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -3951,49 +2124,9 @@
     ]
   },
   {
-    "item_name": "diamond_hoe",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond",
-      "stick"
-    ]
-  },
-  {
     "item_name": "diamond_spear",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      -1,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "diamond_spear",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       -1,
@@ -4030,47 +2163,9 @@
     ]
   },
   {
-    "item_name": "leather_helmet",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "leather"
-    ]
-  },
-  {
     "item_name": "leather_chestplate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "leather"
-    ]
-  },
-  {
-    "item_name": "leather_chestplate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4106,47 +2201,9 @@
     ]
   },
   {
-    "item_name": "leather_leggings",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "leather"
-    ]
-  },
-  {
     "item_name": "leather_boots",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "leather"
-    ]
-  },
-  {
-    "item_name": "leather_boots",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4182,47 +2239,9 @@
     ]
   },
   {
-    "item_name": "copper_helmet",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
     "item_name": "copper_chestplate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
-    "item_name": "copper_chestplate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4258,47 +2277,9 @@
     ]
   },
   {
-    "item_name": "copper_leggings",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
     "item_name": "copper_boots",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
-    "item_name": "copper_boots",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4334,47 +2315,9 @@
     ]
   },
   {
-    "item_name": "iron_helmet",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "iron_chestplate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "iron_chestplate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4410,47 +2353,9 @@
     ]
   },
   {
-    "item_name": "iron_leggings",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "iron_boots",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "iron_boots",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4486,47 +2391,9 @@
     ]
   },
   {
-    "item_name": "golden_helmet",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot"
-    ]
-  },
-  {
     "item_name": "golden_chestplate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "gold_ingot"
-    ]
-  },
-  {
-    "item_name": "golden_chestplate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4562,47 +2429,9 @@
     ]
   },
   {
-    "item_name": "golden_leggings",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "gold_ingot"
-    ]
-  },
-  {
     "item_name": "golden_boots",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot"
-    ]
-  },
-  {
-    "item_name": "golden_boots",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4638,47 +2467,9 @@
     ]
   },
   {
-    "item_name": "diamond_helmet",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond"
-    ]
-  },
-  {
     "item_name": "diamond_chestplate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "diamond"
-    ]
-  },
-  {
-    "item_name": "diamond_chestplate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4714,47 +2505,9 @@
     ]
   },
   {
-    "item_name": "diamond_leggings",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "diamond"
-    ]
-  },
-  {
     "item_name": "diamond_boots",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diamond"
-    ]
-  },
-  {
-    "item_name": "diamond_boots",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -4790,47 +2543,9 @@
     ]
   },
   {
-    "item_name": "leather_horse_armor",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "leather"
-    ]
-  },
-  {
     "item_name": "turtle_helmet",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "turtle_scute"
-    ]
-  },
-  {
-    "item_name": "turtle_helmet",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -4866,48 +2581,9 @@
     ]
   },
   {
-    "item_name": "wolf_armor",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "armadillo_scute"
-    ]
-  },
-  {
     "item_name": "saddle",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "leather",
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "saddle",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -4946,50 +2622,9 @@
     ]
   },
   {
-    "item_name": "harness",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "leather",
-      "glass",
-      "wool"
-    ]
-  },
-  {
     "item_name": "mace",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "heavy_core",
-      "breeze_rod"
-    ]
-  },
-  {
-    "item_name": "mace",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -5026,25 +2661,6 @@
     ]
   },
   {
-    "item_name": "wind_charge",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "breeze_rod"
-    ]
-  },
-  {
     "item_name": "shears",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -5064,48 +2680,9 @@
     ]
   },
   {
-    "item_name": "shears",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "flint_and_steel",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "flint"
-    ]
-  },
-  {
-    "item_name": "flint_and_steel",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -5144,50 +2721,9 @@
     ]
   },
   {
-    "item_name": "brush",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      2,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "feather",
-      "copper_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "spyglass",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "amethyst_shard",
-      "copper_ingot"
-    ]
-  },
-  {
-    "item_name": "spyglass",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -5225,49 +2761,9 @@
     ]
   },
   {
-    "item_name": "compass",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "recovery_compass",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "echo_shard",
-      "compass"
-    ]
-  },
-  {
-    "item_name": "recovery_compass",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -5305,49 +2801,9 @@
     ]
   },
   {
-    "item_name": "clock",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "map",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "paper",
-      "compass"
-    ]
-  },
-  {
-    "item_name": "map",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -5385,49 +2841,9 @@
     ]
   },
   {
-    "item_name": "lead",
-    "item_amount": 2,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "string",
-      "slime_ball"
-    ]
-  },
-  {
     "item_name": "bundle",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "string",
-      "leather"
-    ]
-  },
-  {
-    "item_name": "bundle",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -5464,25 +2880,6 @@
     ]
   },
   {
-    "item_name": "bucket",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "minecart",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -5502,48 +2899,9 @@
     ]
   },
   {
-    "item_name": "minecart",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "chest_minecart",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "chest",
-      "minecart"
-    ]
-  },
-  {
-    "item_name": "chest_minecart",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -5581,26 +2939,6 @@
     ]
   },
   {
-    "item_name": "furnace_minecart",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "furnace",
-      "minecart"
-    ]
-  },
-  {
     "item_name": "hopper_minecart",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -5621,49 +2959,9 @@
     ]
   },
   {
-    "item_name": "hopper_minecart",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "hopper",
-      "minecart"
-    ]
-  },
-  {
     "item_name": "tnt_minecart",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tnt",
-      "minecart"
-    ]
-  },
-  {
-    "item_name": "tnt_minecart",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -6290,48 +3588,9 @@
     ]
   },
   {
-    "item_name": "stone_bricks",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone"
-    ]
-  },
-  {
     "item_name": "mossy_cobblestone",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "vine"
-    ]
-  },
-  {
-    "item_name": "mossy_cobblestone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -6391,26 +3650,6 @@
   {
     "item_name": "mossy_stone_bricks",
     "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone_bricks",
-      "vine"
-    ]
-  },
-  {
-    "item_name": "mossy_stone_bricks",
-    "item_amount": 1,
     "item_how_craftable": 0,
     "item_shape": [
       0,
@@ -6448,48 +3687,9 @@
     ]
   },
   {
-    "item_name": "chiseled_stone_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone_brick_slab"
-    ]
-  },
-  {
     "item_name": "diorite",
     "item_amount": 2,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "quartz"
-    ]
-  },
-  {
-    "item_name": "diorite",
-    "item_amount": 2,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -6527,49 +3727,9 @@
     ]
   },
   {
-    "item_name": "granite",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diorite",
-      "quartz"
-    ]
-  },
-  {
     "item_name": "andesite",
     "item_amount": 2,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diorite",
-      "cobblestone"
-    ]
-  },
-  {
-    "item_name": "andesite",
-    "item_amount": 2,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -6606,47 +3766,9 @@
     ]
   },
   {
-    "item_name": "polished_granite",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "granite"
-    ]
-  },
-  {
     "item_name": "polished_diorite",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diorite"
-    ]
-  },
-  {
-    "item_name": "polished_diorite",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -6682,47 +3804,9 @@
     ]
   },
   {
-    "item_name": "polished_andesite",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "andesite"
-    ]
-  },
-  {
     "item_name": "polished_tuff",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff"
-    ]
-  },
-  {
-    "item_name": "polished_tuff",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -6758,47 +3842,9 @@
     ]
   },
   {
-    "item_name": "tuff_bricks",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "polished_tuff"
-    ]
-  },
-  {
     "item_name": "chiseled_tuff",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff_slab"
-    ]
-  },
-  {
-    "item_name": "chiseled_tuff",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -6834,47 +3880,9 @@
     ]
   },
   {
-    "item_name": "chiseled_tuff_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff_brick_slab"
-    ]
-  },
-  {
     "item_name": "polished_basalt",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "basalt"
-    ]
-  },
-  {
-    "item_name": "polished_basalt",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -6910,47 +3918,9 @@
     ]
   },
   {
-    "item_name": "sandstone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sand"
-    ]
-  },
-  {
     "item_name": "cut_sandstone",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sandstone"
-    ]
-  },
-  {
-    "item_name": "cut_sandstone",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -6986,47 +3956,9 @@
     ]
   },
   {
-    "item_name": "chiseled_sandstone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sandstone_slab"
-    ]
-  },
-  {
     "item_name": "red_sandstone",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_sand"
-    ]
-  },
-  {
-    "item_name": "red_sandstone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -7062,47 +3994,9 @@
     ]
   },
   {
-    "item_name": "cut_red_sandstone",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_sandstone"
-    ]
-  },
-  {
     "item_name": "chiseled_red_sandstone",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_sandstone_slab"
-    ]
-  },
-  {
-    "item_name": "chiseled_red_sandstone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -7138,25 +4032,6 @@
     ]
   },
   {
-    "item_name": "bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "brick"
-    ]
-  },
-  {
     "item_name": "flower_pot",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -7176,47 +4051,9 @@
     ]
   },
   {
-    "item_name": "flower_pot",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "brick"
-    ]
-  },
-  {
     "item_name": "decorated_pot",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "brick"
-    ]
-  },
-  {
-    "item_name": "decorated_pot",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -7253,48 +4090,9 @@
     ]
   },
   {
-    "item_name": "packed_mud",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mud",
-      "wheat"
-    ]
-  },
-  {
     "item_name": "mud_bricks",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "packed_mud"
-    ]
-  },
-  {
-    "item_name": "mud_bricks",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -7330,25 +4128,6 @@
     ]
   },
   {
-    "item_name": "prismarine",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "prismarine_shard"
-    ]
-  },
-  {
     "item_name": "prismarine_bricks",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -7368,48 +4147,9 @@
     ]
   },
   {
-    "item_name": "prismarine_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "prismarine_shard"
-    ]
-  },
-  {
     "item_name": "dark_prismarine",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "prismarine_shard",
-      "ink_sac"
-    ]
-  },
-  {
-    "item_name": "dark_prismarine",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -7447,26 +4187,6 @@
     ]
   },
   {
-    "item_name": "sea_lantern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      1,
-      1,
-      1,
-      0,
-      1,
-      0
-    ],
-    "item_ingredients": [
-      "prismarine_shard",
-      "prismarine_crystals"
-    ]
-  },
-  {
     "item_name": "nether_bricks",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -7486,48 +4206,9 @@
     ]
   },
   {
-    "item_name": "nether_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "nether_brick"
-    ]
-  },
-  {
     "item_name": "nether_brick_fence",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "nether_bricks",
-      "nether_brick"
-    ]
-  },
-  {
-    "item_name": "nether_brick_fence",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -7565,48 +4246,9 @@
     ]
   },
   {
-    "item_name": "red_nether_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "nether_brick",
-      "nether_wart"
-    ]
-  },
-  {
     "item_name": "chiseled_nether_bricks",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "nether_brick_slab"
-    ]
-  },
-  {
-    "item_name": "chiseled_nether_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -7642,47 +4284,9 @@
     ]
   },
   {
-    "item_name": "quartz_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "quartz"
-    ]
-  },
-  {
     "item_name": "quartz_pillar",
     "item_amount": 2,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "quartz_block"
-    ]
-  },
-  {
-    "item_name": "quartz_pillar",
-    "item_amount": 2,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -7718,47 +4322,9 @@
     ]
   },
   {
-    "item_name": "chiseled_quartz_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "quartz_slab"
-    ]
-  },
-  {
     "item_name": "quartz_bricks",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "quartz_block"
-    ]
-  },
-  {
-    "item_name": "quartz_bricks",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -7794,47 +4360,9 @@
     ]
   },
   {
-    "item_name": "purpur_block",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "popped_chorus_fruit"
-    ]
-  },
-  {
     "item_name": "purpur_pillar",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "purpur_slab"
-    ]
-  },
-  {
-    "item_name": "purpur_pillar",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -7870,48 +4398,9 @@
     ]
   },
   {
-    "item_name": "end_stone_bricks",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "end_stone"
-    ]
-  },
-  {
     "item_name": "end_rod",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "blaze_rod",
-      "popped_chorus_fruit"
-    ]
-  },
-  {
-    "item_name": "end_rod",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -7986,47 +4475,9 @@
     ]
   },
   {
-    "item_name": "resin_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "resin_brick"
-    ]
-  },
-  {
     "item_name": "chiseled_resin_bricks",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "resin_brick_slab"
-    ]
-  },
-  {
-    "item_name": "chiseled_resin_bricks",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8062,25 +4513,6 @@
     ]
   },
   {
-    "item_name": "dripstone_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "pointed_dripstone"
-    ]
-  },
-  {
     "item_name": "amethyst_block",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -8100,48 +4532,9 @@
     ]
   },
   {
-    "item_name": "amethyst_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "amethyst_shard"
-    ]
-  },
-  {
     "item_name": "tinted_glass",
     "item_amount": 2,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "amethyst_shard",
-      "glass"
-    ]
-  },
-  {
-    "item_name": "tinted_glass",
-    "item_amount": 2,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -8179,48 +4572,9 @@
     ]
   },
   {
-    "item_name": "coarse_dirt",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "dirt",
-      "gravel"
-    ]
-  },
-  {
     "item_name": "moss_carpet",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "moss_block"
-    ]
-  },
-  {
-    "item_name": "moss_carpet",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -8256,47 +4610,9 @@
     ]
   },
   {
-    "item_name": "pale_moss_carpet",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "pale_moss_block"
-    ]
-  },
-  {
     "item_name": "stone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "stone"
-    ]
-  },
-  {
-    "item_name": "stone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8332,47 +4648,9 @@
     ]
   },
   {
-    "item_name": "stone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone"
-    ]
-  },
-  {
     "item_name": "cobblestone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "cobblestone"
-    ]
-  },
-  {
-    "item_name": "cobblestone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8408,47 +4686,9 @@
     ]
   },
   {
-    "item_name": "cobblestone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone"
-    ]
-  },
-  {
     "item_name": "mossy_cobblestone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "mossy_cobblestone"
-    ]
-  },
-  {
-    "item_name": "mossy_cobblestone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8484,47 +4724,9 @@
     ]
   },
   {
-    "item_name": "mossy_cobblestone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mossy_cobblestone"
-    ]
-  },
-  {
     "item_name": "stone_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "stone_bricks"
-    ]
-  },
-  {
-    "item_name": "stone_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8560,47 +4762,9 @@
     ]
   },
   {
-    "item_name": "stone_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone_bricks"
-    ]
-  },
-  {
     "item_name": "mossy_stone_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "mossy_stone_bricks"
-    ]
-  },
-  {
-    "item_name": "mossy_stone_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8636,47 +4800,9 @@
     ]
   },
   {
-    "item_name": "mossy_stone_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mossy_stone_bricks"
-    ]
-  },
-  {
     "item_name": "granite_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "granite"
-    ]
-  },
-  {
-    "item_name": "granite_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8712,47 +4838,9 @@
     ]
   },
   {
-    "item_name": "granite_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "granite"
-    ]
-  },
-  {
     "item_name": "polished_granite_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "polished_granite"
-    ]
-  },
-  {
-    "item_name": "polished_granite_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8788,47 +4876,9 @@
     ]
   },
   {
-    "item_name": "polished_granite_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "polished_granite"
-    ]
-  },
-  {
     "item_name": "diorite_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "diorite"
-    ]
-  },
-  {
-    "item_name": "diorite_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8864,47 +4914,9 @@
     ]
   },
   {
-    "item_name": "diorite_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diorite"
-    ]
-  },
-  {
     "item_name": "polished_diorite_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "polished_diorite"
-    ]
-  },
-  {
-    "item_name": "polished_diorite_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -8940,47 +4952,9 @@
     ]
   },
   {
-    "item_name": "polished_diorite_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "polished_diorite"
-    ]
-  },
-  {
     "item_name": "andesite_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "andesite"
-    ]
-  },
-  {
-    "item_name": "andesite_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9016,47 +4990,9 @@
     ]
   },
   {
-    "item_name": "andesite_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "andesite"
-    ]
-  },
-  {
     "item_name": "polished_andesite_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "polished_andesite"
-    ]
-  },
-  {
-    "item_name": "polished_andesite_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9092,47 +5028,9 @@
     ]
   },
   {
-    "item_name": "polished_andesite_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "polished_andesite"
-    ]
-  },
-  {
     "item_name": "sandstone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "sandstone"
-    ]
-  },
-  {
-    "item_name": "sandstone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9168,47 +5066,9 @@
     ]
   },
   {
-    "item_name": "sandstone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sandstone"
-    ]
-  },
-  {
     "item_name": "smooth_sandstone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "smooth_sandstone"
-    ]
-  },
-  {
-    "item_name": "smooth_sandstone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9244,47 +5104,9 @@
     ]
   },
   {
-    "item_name": "smooth_sandstone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "smooth_sandstone"
-    ]
-  },
-  {
     "item_name": "red_sandstone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "red_sandstone"
-    ]
-  },
-  {
-    "item_name": "red_sandstone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9320,47 +5142,9 @@
     ]
   },
   {
-    "item_name": "red_sandstone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_sandstone"
-    ]
-  },
-  {
     "item_name": "smooth_red_sandstone_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "smooth_red_sandstone"
-    ]
-  },
-  {
-    "item_name": "smooth_red_sandstone_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9396,47 +5180,9 @@
     ]
   },
   {
-    "item_name": "smooth_red_sandstone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "smooth_red_sandstone"
-    ]
-  },
-  {
     "item_name": "brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "bricks"
-    ]
-  },
-  {
-    "item_name": "brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9472,47 +5218,9 @@
     ]
   },
   {
-    "item_name": "brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "bricks"
-    ]
-  },
-  {
     "item_name": "mud_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "mud_bricks"
-    ]
-  },
-  {
-    "item_name": "mud_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9548,47 +5256,9 @@
     ]
   },
   {
-    "item_name": "mud_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mud_bricks"
-    ]
-  },
-  {
     "item_name": "nether_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "nether_bricks"
-    ]
-  },
-  {
-    "item_name": "nether_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9624,47 +5294,9 @@
     ]
   },
   {
-    "item_name": "nether_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "nether_bricks"
-    ]
-  },
-  {
     "item_name": "red_nether_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "red_nether_bricks"
-    ]
-  },
-  {
-    "item_name": "red_nether_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9700,47 +5332,9 @@
     ]
   },
   {
-    "item_name": "red_nether_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_nether_bricks"
-    ]
-  },
-  {
     "item_name": "quartz_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "quartz_block"
-    ]
-  },
-  {
-    "item_name": "quartz_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9776,47 +5370,9 @@
     ]
   },
   {
-    "item_name": "quartz_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "quartz_block"
-    ]
-  },
-  {
     "item_name": "smooth_quartz_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "smooth_quartz"
-    ]
-  },
-  {
-    "item_name": "smooth_quartz_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9852,47 +5408,9 @@
     ]
   },
   {
-    "item_name": "smooth_quartz_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "smooth_quartz"
-    ]
-  },
-  {
     "item_name": "purpur_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "purpur_block"
-    ]
-  },
-  {
-    "item_name": "purpur_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -9928,47 +5446,9 @@
     ]
   },
   {
-    "item_name": "purpur_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "purpur_block"
-    ]
-  },
-  {
     "item_name": "prismarine_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "prismarine"
-    ]
-  },
-  {
-    "item_name": "prismarine_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10004,47 +5484,9 @@
     ]
   },
   {
-    "item_name": "prismarine_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "prismarine"
-    ]
-  },
-  {
     "item_name": "prismarine_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "prismarine_bricks"
-    ]
-  },
-  {
-    "item_name": "prismarine_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10080,47 +5522,9 @@
     ]
   },
   {
-    "item_name": "prismarine_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "prismarine_bricks"
-    ]
-  },
-  {
     "item_name": "dark_prismarine_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "dark_prismarine"
-    ]
-  },
-  {
-    "item_name": "dark_prismarine_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10156,47 +5560,9 @@
     ]
   },
   {
-    "item_name": "dark_prismarine_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "dark_prismarine"
-    ]
-  },
-  {
     "item_name": "end_stone_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "end_stone_bricks"
-    ]
-  },
-  {
-    "item_name": "end_stone_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10232,47 +5598,9 @@
     ]
   },
   {
-    "item_name": "end_stone_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "end_stone_bricks"
-    ]
-  },
-  {
     "item_name": "tuff_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "tuff"
-    ]
-  },
-  {
-    "item_name": "tuff_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10308,47 +5636,9 @@
     ]
   },
   {
-    "item_name": "tuff_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff"
-    ]
-  },
-  {
     "item_name": "polished_tuff_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "polished_tuff"
-    ]
-  },
-  {
-    "item_name": "polished_tuff_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10384,47 +5674,9 @@
     ]
   },
   {
-    "item_name": "polished_tuff_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "polished_tuff"
-    ]
-  },
-  {
     "item_name": "tuff_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "tuff_bricks"
-    ]
-  },
-  {
-    "item_name": "tuff_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10460,47 +5712,9 @@
     ]
   },
   {
-    "item_name": "tuff_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff_bricks"
-    ]
-  },
-  {
     "item_name": "resin_brick_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "resin_bricks"
-    ]
-  },
-  {
-    "item_name": "resin_brick_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10536,47 +5750,9 @@
     ]
   },
   {
-    "item_name": "resin_brick_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "resin_bricks"
-    ]
-  },
-  {
     "item_name": "cut_copper_stairs",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "cut_copper"
-    ]
-  },
-  {
-    "item_name": "cut_copper_stairs",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -10612,47 +5788,9 @@
     ]
   },
   {
-    "item_name": "cut_copper_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cut_copper"
-    ]
-  },
-  {
     "item_name": "smooth_stone_slab",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "smooth_stone"
-    ]
-  },
-  {
-    "item_name": "smooth_stone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -10688,47 +5826,9 @@
     ]
   },
   {
-    "item_name": "cut_sandstone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cut_sandstone"
-    ]
-  },
-  {
     "item_name": "cut_red_sandstone_slab",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cut_red_sandstone"
-    ]
-  },
-  {
-    "item_name": "cut_red_sandstone_slab",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -10764,47 +5864,9 @@
     ]
   },
   {
-    "item_name": "cobblestone_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cobblestone"
-    ]
-  },
-  {
     "item_name": "mossy_cobblestone_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mossy_cobblestone"
-    ]
-  },
-  {
-    "item_name": "mossy_cobblestone_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -10840,47 +5902,9 @@
     ]
   },
   {
-    "item_name": "stone_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone_bricks"
-    ]
-  },
-  {
     "item_name": "mossy_stone_brick_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mossy_stone_bricks"
-    ]
-  },
-  {
-    "item_name": "mossy_stone_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -10916,47 +5940,9 @@
     ]
   },
   {
-    "item_name": "granite_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "granite"
-    ]
-  },
-  {
     "item_name": "diorite_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "diorite"
-    ]
-  },
-  {
-    "item_name": "diorite_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -10992,47 +5978,9 @@
     ]
   },
   {
-    "item_name": "andesite_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "andesite"
-    ]
-  },
-  {
     "item_name": "brick_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "bricks"
-    ]
-  },
-  {
-    "item_name": "brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11068,47 +6016,9 @@
     ]
   },
   {
-    "item_name": "mud_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "mud_bricks"
-    ]
-  },
-  {
     "item_name": "sandstone_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sandstone"
-    ]
-  },
-  {
-    "item_name": "sandstone_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11144,47 +6054,9 @@
     ]
   },
   {
-    "item_name": "red_sandstone_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_sandstone"
-    ]
-  },
-  {
     "item_name": "prismarine_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "prismarine"
-    ]
-  },
-  {
-    "item_name": "prismarine_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11220,47 +6092,9 @@
     ]
   },
   {
-    "item_name": "nether_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "nether_bricks"
-    ]
-  },
-  {
     "item_name": "red_nether_brick_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "red_nether_bricks"
-    ]
-  },
-  {
-    "item_name": "red_nether_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11296,47 +6130,9 @@
     ]
   },
   {
-    "item_name": "end_stone_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "end_stone_bricks"
-    ]
-  },
-  {
     "item_name": "tuff_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff"
-    ]
-  },
-  {
-    "item_name": "tuff_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11372,47 +6168,9 @@
     ]
   },
   {
-    "item_name": "polished_tuff_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "polished_tuff"
-    ]
-  },
-  {
     "item_name": "tuff_brick_wall",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "tuff_bricks"
-    ]
-  },
-  {
-    "item_name": "tuff_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11448,47 +6206,9 @@
     ]
   },
   {
-    "item_name": "resin_brick_wall",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "resin_bricks"
-    ]
-  },
-  {
     "item_name": "cut_copper",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_block"
-    ]
-  },
-  {
-    "item_name": "cut_copper",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11524,47 +6244,9 @@
     ]
   },
   {
-    "item_name": "chiseled_copper",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "cut_copper_slab"
-    ]
-  },
-  {
     "item_name": "copper_grate",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_block"
-    ]
-  },
-  {
-    "item_name": "copper_grate",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -11600,47 +6282,9 @@
     ]
   },
   {
-    "item_name": "copper_door",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
     "item_name": "copper_trapdoor",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
-    "item_name": "copper_trapdoor",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -11678,49 +6322,9 @@
     ]
   },
   {
-    "item_name": "copper_bulb",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      2,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_block",
-      "blaze_rod",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "lightning_rod",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1,
-      0,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
-    "item_name": "lightning_rod",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -11756,48 +6360,9 @@
     ]
   },
   {
-    "item_name": "copper_bars",
-    "item_amount": 16,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_ingot"
-    ]
-  },
-  {
     "item_name": "copper_chain",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      0,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_nugget",
-      "copper_ingot"
-    ]
-  },
-  {
-    "item_name": "copper_chain",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -11835,50 +6400,9 @@
     ]
   },
   {
-    "item_name": "copper_lantern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "copper_nugget",
-      "copper_torch"
-    ]
-  },
-  {
     "item_name": "copper_torch",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      2,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "copper_nugget",
-      "coal",
-      "stick"
-    ]
-  },
-  {
-    "item_name": "copper_torch",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -11938,48 +6462,9 @@
     ]
   },
   {
-    "item_name": "copper_chest",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "copper_ingot",
-      "chest"
-    ]
-  },
-  {
     "item_name": "iron_bars",
     "item_amount": 16,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "iron_bars",
-    "item_amount": 16,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12016,48 +6501,9 @@
     ]
   },
   {
-    "item_name": "iron_chain",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      0,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_nugget",
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "iron_door",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "iron_door",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12093,47 +6539,9 @@
     ]
   },
   {
-    "item_name": "iron_trapdoor",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "heavy_weighted_pressure_plate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "heavy_weighted_pressure_plate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12169,25 +6577,6 @@
     ]
   },
   {
-    "item_name": "light_weighted_pressure_plate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gold_ingot"
-    ]
-  },
-  {
     "item_name": "cauldron",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -12207,48 +6596,9 @@
     ]
   },
   {
-    "item_name": "cauldron",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "iron_ingot"
-    ]
-  },
-  {
     "item_name": "anvil",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1,
-      1,
-      1,
-      1
-    ],
-    "item_ingredients": [
-      "iron_block",
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "anvil",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12286,49 +6636,9 @@
     ]
   },
   {
-    "item_name": "hopper",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "chest"
-    ]
-  },
-  {
     "item_name": "lantern",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "iron_nugget",
-      "torch"
-    ]
-  },
-  {
-    "item_name": "lantern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12366,49 +6676,9 @@
     ]
   },
   {
-    "item_name": "soul_lantern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "iron_nugget",
-      "soul_torch"
-    ]
-  },
-  {
     "item_name": "lodestone",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "chiseled_stone_bricks",
-      "iron_ingot"
-    ]
-  },
-  {
-    "item_name": "lodestone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12445,48 +6715,9 @@
     ]
   },
   {
-    "item_name": "furnace",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "cobblestone"
-    ]
-  },
-  {
     "item_name": "smoker",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "wood_log",
-      "furnace"
-    ]
-  },
-  {
-    "item_name": "smoker",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -12525,50 +6756,9 @@
     ]
   },
   {
-    "item_name": "blast_furnace",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "furnace",
-      "smooth_stone"
-    ]
-  },
-  {
     "item_name": "stonecutter",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      1,
-      1,
-      1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stone"
-    ]
-  },
-  {
-    "item_name": "stonecutter",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -12606,48 +6796,9 @@
     ]
   },
   {
-    "item_name": "brewing_stand",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      1,
-      1,
-      1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "blaze_rod",
-      "cobblestone"
-    ]
-  },
-  {
     "item_name": "stone_pressure_plate",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone"
-    ]
-  },
-  {
-    "item_name": "stone_pressure_plate",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -12683,48 +6834,9 @@
     ]
   },
   {
-    "item_name": "stone_button",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stone"
-    ]
-  },
-  {
     "item_name": "lever",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stick",
-      "cobblestone"
-    ]
-  },
-  {
-    "item_name": "lever",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -12762,50 +6874,9 @@
     ]
   },
   {
-    "item_name": "redstone_torch",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "redstone",
-      "stick"
-    ]
-  },
-  {
     "item_name": "repeater",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      0,
-      2,
-      2,
-      2,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "redstone_torch",
-      "redstone",
-      "stone"
-    ]
-  },
-  {
-    "item_name": "repeater",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -12845,51 +6916,9 @@
     ]
   },
   {
-    "item_name": "comparator",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "redstone_torch",
-      "quartz",
-      "stone"
-    ]
-  },
-  {
     "item_name": "tripwire_hook",
     "item_amount": 2,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      2,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick",
-      "wood_planks"
-    ]
-  },
-  {
-    "item_name": "tripwire_hook",
-    "item_amount": 2,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -12930,51 +6959,9 @@
     ]
   },
   {
-    "item_name": "piston",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      1,
-      3,
-      1
-    ],
-    "item_ingredients": [
-      "wood_planks",
-      "cobblestone",
-      "iron_ingot",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "sticky_piston",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "slime_ball",
-      "piston"
-    ]
-  },
-  {
-    "item_name": "sticky_piston",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -13013,27 +7000,6 @@
     ]
   },
   {
-    "item_name": "dispenser",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      2,
-      0
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "bow",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "dropper",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -13054,50 +7020,9 @@
     ]
   },
   {
-    "item_name": "dropper",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      1,
-      0
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "observer",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      2,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "cobblestone",
-      "redstone",
-      "quartz"
-    ]
-  },
-  {
-    "item_name": "observer",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -13138,52 +7063,9 @@
     ]
   },
   {
-    "item_name": "crafter",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      2,
-      3,
-      2
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "crafting_table",
-      "redstone",
-      "dropper"
-    ]
-  },
-  {
     "item_name": "daylight_detector",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "glass",
-      "quartz",
-      "wood_slab"
-    ]
-  },
-  {
-    "item_name": "daylight_detector",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -13222,49 +7104,9 @@
     ]
   },
   {
-    "item_name": "redstone_lamp",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "redstone",
-      "glowstone"
-    ]
-  },
-  {
     "item_name": "target",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "item_ingredients": [
-      "redstone",
-      "hay_block"
-    ]
-  },
-  {
-    "item_name": "target",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -13302,26 +7144,6 @@
     ]
   },
   {
-    "item_name": "tnt",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      0
-    ],
-    "item_ingredients": [
-      "gunpowder",
-      "sand"
-    ]
-  },
-  {
     "item_name": "rail",
     "item_amount": 16,
     "item_how_craftable": 0,
@@ -13342,50 +7164,9 @@
     ]
   },
   {
-    "item_name": "rail",
-    "item_amount": 16,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      -1,
-      0
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick"
-    ]
-  },
-  {
     "item_name": "powered_rail",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      2,
-      0
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "stick",
-      "redstone"
-    ]
-  },
-  {
-    "item_name": "powered_rail",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -13425,51 +7206,9 @@
     ]
   },
   {
-    "item_name": "detector_rail",
-    "item_amount": 6,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      2,
-      0
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stone_pressure_plate",
-      "redstone"
-    ]
-  },
-  {
     "item_name": "activator_rail",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      0,
-      0,
-      2,
-      0,
-      0,
-      1,
-      0
-    ],
-    "item_ingredients": [
-      "iron_ingot",
-      "stick",
-      "redstone_torch"
-    ]
-  },
-  {
-    "item_name": "activator_rail",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -13508,50 +7247,9 @@
     ]
   },
   {
-    "item_name": "calibrated_sculk_sensor",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "amethyst_shard",
-      "sculk_sensor"
-    ]
-  },
-  {
     "item_name": "enchanting_table",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      1,
-      2,
-      1,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "book",
-      "diamond",
-      "obsidian"
-    ]
-  },
-  {
-    "item_name": "enchanting_table",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -13590,49 +7288,9 @@
     ]
   },
   {
-    "item_name": "ender_chest",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "obsidian",
-      "ender_eye"
-    ]
-  },
-  {
     "item_name": "ender_eye",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "ender_pearl",
-      "blaze_powder"
-    ]
-  },
-  {
-    "item_name": "ender_eye",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -13669,25 +7327,6 @@
     ]
   },
   {
-    "item_name": "blaze_powder",
-    "item_amount": 2,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "blaze_rod"
-    ]
-  },
-  {
     "item_name": "magma_cream",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -13708,50 +7347,9 @@
     ]
   },
   {
-    "item_name": "magma_cream",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "blaze_powder",
-      "slime_ball"
-    ]
-  },
-  {
     "item_name": "fire_charge",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "gunpowder",
-      "blaze_powder",
-      "coal"
-    ]
-  },
-  {
-    "item_name": "fire_charge",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -13812,50 +7410,9 @@
     ]
   },
   {
-    "item_name": "end_crystal",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      2,
-      0
-    ],
-    "item_ingredients": [
-      "glass",
-      "ender_eye",
-      "ghast_tear"
-    ]
-  },
-  {
     "item_name": "respawn_anchor",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      1,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "crying_obsidian",
-      "glowstone"
-    ]
-  },
-  {
-    "item_name": "respawn_anchor",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -13894,27 +7451,6 @@
     ]
   },
   {
-    "item_name": "beacon",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "glass",
-      "nether_star",
-      "obsidian"
-    ]
-  },
-  {
     "item_name": "conduit",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -13935,49 +7471,9 @@
     ]
   },
   {
-    "item_name": "conduit",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "nautilus_shell",
-      "heart_of_the_sea"
-    ]
-  },
-  {
     "item_name": "shulker_box",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      0,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "shulker_shell",
-      "chest"
-    ]
-  },
-  {
-    "item_name": "shulker_box",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -14016,49 +7512,9 @@
     ]
   },
   {
-    "item_name": "fermented_spider_eye",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "spider_eye",
-      "brown_mushroom",
-      "sugar"
-    ]
-  },
-  {
     "item_name": "glass_bottle",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      0,
-      -1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "glass"
-    ]
-  },
-  {
-    "item_name": "glass_bottle",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -14094,25 +7550,6 @@
     ]
   },
   {
-    "item_name": "music_disc_5",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "disc_fragment_5"
-    ]
-  },
-  {
     "item_name": "paper",
     "item_amount": 3,
     "item_how_craftable": 0,
@@ -14132,48 +7569,9 @@
     ]
   },
   {
-    "item_name": "paper",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sugar_cane"
-    ]
-  },
-  {
     "item_name": "book",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "leather"
-    ]
-  },
-  {
-    "item_name": "book",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -14212,50 +7610,9 @@
     ]
   },
   {
-    "item_name": "writable_book",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "book",
-      "ink_sac",
-      "feather"
-    ]
-  },
-  {
     "item_name": "flower_banner_pattern",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "oxeye_daisy"
-    ]
-  },
-  {
-    "item_name": "flower_banner_pattern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -14293,49 +7650,9 @@
     ]
   },
   {
-    "item_name": "creeper_banner_pattern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "creeper_head"
-    ]
-  },
-  {
     "item_name": "skull_banner_pattern",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "wither_skeleton_skull"
-    ]
-  },
-  {
-    "item_name": "skull_banner_pattern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -14373,49 +7690,9 @@
     ]
   },
   {
-    "item_name": "mojang_banner_pattern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "enchanted_golden_apple"
-    ]
-  },
-  {
     "item_name": "field_masoned_banner_pattern",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "bricks"
-    ]
-  },
-  {
-    "item_name": "field_masoned_banner_pattern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -14453,48 +7730,9 @@
     ]
   },
   {
-    "item_name": "bordure_indented_banner_pattern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "paper",
-      "vine"
-    ]
-  },
-  {
     "item_name": "wool",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "string"
-    ]
-  },
-  {
-    "item_name": "wool",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -14530,47 +7768,9 @@
     ]
   },
   {
-    "item_name": "carpet",
-    "item_amount": 3,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wool"
-    ]
-  },
-  {
     "item_name": "glass_pane",
     "item_amount": 16,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "glass"
-    ]
-  },
-  {
-    "item_name": "glass_pane",
-    "item_amount": 16,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -14607,48 +7807,9 @@
     ]
   },
   {
-    "item_name": "stained_glass",
-    "item_amount": 8,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "glass",
-      "dye"
-    ]
-  },
-  {
     "item_name": "stained_glass_pane",
     "item_amount": 16,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "stained_glass"
-    ]
-  },
-  {
-    "item_name": "stained_glass_pane",
-    "item_amount": 16,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -14705,50 +7866,9 @@
     ]
   },
   {
-    "item_name": "stained_terracotta",
-    "item_amount": 8,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "terracotta",
-      "dye"
-    ]
-  },
-  {
     "item_name": "concrete_powder",
     "item_amount": 8,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      1,
-      1,
-      1,
-      1,
-      2,
-      2,
-      2,
-      2
-    ],
-    "item_ingredients": [
-      "dye",
-      "sand",
-      "gravel"
-    ]
-  },
-  {
-    "item_name": "concrete_powder",
-    "item_amount": 8,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       1,
@@ -14787,48 +7907,9 @@
     ]
   },
   {
-    "item_name": "candle",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "string",
-      "honeycomb"
-    ]
-  },
-  {
     "item_name": "dye",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "bone_meal"
-    ]
-  },
-  {
-    "item_name": "dye",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -15396,25 +8477,6 @@
     ]
   },
   {
-    "item_name": "bread",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wheat"
-    ]
-  },
-  {
     "item_name": "cookie",
     "item_amount": 8,
     "item_how_craftable": 0,
@@ -15435,51 +8497,9 @@
     ]
   },
   {
-    "item_name": "cookie",
-    "item_amount": 8,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "wheat",
-      "cocoa_beans"
-    ]
-  },
-  {
     "item_name": "cake",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      3,
-      3,
-      3
-    ],
-    "item_ingredients": [
-      "milk_bucket",
-      "sugar",
-      "egg",
-      "wheat"
-    ]
-  },
-  {
-    "item_name": "cake",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -15520,27 +8540,6 @@
     ]
   },
   {
-    "item_name": "pumpkin_pie",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "pumpkin",
-      "sugar",
-      "egg"
-    ]
-  },
-  {
     "item_name": "mushroom_stew",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -15562,53 +8561,9 @@
     ]
   },
   {
-    "item_name": "mushroom_stew",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "brown_mushroom",
-      "red_mushroom",
-      "bowl"
-    ]
-  },
-  {
     "item_name": "rabbit_stew",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      -1,
-      0,
-      -1,
-      1,
-      2,
-      3,
-      -1,
-      4,
-      -1
-    ],
-    "item_ingredients": [
-      "cooked_rabbit",
-      "carrot",
-      "baked_potato",
-      "brown_mushroom",
-      "bowl"
-    ]
-  },
-  {
-    "item_name": "rabbit_stew",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       -1,
       0,
@@ -15672,49 +8627,9 @@
     ]
   },
   {
-    "item_name": "beetroot_soup",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      -1,
-      1,
-      -1
-    ],
-    "item_ingredients": [
-      "beetroot",
-      "bowl"
-    ]
-  },
-  {
     "item_name": "golden_apple",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "gold_ingot",
-      "apple"
-    ]
-  },
-  {
-    "item_name": "golden_apple",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -15752,26 +8667,6 @@
     ]
   },
   {
-    "item_name": "golden_carrot",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "gold_nugget",
-      "carrot"
-    ]
-  },
-  {
     "item_name": "glistering_melon_slice",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -15792,48 +8687,9 @@
     ]
   },
   {
-    "item_name": "glistering_melon_slice",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "gold_nugget",
-      "melon_slice"
-    ]
-  },
-  {
     "item_name": "sugar",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "sugar_cane"
-    ]
-  },
-  {
-    "item_name": "sugar",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -15888,25 +8744,6 @@
     ]
   },
   {
-    "item_name": "melon",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "melon_slice"
-    ]
-  },
-  {
     "item_name": "melon_seeds",
     "item_amount": 1,
     "item_how_craftable": 0,
@@ -15926,47 +8763,9 @@
     ]
   },
   {
-    "item_name": "melon_seeds",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "melon_slice"
-    ]
-  },
-  {
     "item_name": "pumpkin_seeds",
     "item_amount": 4,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "pumpkin"
-    ]
-  },
-  {
-    "item_name": "pumpkin_seeds",
-    "item_amount": 4,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -16003,48 +8802,9 @@
     ]
   },
   {
-    "item_name": "jack_o_lantern",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "carved_pumpkin",
-      "torch"
-    ]
-  },
-  {
     "item_name": "honey_block",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "honey_bottle"
-    ]
-  },
-  {
-    "item_name": "honey_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -16081,48 +8841,9 @@
     ]
   },
   {
-    "item_name": "honey_bottle",
-    "item_amount": 4,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      1,
-      1,
-      1,
-      1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "honey_block",
-      "glass_bottle"
-    ]
-  },
-  {
     "item_name": "honeycomb_block",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "honeycomb"
-    ]
-  },
-  {
-    "item_name": "honeycomb_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -16218,25 +8939,6 @@
     "item_name": "bone_meal",
     "item_amount": 3,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "bone"
-    ]
-  },
-  {
-    "item_name": "bone_meal",
-    "item_amount": 3,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       -1,
@@ -16386,47 +9088,9 @@
     ]
   },
   {
-    "item_name": "magma_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "magma_cream"
-    ]
-  },
-  {
     "item_name": "leather",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "rabbit_hide"
-    ]
-  },
-  {
-    "item_name": "leather",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -16462,47 +9126,9 @@
     ]
   },
   {
-    "item_name": "glowstone",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "glowstone_dust"
-    ]
-  },
-  {
     "item_name": "clay",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "clay_ball"
-    ]
-  },
-  {
-    "item_name": "clay",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -16538,47 +9164,9 @@
     ]
   },
   {
-    "item_name": "snow_block",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      -1,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "snowball"
-    ]
-  },
-  {
     "item_name": "snow",
     "item_amount": 6,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "item_ingredients": [
-      "snow_block"
-    ]
-  },
-  {
-    "item_name": "snow",
-    "item_amount": 6,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -16614,47 +9202,9 @@
     ]
   },
   {
-    "item_name": "packed_ice",
-    "item_amount": 1,
-    "item_how_craftable": 1,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "ice"
-    ]
-  },
-  {
     "item_name": "blue_ice",
     "item_amount": 1,
     "item_how_craftable": 0,
-    "item_shape": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "item_ingredients": [
-      "packed_ice"
-    ]
-  },
-  {
-    "item_name": "blue_ice",
-    "item_amount": 1,
-    "item_how_craftable": 1,
     "item_shape": [
       0,
       0,
@@ -18169,6 +10719,86 @@
     ],
     "item_ingredients": [
       "chainmail_boots"
+    ]
+  },
+  {
+    "item_name": "name_tag",
+    "item_amount": 1,
+    "item_how_craftable": 0,
+    "item_shape": [
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "item_ingredients": [
+      "iron_nugget",
+      "paper"
+    ]
+  },
+  {
+    "item_name": "name_tag",
+    "item_amount": 1,
+    "item_how_craftable": 0,
+    "item_shape": [
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "item_ingredients": [
+      "copper_nugget",
+      "paper"
+    ]
+  },
+  {
+    "item_name": "name_tag",
+    "item_amount": 1,
+    "item_how_craftable": 0,
+    "item_shape": [
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "item_ingredients": [
+      "gold_nugget",
+      "paper"
+    ]
+  },
+  {
+    "item_name": "firework_rocket",
+    "item_amount": 3,
+    "item_how_craftable": 0,
+    "item_shape": [
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "item_ingredients": [
+      "gunpowder",
+      "paper"
     ]
   }
 ]

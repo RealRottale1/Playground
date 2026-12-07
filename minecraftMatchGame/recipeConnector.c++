@@ -3,32 +3,37 @@
 #include <string>
 #include <vector>
 #include <array>
-#include <algorithm>
 #include <cstdint>
 #include <unordered_map>
-#include <set>
 #include <nlohmann/json.hpp>
 
-using json = nlohmann::json;
+// item_how_craftable values in mc_recipes.json
+enum recipeType : uint8_t { CRAFTING_RECIPE = 0, FURNACE_RECIPE = 2 };
 
-enum recipeType : uint8_t { CRAFT = 0, UNCRAFT = 1, FURNACE = 2 };
+// Connection types written to mc_connections.txt
+enum connectionType : uint8_t { CRAFT = 0, UNCRAFT = 1, FURNACE = 2, ADJACENT = 3 };
+
+static bool debugMode = false;
 static constexpr uint16_t EMPTY_SLOT = 0xFFFF;
+using grid = std::array<uint16_t, 9>; // item id per slot, EMPTY_SLOT if empty
 
 struct recipe {
-    uint16_t id = 0;
-    uint16_t index = 0; // position in mc_recipes.json
-    uint8_t type = 0;
-    uint8_t quantity = 1;
-    std::array<uint16_t, 9> ingredients{};
-    std::array<int8_t, 9> pattern{};
+    uint16_t index = 0;     // position in mc_recipes.json
+    uint16_t id = 0;        // result item id
+    uint8_t type = 0;       // CRAFTING_RECIPE or FURNACE_RECIPE
+    uint8_t filledSlots = 0;
+    std::string name;        // result item, for the readable label
+    std::string ingredients; // "wood_planks+stick", for the readable label
+    // The shape slid to every position it fits in the 3x3 grid. In vanilla a shaped
+    // recipe can be placed anywhere, so overlays compare every placement pair.
+    std::vector<grid> placements;
+};
 
-    // Derived at load time so comparisons never re-resolve indices.
-    std::array<uint16_t, 9> grid{};      // item id per slot, EMPTY_SLOT if empty
-    std::array<uint16_t, 9> uniqueItems{}; // sorted distinct ingredient ids
-    uint8_t uniqueCount = 0;
-    uint8_t filledSlots = 0;                // total items in the grid
-
-    std::vector<recipe*> similarRecipes{};
+struct connection {
+    uint8_t type;
+    uint16_t a;
+    uint16_t b;
+    std::string label; // human-readable, e.g. "wood_log -> wood_planks"
 };
 
 static std::unordered_map<std::string, uint16_t> itemIdMap;
@@ -43,152 +48,176 @@ uint16_t getItemId(const std::string& itemName) {
     return itemIdCount++;
 }
 
-std::unordered_map<uint16_t, std::vector<recipe*>> allRecipes() {
-    std::ifstream file("mc_recipes.json");
-    nlohmann::json data = nlohmann::json::parse(file);
+// Builds every placement of the recipe's shape inside the 3x3 grid.
+static void buildPlacements(recipe& r, const grid& stored) {
+    int minRow = 3, maxRow = -1, minCol = 3, maxCol = -1;
+    for (int i = 0; i < 9; ++i) {
+        if (stored[i] == EMPTY_SLOT) {continue;}
+        minRow = std::min(minRow, i / 3); maxRow = std::max(maxRow, i / 3);
+        minCol = std::min(minCol, i % 3); maxCol = std::max(maxCol, i % 3);
+    }
+    if (maxRow < 0) {return;} // empty shape
 
-    std::unordered_map<uint16_t, std::vector<recipe*>> recipeMap;
+    const int height = maxRow - minRow + 1;
+    const int width = maxCol - minCol + 1;
+    for (int offRow = 0; offRow + height <= 3; ++offRow) {
+        for (int offCol = 0; offCol + width <= 3; ++offCol) {
+            grid placed;
+            placed.fill(EMPTY_SLOT);
+            for (int i = 0; i < 9; ++i) {
+                if (stored[i] == EMPTY_SLOT) {continue;}
+                const int row = i / 3 - minRow + offRow;
+                const int col = i % 3 - minCol + offCol;
+                placed[row * 3 + col] = stored[i];
+            }
+            r.placements.push_back(placed);
+        }
+    }
+}
 
+std::vector<recipe> loadRecipes(const std::string& path) {
+    std::ifstream file(path);
+    if (!file) {return {};}
+    const nlohmann::json data = nlohmann::json::parse(file);
+
+    std::vector<recipe> recipes;
+    recipes.reserve(data.size());
     uint16_t nextIndex = 0;
     for (const auto& element : data) {
-        recipe* newRecipe = new recipe();
-        newRecipe->index    = nextIndex++;
-        newRecipe->id       = getItemId(element["item_name"].get<std::string>());
-        newRecipe->type     = element["item_how_craftable"].get<uint8_t>();
-        newRecipe->quantity = element["item_amount"].get<uint8_t>();
-
-        const auto& items = element["item_ingredients"];
-        newRecipe->uniqueCount = static_cast<uint8_t>(std::min<size_t>(items.size(), 9));
-        for (size_t i = 0; i < newRecipe->uniqueCount; ++i) {
-            newRecipe->ingredients[i] = getItemId(items[i].get<std::string>());
+        recipe r;
+        r.index = nextIndex++;
+        r.name = element["item_name"].get<std::string>();
+        r.id = getItemId(r.name);
+        r.type = element["item_how_craftable"].get<uint8_t>();
+        if (r.type != CRAFTING_RECIPE && r.type != FURNACE_RECIPE) {
+            std::cerr << "Skipping recipe " << r.index << ": unknown type " << +r.type << '\n';
+            continue;
         }
-        newRecipe->pattern = element["item_shape"].get<std::array<int8_t, 9>>();
 
+        std::vector<uint16_t> ingredients;
+        for (const auto& item : element["item_ingredients"]) {
+            const std::string itemName = item.get<std::string>();
+            ingredients.push_back(getItemId(itemName));
+            r.ingredients += (r.ingredients.empty() ? "" : "+") + itemName;
+        }
+        const auto pattern = element["item_shape"].get<std::array<int8_t, 9>>();
+
+        grid stored;
         for (size_t i = 0; i < 9; ++i) {
-            int8_t slot = newRecipe->pattern[i];
-            newRecipe->grid[i] = slot < 0 ? EMPTY_SLOT : newRecipe->ingredients[slot];
-            newRecipe->filledSlots += slot >= 0;
+            const int8_t slot = pattern[i];
+            const bool filled = slot >= 0 && static_cast<size_t>(slot) < ingredients.size();
+            stored[i] = filled ? ingredients[slot] : EMPTY_SLOT;
+            r.filledSlots += filled;
         }
-        // Ingredients are already distinct per recipe; sort them for a linear-time set diff.
-        std::copy_n(newRecipe->ingredients.begin(), newRecipe->uniqueCount, newRecipe->uniqueItems.begin());
-        std::sort(newRecipe->uniqueItems.begin(), newRecipe->uniqueItems.begin() + newRecipe->uniqueCount);
+        buildPlacements(r, stored);
+        recipes.push_back(std::move(r));
+    }
+    return recipes;
+}
 
-        recipeMap[newRecipe->id].push_back(newRecipe);
+// Overlays every placement of A on every placement of B and checks the adjacency rules:
+//   Rule 2: the shape grows or shrinks by exactly 1 slot, every other slot unchanged
+//           (wooden_shovel <-> wooden_hoe).
+//   Rule 3: same shape, exactly 1 filled slot holds a different item
+//           (wooden_sword <-> wooden_shovel).
+//   Rule 4: single-item recipes cannot use rule 3, or every single-item recipe would
+//           connect to every other one (bone -> bone_meal).
+static bool isAdjacent(const recipe& a, const recipe& b) {
+    if (a.filledSlots > b.filledSlots + 1 || b.filledSlots > a.filledSlots + 1) {
+        return false; // sizes differ by 2+, no single change can bridge them
+    }
+    if (a.filledSlots == b.filledSlots && a.filledSlots <= 1) {
+        return false; // same size means only rule 3 could apply, and rule 4 forbids it
     }
 
-    return recipeMap;
-}
-
-// Step 1: max(|A - B|, |B - A|) over distinct ingredients, bailing out once it exceeds 1.
-static bool ingredientsWithinOne(const recipe* a, const recipe* b) {
-    // Cheap reject: a size gap of 2+ means at least 2 items are missing on one side.
-    if (a->uniqueCount > b->uniqueCount + 1 || b->uniqueCount > a->uniqueCount + 1) {
-        return false;
-    }
-    uint8_t i = 0, j = 0, onlyA = 0, onlyB = 0;
-    while (i < a->uniqueCount && j < b->uniqueCount) {
-        uint16_t x = a->uniqueItems[i], y = b->uniqueItems[j];
-        if (x == y)      { ++i; ++j; }
-        else if (x < y)  { if (++onlyA > 1) return false; ++i; }
-        else             { if (++onlyB > 1) return false; ++j; }
-    }
-    onlyA += a->uniqueCount - i;
-    onlyB += b->uniqueCount - j;
-    return onlyA <= 1 && onlyB <= 1;
-}
-
-// Step 2: slot-by-slot comparison of actual items, bailing out on the second mismatch.
-static bool gridWithinOne(const recipe* a, const recipe* b) {
-    uint8_t diffs = 0;
-    for (size_t i = 0; i < 9; ++i) {
-        if (a->grid[i] != b->grid[i] && ++diffs > 1) {
-            return false;
-        }
-    }
-    return true;
-}
-
-// Two recipes that are each made of exactly 1 item (a single filled slot) would connect
-// just by swapping that item, so any one-item recipe could reach any other. Only allow it
-// when the two are directly chained in the JSON: one recipe's result is the other's
-// ingredient (wood_planks <- wood_log  and  wood_button <- wood_planks).
-// Recipes with more than one item in the grid (e.g. 5 diamonds) are never affected.
-static bool singleItemSwapDenied(const recipe* a, const recipe* b) {
-    if (a->filledSlots != 1 || b->filledSlots != 1) {return false;}
-    if (a->uniqueItems[0] == b->uniqueItems[0]) {return false;} // same item, nothing swapped
-    return a->id != b->uniqueItems[0] && b->id != a->uniqueItems[0];
-}
-
-static void link(recipe* a, recipe* b) {
-    a->similarRecipes.push_back(b);
-    b->similarRecipes.push_back(a);
-}
-
-void connectSimilarRecipes(std::unordered_map<uint16_t, std::vector<recipe*>>& cRecipes) {
-    // Bucket by type: crafting, uncrafting and furnace recipes never mix.
-    std::array<std::vector<recipe*>, 3> byType;
-    for (auto& [id, list] : cRecipes) {
-        for (recipe* r : list) {
-            if (r->type < byType.size()) {
-                byType[r->type].push_back(r);
+    for (const grid& ga : a.placements) {
+        for (const grid& gb : b.placements) {
+            uint8_t changes = 0;
+            for (size_t i = 0; i < 9 && changes <= 1; ++i) {
+                changes += ga[i] != gb[i];
+            }
+            // Exactly one slot differs: an empty<->filled slot is rule 2, a
+            // filled<->filled slot is rule 3. The size checks above already make
+            // sure rule 3 is never applied to single-item recipes.
+            if (changes == 1) {
+                return true;
             }
         }
     }
-
-    for (auto& bucket : byType) {
-        for (size_t i = 0; i < bucket.size(); ++i) {
-            for (size_t j = i + 1; j < bucket.size(); ++j) {
-                recipe* a = bucket[i];
-                recipe* b = bucket[j];
-                if (ingredientsWithinOne(a, b) && gridWithinOne(a, b) &&
-                    !singleItemSwapDenied(a, b)) {
-                    link(a, b);
-                }
-            }
-        }
-    }
+    return false;
 }
 
-// Human-readable dump: "name name type" (0=craft, 1=uncraft, 2=furnace).
-// Several recipe pairs can share the same names and type, so identical lines are
-// written once. The full per-recipe graph stays in similarRecipes.
-bool writeConnections(const std::unordered_map<uint16_t, std::vector<recipe*>>& cRecipes,
-                      const std::string& path) {
-    std::vector<std::string> names(itemIdCount);
-    for (const auto& [name, id] : itemIdMap) {
-        names[id] = name;
+std::vector<connection> buildConnections(const std::vector<recipe>& recipes) {
+    std::vector<connection> connections;
+
+    // Base connections: each recipe links its own input and output.
+    for (const recipe& r : recipes) {
+        if (r.type == CRAFTING_RECIPE) {
+            connections.push_back({CRAFT, r.index, r.index, r.ingredients + " -> " + r.name});
+            connections.push_back({UNCRAFT, r.index, r.index, r.name + " -> " + r.ingredients}); // derived from the craft
+        } else {
+            connections.push_back({FURNACE, r.index, r.index, r.ingredients + " -> " + r.name});
+        }
     }
-    std::set<std::string> lines;
-    for (const auto& [id, list] : cRecipes) {
-        for (const recipe* a : list) {
-            for (const recipe* b : a->similarRecipes) {
-                const std::string& x = names[a->id];
-                const std::string& y = names[b->id];
-                lines.insert((x < y ? x + ' ' + y : y + ' ' + x) + ' ' + std::to_string(a->type));
+
+    // Adjacent connections: crafting recipes only, each pair written once.
+    std::vector<const recipe*> crafts;
+    for (const recipe& r : recipes) {
+        if (r.type == CRAFTING_RECIPE) {
+            crafts.push_back(&r);
+        }
+    }
+    for (size_t i = 0; i < crafts.size(); ++i) {
+        for (size_t j = i + 1; j < crafts.size(); ++j) {
+            if (isAdjacent(*crafts[i], *crafts[j])) {
+                connections.push_back({ADJACENT, crafts[i]->index, crafts[j]->index,
+                                       crafts[i]->name + " <-> " + crafts[j]->name});
             }
         }
     }
+    return connections;
+}
+
+// One line per connection: type:indexA:indexB (indices into mc_recipes.json).
+// Craft, uncraft and furnace are self-links (indexA == indexB).
+bool writeConnections(const std::vector<connection>& connections, const std::string& path) {
     std::ofstream out(path);
     if (!out) {return false;}
-    for (const std::string& line : lines) {
-        out << line << '\n';
+    for (const auto& [key, _] : itemIdMap) {
+        out << key << ':';
+    }
+    out << '\n';
+    for (const connection& c : connections) {
+        out << +c.type << ':' << c.a << ':' << c.b;
+        if (debugMode) {
+            out << " | " << c.label;
+        }
+        out << '\n';
     }
     return true;
 }
 
-int recipeConnector() {
-    std::unordered_map<uint16_t, std::vector<recipe*>> cRecipes = allRecipes();
-    if (cRecipes.empty()) {return 1;}
-
-    connectSimilarRecipes(cRecipes);
-    if (!writeConnections(cRecipes, "mc_connections.txt")) {return 2;}
-
-    // Remember to free heap memory when shutting down:
-    for (auto& [id, list] : cRecipes) {
-        for (recipe* r : list) {
-            delete r;
-        }
+int main() {
+    const std::vector<recipe> recipes = loadRecipes("mc_recipes.json");
+    if (recipes.empty()) {
+        std::cerr << "No recipes loaded from mc_recipes.json\n";
+        return 1;
     }
 
+    const std::vector<connection> connections = buildConnections(recipes);
+    if (!writeConnections(connections, "mc_connections.txt")) {
+        std::cerr << "Could not write mc_connections.txt\n";
+        return 2;
+    }
+
+    std::array<size_t, 4> counts{};
+    for (const connection& c : connections) {
+        ++counts[c.type];
+    }
+    std::cout << "Craft: " << counts[CRAFT] << "  Uncraft: " << counts[UNCRAFT]
+              << "  Furnace: " << counts[FURNACE] << "  Adjacent: " << counts[ADJACENT] << '\n';
+    std::cout << "Executed!" << std::endl;
     return 0;
 }
+
+// g++ -std=c++17 -I/opt/homebrew/include recipeConnector.c++ -o recipeConnector && ./recipeConnector

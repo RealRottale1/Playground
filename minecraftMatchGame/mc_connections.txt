@@ -1,269 +1,1205 @@
-andesite granite 0
-andesite granite 1
-bamboo wood_planks 0
-blaze_powder end_rod 0
-blaze_powder end_rod 1
-bone_meal dye 0
-bone_meal dye 1
-bordure_indented_banner_pattern creeper_banner_pattern 0
-bordure_indented_banner_pattern creeper_banner_pattern 1
-bordure_indented_banner_pattern field_masoned_banner_pattern 0
-bordure_indented_banner_pattern field_masoned_banner_pattern 1
-bordure_indented_banner_pattern flower_banner_pattern 0
-bordure_indented_banner_pattern flower_banner_pattern 1
-bordure_indented_banner_pattern mojang_banner_pattern 0
-bordure_indented_banner_pattern mojang_banner_pattern 1
-bordure_indented_banner_pattern mossy_cobblestone 0
-bordure_indented_banner_pattern mossy_cobblestone 1
-bordure_indented_banner_pattern mossy_stone_bricks 0
-bordure_indented_banner_pattern mossy_stone_bricks 1
-bordure_indented_banner_pattern skull_banner_pattern 0
-bordure_indented_banner_pattern skull_banner_pattern 1
-bread cookie 0
-bread cookie 1
-brush copper_sword 0
-brush copper_sword 1
-bundle candle 0
-bundle candle 1
-campfire campfire 0
-campfire soul_campfire 0
-campfire soul_campfire 1
-carrot_on_a_stick warped_fungus_on_a_stick 0
-carrot_on_a_stick warped_fungus_on_a_stick 1
-cauldron iron_chestplate 0
-cauldron iron_chestplate 1
-chest jukebox 0
-chest jukebox 1
-chest note_block 0
-chest note_block 1
-chest_minecart furnace_minecart 0
-chest_minecart furnace_minecart 1
-chest_minecart hopper_minecart 0
-chest_minecart hopper_minecart 1
-chest_minecart tnt_minecart 0
-chest_minecart tnt_minecart 1
-chest_minecart trapped_chest 0
-chest_minecart trapped_chest 1
-chest_minecart wood_chest_boat 0
-chest_minecart wood_chest_boat 1
-copper_axe copper_hoe 0
-copper_axe copper_hoe 1
-copper_bars copper_helmet 0
-copper_bars copper_helmet 1
-copper_block copper_chest 0
-copper_block copper_chestplate 0
-copper_boots copper_helmet 0
-copper_boots copper_helmet 1
-copper_hoe copper_pickaxe 0
-copper_hoe copper_pickaxe 1
-copper_ingot copper_lantern 0
-copper_ingot copper_nugget 0
-copper_shovel copper_sword 0
-copper_shovel copper_sword 1
-copper_shovel diamond_shovel 0
-copper_shovel diamond_shovel 1
-copper_shovel golden_shovel 0
-copper_shovel golden_shovel 1
-copper_shovel iron_shovel 0
-copper_shovel iron_shovel 1
-copper_shovel stone_shovel 0
-copper_shovel stone_shovel 1
-copper_shovel wooden_shovel 0
-copper_shovel wooden_shovel 1
-copper_spear diamond_spear 0
-copper_spear diamond_spear 1
-copper_spear golden_spear 0
-copper_spear golden_spear 1
-copper_spear iron_spear 0
-copper_spear iron_spear 1
-copper_spear stone_spear 0
-copper_spear stone_spear 1
-copper_spear wooden_spear 0
-copper_spear wooden_spear 1
-copper_sword lightning_rod 0
-copper_sword lightning_rod 1
-copper_torch copper_torch 0
-creeper_banner_pattern field_masoned_banner_pattern 0
-creeper_banner_pattern field_masoned_banner_pattern 1
-creeper_banner_pattern flower_banner_pattern 0
-creeper_banner_pattern flower_banner_pattern 1
-creeper_banner_pattern mojang_banner_pattern 0
-creeper_banner_pattern mojang_banner_pattern 1
-creeper_banner_pattern skull_banner_pattern 0
-creeper_banner_pattern skull_banner_pattern 1
-dark_prismarine prismarine_bricks 0
-dark_prismarine prismarine_bricks 1
-diamond_axe diamond_hoe 0
-diamond_axe diamond_hoe 1
-diamond_block diamond_chestplate 0
-diamond_boots diamond_helmet 0
-diamond_boots diamond_helmet 1
-diamond_hoe diamond_pickaxe 0
-diamond_hoe diamond_pickaxe 1
-diamond_shovel diamond_sword 0
-diamond_shovel diamond_sword 1
-diamond_shovel golden_shovel 0
-diamond_shovel golden_shovel 1
-diamond_shovel iron_shovel 0
-diamond_shovel iron_shovel 1
-diamond_shovel stone_shovel 0
-diamond_shovel stone_shovel 1
-diamond_shovel wooden_shovel 0
-diamond_shovel wooden_shovel 1
-diamond_spear golden_spear 0
-diamond_spear golden_spear 1
-diamond_spear iron_spear 0
-diamond_spear iron_spear 1
-diamond_spear stone_spear 0
-diamond_spear stone_spear 1
-diamond_spear wooden_spear 0
-diamond_spear wooden_spear 1
-dispenser dropper 0
-dispenser dropper 1
-dropper furnace 0
-dropper furnace 1
-dye lapis_lazuli 0
-field_masoned_banner_pattern flower_banner_pattern 0
-field_masoned_banner_pattern flower_banner_pattern 1
-field_masoned_banner_pattern mojang_banner_pattern 0
-field_masoned_banner_pattern mojang_banner_pattern 1
-field_masoned_banner_pattern skull_banner_pattern 0
-field_masoned_banner_pattern skull_banner_pattern 1
-fire_charge fire_charge 0
-flint_and_steel heavy_weighted_pressure_plate 0
-flint_and_steel heavy_weighted_pressure_plate 1
-flint_and_steel iron_nugget 0
-flower_banner_pattern mojang_banner_pattern 0
-flower_banner_pattern mojang_banner_pattern 1
-flower_banner_pattern skull_banner_pattern 0
-flower_banner_pattern skull_banner_pattern 1
-furnace_minecart hopper_minecart 0
-furnace_minecart hopper_minecart 1
-furnace_minecart tnt_minecart 0
-furnace_minecart tnt_minecart 1
-glistering_melon_slice gold_ingot 0
-glistering_melon_slice golden_carrot 0
-glistering_melon_slice golden_carrot 1
-gold_block golden_apple 0
-gold_block golden_chestplate 0
-gold_ingot gold_nugget 0
-gold_ingot golden_carrot 0
-gold_nugget light_weighted_pressure_plate 0
-golden_axe golden_hoe 0
-golden_axe golden_hoe 1
-golden_boots golden_helmet 0
-golden_boots golden_helmet 1
-golden_hoe golden_pickaxe 0
-golden_hoe golden_pickaxe 1
-golden_shovel golden_sword 0
-golden_shovel golden_sword 1
-golden_shovel iron_shovel 0
-golden_shovel iron_shovel 1
-golden_shovel stone_shovel 0
-golden_shovel stone_shovel 1
-golden_shovel wooden_shovel 0
-golden_shovel wooden_shovel 1
-golden_spear iron_spear 0
-golden_spear iron_spear 1
-golden_spear stone_spear 0
-golden_spear stone_spear 1
-golden_spear wooden_spear 0
-golden_spear wooden_spear 1
-heavy_weighted_pressure_plate iron_nugget 0
-hopper_minecart tnt_minecart 0
-hopper_minecart tnt_minecart 1
-iron_axe iron_hoe 0
-iron_axe iron_hoe 1
-iron_bars iron_helmet 0
-iron_bars iron_helmet 1
-iron_bars minecart 0
-iron_bars minecart 1
-iron_block iron_chestplate 0
-iron_boots iron_helmet 0
-iron_boots iron_helmet 1
-iron_boots minecart 0
-iron_boots minecart 1
-iron_hoe iron_pickaxe 0
-iron_hoe iron_pickaxe 1
-iron_ingot iron_nugget 0
-iron_ingot lantern 0
-iron_ingot soul_lantern 0
-iron_shovel iron_sword 0
-iron_shovel iron_sword 1
-iron_shovel stone_shovel 0
-iron_shovel stone_shovel 1
-iron_shovel tripwire_hook 0
-iron_shovel tripwire_hook 1
-iron_shovel wooden_shovel 0
-iron_shovel wooden_shovel 1
-iron_spear stone_spear 0
-iron_spear stone_spear 1
-iron_spear wooden_spear 0
-iron_spear wooden_spear 1
-item_frame painting 0
-item_frame painting 1
-jukebox note_block 0
-jukebox note_block 1
-lantern soul_lantern 0
-lantern soul_lantern 1
-leather_boots leather_helmet 0
-leather_boots leather_helmet 1
-leather_chestplate leather_horse_armor 0
-leather_chestplate leather_horse_armor 1
-lightning_rod spyglass 0
-lightning_rod spyglass 1
-mojang_banner_pattern skull_banner_pattern 0
-mojang_banner_pattern skull_banner_pattern 1
-moss_carpet mossy_cobblestone 0
-moss_carpet mossy_stone_bricks 0
-mossy_cobblestone mossy_cobblestone 0
-mossy_cobblestone mossy_stone_bricks 0
-mossy_cobblestone mossy_stone_bricks 1
-mossy_stone_bricks mossy_stone_bricks 0
-rabbit_stew rabbit_stew 0
-redstone_lamp target 0
-redstone_lamp target 1
-redstone_torch torch 0
-redstone_torch torch 1
-smooth_stone stone 2
-soul_campfire soul_campfire 0
-soul_torch soul_torch 0
-soul_torch torch 0
-soul_torch torch 1
-stick wood_button 0
-stick wood_button 1
-stick wooden_sword 0
-stick wooden_sword 1
-stone_axe stone_hoe 0
-stone_axe stone_hoe 1
-stone_button stone_pressure_plate 0
-stone_button stone_pressure_plate 1
-stone_hoe stone_pickaxe 0
-stone_hoe stone_pickaxe 1
-stone_pressure_plate stone_slab 0
-stone_pressure_plate stone_slab 1
-stone_shovel stone_sword 0
-stone_shovel stone_sword 1
-stone_shovel wooden_shovel 0
-stone_shovel wooden_shovel 1
-stone_spear wooden_spear 0
-stone_spear wooden_spear 1
-torch torch 0
-trapped_chest wood_chest_boat 0
-trapped_chest wood_chest_boat 1
-wood_boat wood_trapdoor 0
-wood_boat wood_trapdoor 1
-wood_button wood_planks 0
-wood_button wood_planks 1
-wood_button wood_pressure_plate 0
-wood_button wood_pressure_plate 1
-wood_pressure_plate wood_slab 0
-wood_pressure_plate wood_slab 1
-wood_sign wood_trapdoor 0
-wood_sign wood_trapdoor 1
-wooden_axe wooden_hoe 0
-wooden_axe wooden_hoe 1
-wooden_hoe wooden_pickaxe 0
-wooden_hoe wooden_pickaxe 1
-wooden_shovel wooden_sword 0
-wooden_shovel wooden_sword 1
+chainmail_boots:chainmail_chestplate:chainmail_helmet:salmon:rabbit:mutton:cooked_mutton:porkchop:cooked_porkchop:potato:chorus_fruit:kelp:wet_sponge:name_tag:sea_pickle:cactus:glazed_terracotta:netherrack:cracked_stone_bricks:smooth_basalt:ancient_debris:nether_quartz_ore:lapis_ore:emerald_ore:coal_ore:ice:packed_ice:snow:snowball:nether_wart_block:slime_block:dried_kelp:honeycomb_block:honey_block:jack_o_lantern:pumpkin_seeds:melon_seeds:melon:honey_bottle:melon_slice:golden_carrot:apple:golden_apple:beetroot_soup:cooked_rabbit:rabbit_stew:red_mushroom:mushroom_stew:pumpkin:pumpkin_pie:cookie:rose_bush:peony:lilac:sunflower:closed_eyeblossom:open_eyeblossom:wildflowers:pink_petals:lily_of_the_valley:carved_pumpkin:white_tulip:red_tulip:azure_bluet:allium:poppy:dandelion:beetroot:cocoa_beans:bone_meal:concrete_powder:terracotta:iron_horse_armor:stained_terracotta:glass_pane:carpet:field_masoned_banner_pattern:enchanted_golden_apple:mojang_banner_pattern:creeper_head:creeper_banner_pattern:pink_tulip:flower_banner_pattern:sugar_cane:disc_fragment_5:music_disc_5:glass_bottle:sugar:brown_mushroom:spider_eye:fermented_spider_eye:shulker_box:nautilus_shell:cracked_nether_bricks:bordure_indented_banner_pattern:nether_star:chicken:beacon:respawn_anchor:ghast_tear:fire_charge:dried_kelp_block:magma_cream:ender_pearl:ender_eye:obsidian:bone_block:enchanting_table:crying_obsidian:calibrated_sculk_sensor:iron_ore:activator_rail:bone:powered_rail:firework_rocket:rail:gunpowder:glowstone:daylight_detector:observer:dropper:redstone_torch:lever:stonecutter:cauldron:prismarine_slab:light_weighted_pressure_plate:leather:iron_trapdoor:anvil:quartz:copper_chain:amethyst_shard:stone_pressure_plate:lightning_rod:target:crafting_table:copper_bulb:red_nether_brick_wall:red_sandstone_wall:diamond_boots:iron_nugget:sandstone_wall:andesite_wall:copper_torch:stone_brick_wall:mossy_cobblestone_wall:polished_diorite_slab:cobblestone_wall:cut_copper_slab:cut_copper:cut_copper_stairs:resin_brick_stairs:tuff_brick_stairs:stained_glass:comparator:polished_tuff_slab:tuff_stairs:prismarine_brick_slab:prismarine_brick_stairs:diamond_shovel:red_nether_brick_stairs:mud_brick_slab:clay_ball:mud_brick_stairs:soul_soil:nether_brick:brick_stairs:smooth_red_sandstone_stairs:brewing_stand:red_sandstone_stairs:bucket:smooth_sandstone:copper_lantern:smooth_sandstone_stairs:andesite_slab:raw_iron_block:smooth_red_sandstone:andesite_stairs:tuff_brick_wall:diorite_slab:smooth_quartz:polished_granite_slab:polished_granite_stairs:pointed_dripstone:granite_slab:mossy_stone_brick_slab:mossy_stone_brick_stairs:redstone_ore:mossy_cobblestone_slab:resin_bricks:mossy_cobblestone_stairs:iron_bars:cobblestone_stairs:sticky_piston:stone_stairs:blue_orchid:lead:iron_pickaxe:piston:wind_charge:pale_moss_block:pale_moss_carpet:moss_carpet:coarse_dirt:amethyst_block:cut_sandstone_slab:fishing_rod:copper_nugget:dripstone_block:resin_brick_slab:heavy_weighted_pressure_plate:chiseled_resin_bricks:nether_brick_stairs:prismarine_wall:resin_brick:tnt:end_stone:copper_bars:clay:gold_block:end_stone_bricks:cod:purpur_slab:mud_brick_wall:polished_andesite_stairs:chest:stone_brick_stairs:quartz_slab:diamond_ore:chiseled_quartz_block:nether_brick_wall:quartz_pillar:basalt:nether_brick_slab:quartz_block:prismarine_crystals:polished_tuff_wall:sea_lantern:bookshelf:ink_sac:blast_furnace:quartz_bricks:prismarine_bricks:breeze_rod:smooth_stone:popped_chorus_fruit:prismarine_shard:quartz_stairs:prismarine:brush:fletching_table:smoker:mud_bricks:wheat:cooked_cod:packed_mud:detector_rail:cobblestone_slab:jukebox:decorated_pot:flower_pot:end_stone_brick_slab:brick:nether_bricks:leather_helmet:red_sandstone_slab:tinted_glass:bricks:stripped_bamboo_block:cut_red_sandstone:red_sand:milk_bucket:red_sandstone:chiseled_sandstone:stone_slab:cut_sandstone:dispenser:furnace_minecart:sand:polished_basalt:tuff_brick_slab:iron_door:pitcher_plant:tuff_slab:tuff:polished_tuff:golden_boots:polished_andesite:copper_grate:polished_diorite:copper_leggings:polished_granite:snow_block:painting:chiseled_copper:andesite:chiseled_tuff_bricks:diorite:chiseled_stone_bricks:blaze_powder:moss_block:smooth_sandstone_slab:iron_hoe:vine:leather_leggings:mossy_cobblestone:mud:iron_block:raw_iron:netherite_scrap:flint:grindstone:dark_prismarine:leather_horse_armor:netherite_ingot:chainmail_leggings:cooked_beef:ender_chest:smooth_quartz_slab:copper_axe:diamond_spear:iron_chestplate:emerald:charcoal:chest_minecart:copper_block:trapped_chest:creaking_heart:sandstone_stairs:stick:copper_chest:end_stone_brick_wall:nether_gold_ore:heart_of_the_sea:bamboo_block:granite_wall:blaze_rod:wooden_shovel:coal_block:purpur_block:raw_copper_block:hopper_minecart:tnt_minecart:smooth_red_sandstone_slab:recovery_compass:compass:wood_stairs:composter:wood_sign:flint_and_steel:soul_sand:stone_brick_slab:wood_log:diamond_sword:brick_wall:redstone_block:wood_fence:stone_axe:bundle:chiseled_red_sandstone:heavy_core:mossy_stone_brick_wall:mace:stained_glass_pane:harness:glowstone_dust:golden_pickaxe:smooth_stone_slab:copper_ore:copper_chestplate:saddle:copper_trapdoor:stone:dirt:wood_planks:egg:armadillo_scute:wolf_armor:shield:chiseled_nether_bricks:iron_boots:honeycomb:spyglass:gold_nugget:golden_leggings:golden_chestplate:wither_rose:minecart:diamond_block:netherite_block:leather_boots:golden_shovel:stripped_wood:copper_helmet:banner:leather_chestplate:redstone_lamp:diamond_hoe:lapis_lazuli:shulker_shell:golden_hoe:wood_shelf:end_stone_brick_stairs:golden_sword:cooked_chicken:diorite_stairs:end_rod:slime_ball:iron_sword:feather:gold_ingot:copper_spear:polished_diorite_stairs:copper_hoe:tuff_wall:sandstone_slab:copper_shovel:cooked_salmon:granite_stairs:iron_axe:copper_pickaxe:stone_hoe:nether_brick_fence:iron_leggings:book:bamboo:diorite_wall:stone_shovel:mossy_stone_bricks:wooden_sword:lapis_block:soul_torch:writable_book:lantern:bamboo_mosaic_slab:stone_bricks:copper_ingot:wooden_spear:lectern:oxeye_daisy:resin_clump:sponge:wood_chest_boat:bed:hopper:red_nether_brick_slab:cartography_table:warped_fungus:polished_andesite_slab:soul_campfire:candle:glow_item_frame:shears:wood_door:glistering_melon_slice:armor_stand:raw_copper:clock:golden_horse_armor:wool:dye:campfire:iron_ingot:magma_block:copper_sword:emerald_block:cobblestone:crafter:wood_trapdoor:wood:item_frame:carrot:wood_slab:polished_tuff_stairs:smooth_quartz_stairs:cake:crossbow:stripped_wood_log:beef:wooden_axe:prismarine_stairs:stone_spear:wither_skeleton_skull:torch:raw_gold_block:brick_slab:wooden_pickaxe:blue_ice:stone_button:iron_helmet:coal:lodestone:granite:spectral_arrow:cut_red_sandstone_slab:carrot_on_a_stick:smithing_table:skull_banner_pattern:wooden_hoe:baked_potato:string:bread:map:end_crystal:golden_spear:nether_wart:sandstone:paper:diamond_axe:wood_hanging_sign:note_block:resin_brick_wall:redstone:diamond:turtle_helmet:barrel:bow:diamond_leggings:echo_shard:chiseled_bookshelf:wood_fence_gate:cornflower:glow_ink_sac:stone_sword:ladder:raw_gold:dark_prismarine_slab:torchflower:purpur_pillar:bamboo_mosaic_stairs:turtle_scute:soul_lantern:wood_boat:golden_helmet:dark_prismarine_stairs:rabbit_hide:furnace:cactus_flower:iron_chain:gravel:resin_block:warped_fungus_on_a_stick:bamboo_mosaic:chiseled_tuff:wood_button:diamond_helmet:purpur_stairs:red_nether_bricks:tripwire_hook:gold_ore:diamond_chestplate:scaffolding:diamond_pickaxe:loom:stone_pickaxe:iron_spear:wood_pressure_plate:golden_axe:bowl:arrow:sculk_sensor:hay_block:copper_door:conduit:glass:tuff_bricks:orange_tulip:beehive:iron_shovel:copper_boots:repeater:
+0:0:0
+1:0:0
+0:1:1
+1:1:1
+0:2:2
+1:2:2
+0:3:3
+1:3:3
+0:4:4
+1:4:4
+0:5:5
+1:5:5
+0:6:6
+1:6:6
+0:7:7
+1:7:7
+0:8:8
+1:8:8
+0:9:9
+1:9:9
+0:10:10
+1:10:10
+0:11:11
+1:11:11
+0:12:12
+1:12:12
+0:13:13
+1:13:13
+0:14:14
+1:14:14
+0:15:15
+1:15:15
+0:16:16
+1:16:16
+0:17:17
+1:17:17
+0:18:18
+1:18:18
+0:19:19
+1:19:19
+0:20:20
+1:20:20
+0:21:21
+1:21:21
+0:22:22
+1:22:22
+0:23:23
+1:23:23
+0:24:24
+1:24:24
+0:25:25
+1:25:25
+0:26:26
+1:26:26
+0:27:27
+1:27:27
+0:28:28
+1:28:28
+0:29:29
+1:29:29
+0:30:30
+1:30:30
+0:31:31
+1:31:31
+0:32:32
+1:32:32
+0:33:33
+1:33:33
+0:34:34
+1:34:34
+0:35:35
+1:35:35
+0:36:36
+1:36:36
+0:37:37
+1:37:37
+0:38:38
+1:38:38
+0:39:39
+1:39:39
+0:40:40
+1:40:40
+0:41:41
+1:41:41
+0:42:42
+1:42:42
+0:43:43
+1:43:43
+0:44:44
+1:44:44
+0:45:45
+1:45:45
+0:46:46
+1:46:46
+0:47:47
+1:47:47
+0:48:48
+1:48:48
+0:49:49
+1:49:49
+0:50:50
+1:50:50
+0:51:51
+1:51:51
+0:52:52
+1:52:52
+0:53:53
+1:53:53
+0:54:54
+1:54:54
+0:55:55
+1:55:55
+0:56:56
+1:56:56
+0:57:57
+1:57:57
+0:58:58
+1:58:58
+0:59:59
+1:59:59
+0:60:60
+1:60:60
+0:61:61
+1:61:61
+0:62:62
+1:62:62
+0:63:63
+1:63:63
+0:64:64
+1:64:64
+0:65:65
+1:65:65
+0:66:66
+1:66:66
+0:67:67
+1:67:67
+0:68:68
+1:68:68
+0:69:69
+1:69:69
+0:70:70
+1:70:70
+0:71:71
+1:71:71
+0:72:72
+1:72:72
+0:73:73
+1:73:73
+0:74:74
+1:74:74
+0:75:75
+1:75:75
+0:76:76
+1:76:76
+0:77:77
+1:77:77
+0:78:78
+1:78:78
+0:79:79
+1:79:79
+0:80:80
+1:80:80
+0:81:81
+1:81:81
+0:82:82
+1:82:82
+0:83:83
+1:83:83
+0:84:84
+1:84:84
+0:85:85
+1:85:85
+0:86:86
+1:86:86
+0:87:87
+1:87:87
+0:88:88
+1:88:88
+0:89:89
+1:89:89
+0:90:90
+1:90:90
+0:91:91
+1:91:91
+0:92:92
+1:92:92
+0:93:93
+1:93:93
+0:94:94
+1:94:94
+0:95:95
+1:95:95
+0:96:96
+1:96:96
+0:97:97
+1:97:97
+0:98:98
+1:98:98
+0:99:99
+1:99:99
+0:100:100
+1:100:100
+0:101:101
+1:101:101
+0:102:102
+1:102:102
+0:103:103
+1:103:103
+0:104:104
+1:104:104
+0:105:105
+1:105:105
+0:106:106
+1:106:106
+0:107:107
+1:107:107
+0:108:108
+1:108:108
+0:109:109
+1:109:109
+0:110:110
+1:110:110
+0:111:111
+1:111:111
+0:112:112
+1:112:112
+0:113:113
+1:113:113
+0:114:114
+1:114:114
+0:115:115
+1:115:115
+0:116:116
+1:116:116
+0:117:117
+1:117:117
+0:118:118
+1:118:118
+0:119:119
+1:119:119
+0:120:120
+1:120:120
+0:121:121
+1:121:121
+0:122:122
+1:122:122
+0:123:123
+1:123:123
+0:124:124
+1:124:124
+0:125:125
+1:125:125
+0:126:126
+1:126:126
+0:127:127
+1:127:127
+0:128:128
+1:128:128
+0:129:129
+1:129:129
+0:130:130
+1:130:130
+0:131:131
+1:131:131
+0:132:132
+1:132:132
+0:133:133
+1:133:133
+0:134:134
+1:134:134
+0:135:135
+1:135:135
+0:136:136
+1:136:136
+0:137:137
+1:137:137
+0:138:138
+1:138:138
+0:139:139
+1:139:139
+0:140:140
+1:140:140
+0:141:141
+1:141:141
+0:142:142
+1:142:142
+0:143:143
+1:143:143
+0:144:144
+1:144:144
+0:145:145
+1:145:145
+0:146:146
+1:146:146
+0:147:147
+1:147:147
+0:148:148
+1:148:148
+0:149:149
+1:149:149
+0:150:150
+1:150:150
+0:151:151
+1:151:151
+0:152:152
+1:152:152
+0:153:153
+1:153:153
+0:154:154
+1:154:154
+0:155:155
+1:155:155
+0:156:156
+1:156:156
+0:157:157
+1:157:157
+0:158:158
+1:158:158
+0:159:159
+1:159:159
+0:160:160
+1:160:160
+0:161:161
+1:161:161
+0:162:162
+1:162:162
+0:163:163
+1:163:163
+0:164:164
+1:164:164
+0:165:165
+1:165:165
+0:166:166
+1:166:166
+0:167:167
+1:167:167
+0:168:168
+1:168:168
+0:169:169
+1:169:169
+0:170:170
+1:170:170
+0:171:171
+1:171:171
+0:172:172
+1:172:172
+0:173:173
+1:173:173
+0:174:174
+1:174:174
+0:175:175
+1:175:175
+0:176:176
+1:176:176
+0:177:177
+1:177:177
+0:178:178
+1:178:178
+0:179:179
+1:179:179
+0:180:180
+1:180:180
+0:181:181
+1:181:181
+0:182:182
+1:182:182
+0:183:183
+1:183:183
+0:184:184
+1:184:184
+0:185:185
+1:185:185
+0:186:186
+1:186:186
+0:187:187
+1:187:187
+0:188:188
+1:188:188
+0:189:189
+1:189:189
+0:190:190
+1:190:190
+0:191:191
+1:191:191
+0:192:192
+1:192:192
+0:193:193
+1:193:193
+0:194:194
+1:194:194
+0:195:195
+1:195:195
+0:196:196
+1:196:196
+0:197:197
+1:197:197
+0:198:198
+1:198:198
+0:199:199
+1:199:199
+0:200:200
+1:200:200
+0:201:201
+1:201:201
+0:202:202
+1:202:202
+0:203:203
+1:203:203
+0:204:204
+1:204:204
+0:205:205
+1:205:205
+0:206:206
+1:206:206
+0:207:207
+1:207:207
+0:208:208
+1:208:208
+0:209:209
+1:209:209
+0:210:210
+1:210:210
+0:211:211
+1:211:211
+0:212:212
+1:212:212
+0:213:213
+1:213:213
+0:214:214
+1:214:214
+0:215:215
+1:215:215
+0:216:216
+1:216:216
+0:217:217
+1:217:217
+0:218:218
+1:218:218
+0:219:219
+1:219:219
+0:220:220
+1:220:220
+0:221:221
+1:221:221
+0:222:222
+1:222:222
+0:223:223
+1:223:223
+0:224:224
+1:224:224
+0:225:225
+1:225:225
+0:226:226
+1:226:226
+0:227:227
+1:227:227
+0:228:228
+1:228:228
+0:229:229
+1:229:229
+0:230:230
+1:230:230
+0:231:231
+1:231:231
+0:232:232
+1:232:232
+0:233:233
+1:233:233
+0:234:234
+1:234:234
+0:235:235
+1:235:235
+0:236:236
+1:236:236
+0:237:237
+1:237:237
+0:238:238
+1:238:238
+0:239:239
+1:239:239
+0:240:240
+1:240:240
+0:241:241
+1:241:241
+0:242:242
+1:242:242
+0:243:243
+1:243:243
+0:244:244
+1:244:244
+0:245:245
+1:245:245
+0:246:246
+1:246:246
+0:247:247
+1:247:247
+0:248:248
+1:248:248
+0:249:249
+1:249:249
+0:250:250
+1:250:250
+0:251:251
+1:251:251
+0:252:252
+1:252:252
+0:253:253
+1:253:253
+0:254:254
+1:254:254
+0:255:255
+1:255:255
+0:256:256
+1:256:256
+0:257:257
+1:257:257
+0:258:258
+1:258:258
+0:259:259
+1:259:259
+0:260:260
+1:260:260
+0:261:261
+1:261:261
+0:262:262
+1:262:262
+0:263:263
+1:263:263
+0:264:264
+1:264:264
+0:265:265
+1:265:265
+0:266:266
+1:266:266
+0:267:267
+1:267:267
+0:268:268
+1:268:268
+0:269:269
+1:269:269
+0:270:270
+1:270:270
+0:271:271
+1:271:271
+0:272:272
+1:272:272
+0:273:273
+1:273:273
+0:274:274
+1:274:274
+0:275:275
+1:275:275
+0:276:276
+1:276:276
+0:277:277
+1:277:277
+0:278:278
+1:278:278
+0:279:279
+1:279:279
+0:280:280
+1:280:280
+0:281:281
+1:281:281
+0:282:282
+1:282:282
+0:283:283
+1:283:283
+0:284:284
+1:284:284
+0:285:285
+1:285:285
+0:286:286
+1:286:286
+0:287:287
+1:287:287
+0:288:288
+1:288:288
+0:289:289
+1:289:289
+0:290:290
+1:290:290
+0:291:291
+1:291:291
+0:292:292
+1:292:292
+0:293:293
+1:293:293
+0:294:294
+1:294:294
+0:295:295
+1:295:295
+0:296:296
+1:296:296
+0:297:297
+1:297:297
+0:298:298
+1:298:298
+0:299:299
+1:299:299
+0:300:300
+1:300:300
+0:301:301
+1:301:301
+0:302:302
+1:302:302
+0:303:303
+1:303:303
+0:304:304
+1:304:304
+0:305:305
+1:305:305
+0:306:306
+1:306:306
+0:307:307
+1:307:307
+0:308:308
+1:308:308
+0:309:309
+1:309:309
+0:310:310
+1:310:310
+0:311:311
+1:311:311
+0:312:312
+1:312:312
+0:313:313
+1:313:313
+0:314:314
+1:314:314
+0:315:315
+1:315:315
+0:316:316
+1:316:316
+0:317:317
+1:317:317
+0:318:318
+1:318:318
+0:319:319
+1:319:319
+0:320:320
+1:320:320
+0:321:321
+1:321:321
+0:322:322
+1:322:322
+0:323:323
+1:323:323
+0:324:324
+1:324:324
+0:325:325
+1:325:325
+0:326:326
+1:326:326
+0:327:327
+1:327:327
+0:328:328
+1:328:328
+0:329:329
+1:329:329
+0:330:330
+1:330:330
+0:331:331
+1:331:331
+0:332:332
+1:332:332
+0:333:333
+1:333:333
+0:334:334
+1:334:334
+0:335:335
+1:335:335
+0:336:336
+1:336:336
+0:337:337
+1:337:337
+0:338:338
+1:338:338
+0:339:339
+1:339:339
+0:340:340
+1:340:340
+0:341:341
+1:341:341
+0:342:342
+1:342:342
+0:343:343
+1:343:343
+0:344:344
+1:344:344
+0:345:345
+1:345:345
+0:346:346
+1:346:346
+0:347:347
+1:347:347
+0:348:348
+1:348:348
+0:349:349
+1:349:349
+0:350:350
+1:350:350
+0:351:351
+1:351:351
+0:352:352
+1:352:352
+0:353:353
+1:353:353
+0:354:354
+1:354:354
+0:355:355
+1:355:355
+0:356:356
+1:356:356
+0:357:357
+1:357:357
+0:358:358
+1:358:358
+0:359:359
+1:359:359
+0:360:360
+1:360:360
+0:361:361
+1:361:361
+0:362:362
+1:362:362
+0:363:363
+1:363:363
+0:364:364
+1:364:364
+0:365:365
+1:365:365
+0:366:366
+1:366:366
+0:367:367
+1:367:367
+0:368:368
+1:368:368
+0:369:369
+1:369:369
+0:370:370
+1:370:370
+0:371:371
+1:371:371
+0:372:372
+1:372:372
+0:373:373
+1:373:373
+0:374:374
+1:374:374
+0:375:375
+1:375:375
+0:376:376
+1:376:376
+0:377:377
+1:377:377
+0:378:378
+1:378:378
+0:379:379
+1:379:379
+0:380:380
+1:380:380
+0:381:381
+1:381:381
+0:382:382
+1:382:382
+0:383:383
+1:383:383
+0:384:384
+1:384:384
+0:385:385
+1:385:385
+0:386:386
+1:386:386
+0:387:387
+1:387:387
+0:388:388
+1:388:388
+0:389:389
+1:389:389
+0:390:390
+1:390:390
+0:391:391
+1:391:391
+0:392:392
+1:392:392
+0:393:393
+1:393:393
+0:394:394
+1:394:394
+0:395:395
+1:395:395
+0:396:396
+1:396:396
+0:397:397
+1:397:397
+0:398:398
+1:398:398
+0:399:399
+1:399:399
+0:400:400
+1:400:400
+0:401:401
+1:401:401
+0:402:402
+1:402:402
+0:403:403
+1:403:403
+0:404:404
+1:404:404
+0:405:405
+1:405:405
+0:406:406
+1:406:406
+0:407:407
+1:407:407
+0:408:408
+1:408:408
+0:409:409
+1:409:409
+0:410:410
+1:410:410
+0:411:411
+1:411:411
+0:412:412
+1:412:412
+0:413:413
+1:413:413
+0:414:414
+1:414:414
+0:415:415
+1:415:415
+0:416:416
+1:416:416
+0:417:417
+1:417:417
+0:418:418
+1:418:418
+0:419:419
+1:419:419
+0:420:420
+1:420:420
+0:421:421
+1:421:421
+0:422:422
+1:422:422
+0:423:423
+1:423:423
+0:424:424
+1:424:424
+0:425:425
+1:425:425
+0:426:426
+1:426:426
+0:427:427
+1:427:427
+0:428:428
+1:428:428
+0:429:429
+1:429:429
+0:430:430
+1:430:430
+0:431:431
+1:431:431
+0:432:432
+1:432:432
+0:433:433
+1:433:433
+0:434:434
+1:434:434
+0:435:435
+1:435:435
+0:436:436
+1:436:436
+0:437:437
+1:437:437
+0:438:438
+1:438:438
+0:439:439
+1:439:439
+0:440:440
+1:440:440
+0:441:441
+1:441:441
+0:442:442
+1:442:442
+0:443:443
+1:443:443
+0:444:444
+1:444:444
+0:445:445
+1:445:445
+0:446:446
+1:446:446
+0:447:447
+1:447:447
+0:448:448
+1:448:448
+0:449:449
+1:449:449
+0:450:450
+1:450:450
+0:451:451
+1:451:451
+0:452:452
+1:452:452
+0:453:453
+1:453:453
+0:454:454
+1:454:454
+0:455:455
+1:455:455
+0:456:456
+1:456:456
+0:457:457
+1:457:457
+0:458:458
+1:458:458
+0:459:459
+1:459:459
+0:460:460
+1:460:460
+0:461:461
+1:461:461
+0:462:462
+1:462:462
+0:463:463
+1:463:463
+0:464:464
+1:464:464
+0:465:465
+1:465:465
+0:466:466
+1:466:466
+0:467:467
+1:467:467
+0:468:468
+1:468:468
+0:469:469
+1:469:469
+0:470:470
+1:470:470
+0:471:471
+1:471:471
+0:472:472
+1:472:472
+2:473:473
+2:474:474
+2:475:475
+2:476:476
+2:477:477
+2:478:478
+2:479:479
+2:480:480
+2:481:481
+2:482:482
+2:483:483
+2:484:484
+2:485:485
+2:486:486
+2:487:487
+2:488:488
+2:489:489
+2:490:490
+2:491:491
+2:492:492
+2:493:493
+2:494:494
+2:495:495
+2:496:496
+2:497:497
+2:498:498
+2:499:499
+2:500:500
+2:501:501
+2:502:502
+2:503:503
+2:504:504
+2:505:505
+2:506:506
+2:507:507
+2:508:508
+2:509:509
+2:510:510
+2:511:511
+2:512:512
+2:513:513
+2:514:514
+2:515:515
+2:516:516
+2:517:517
+2:518:518
+2:519:519
+2:520:520
+2:521:521
+2:522:522
+2:523:523
+2:524:524
+2:525:525
+2:526:526
+2:527:527
+2:528:528
+2:529:529
+2:530:530
+2:531:531
+2:532:532
+2:533:533
+2:534:534
+2:535:535
+2:536:536
+2:537:537
+2:538:538
+2:539:539
+2:540:540
+2:541:541
+2:542:542
+2:543:543
+2:544:544
+2:545:545
+2:546:546
+2:547:547
+2:548:548
+2:549:549
+2:550:550
+2:551:551
+0:552:552
+1:552:552
+0:553:553
+1:553:553
+0:554:554
+1:554:554
+0:555:555
+1:555:555
+3:8:22
+3:8:72
+3:16:21
+3:20:23
+3:20:25
+3:21:22
+3:26:30
+3:26:147
+3:29:38
+3:29:39
+3:30:147
+3:38:39
+3:46:47
+3:46:48
+3:46:49
+3:47:48
+3:47:49
+3:48:49
+3:50:51
+3:50:52
+3:50:53
+3:50:330
+3:50:353
+3:51:54
+3:51:55
+3:51:331
+3:51:353
+3:52:53
+3:52:54
+3:53:55
+3:54:55
+3:56:58
+3:65:66
+3:72:73
+3:73:76
+3:73:79
+3:73:85
+3:73:91
+3:73:97
+3:73:103
+3:74:76
+3:75:76
+3:77:83
+3:77:89
+3:77:95
+3:77:101
+3:77:107
+3:78:79
+3:79:82
+3:79:85
+3:79:91
+3:79:97
+3:79:103
+3:80:82
+3:81:82
+3:83:89
+3:83:95
+3:83:101
+3:83:107
+3:84:85
+3:84:137
+3:84:326
+3:85:88
+3:85:91
+3:85:97
+3:85:103
+3:86:88
+3:87:88
+3:89:95
+3:89:101
+3:89:107
+3:90:91
+3:91:94
+3:91:97
+3:91:103
+3:91:356
+3:92:94
+3:93:94
+3:95:101
+3:95:107
+3:96:97
+3:97:100
+3:97:103
+3:98:100
+3:99:100
+3:101:107
+3:102:103
+3:103:106
+3:104:106
+3:105:106
+3:108:111
+3:109:128
+3:112:115
+3:112:327
+3:113:157
+3:116:119
+3:116:333
+3:117:153
+3:117:339
+3:119:146
+3:120:123
+3:121:155
+3:124:127
+3:125:159
+3:133:134
+3:135:145
+3:135:176
+3:136:176
+3:136:337
+3:138:326
+3:144:404
+3:146:333
+3:147:148
+3:147:149
+3:147:150
+3:148:149
+3:148:150
+3:149:150
+3:155:442
+3:157:332
+3:175:342
+3:175:343
+3:176:337
+3:177:443
+3:177:444
+3:178:338
+3:179:329
+3:183:184
+3:183:185
+3:183:395
+3:184:186
+3:184:234
+3:185:186
+3:185:395
+3:186:234
+3:189:190
+3:206:207
+3:211:212
+3:225:375
+3:237:348
+3:237:350
+3:239:349
+3:330:331
+3:342:343
+3:345:360
+3:350:351
+3:359:360
+3:364:365
+3:377:378
+3:390:391
+3:390:392
+3:390:393
+3:390:394
+3:390:395
+3:390:419
+3:391:392
+3:391:393
+3:391:394
+3:391:395
+3:392:393
+3:392:394
+3:392:395
+3:393:394
+3:393:395
+3:394:395
+3:434:435
+3:439:440
+3:443:444
+3:552:553
+3:552:554
+3:553:554
