@@ -1,0 +1,14 @@
+{
+  "name": "apple-fork-visualizer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:solver": "node solver/build.mjs",
+    "test": "node test/physics.test.mjs",
+    "test:ui": "node test/ui.test.mjs"
+  },
+  "devDependencies": {
+    "cannon-es": "0.20.0",
+    "puppeteer-core": "^23.0.0"
+  }
+}

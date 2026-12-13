@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# ./boot <game.cpp> <iterations>   trains, then lets you run it, save it, or train more
+set -e
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+die() { echo "boot: $*" >&2; exit 1; }
+[ $# -eq 2 ] || die "usage: ./boot <game.cpp> <iterations>"
+game=$1; iters=$2
+[ -f "$game" ] || die "no such file: $game"
+[[ "$iters" =~ ^[0-9]+$ ]] || die "iterations must be a number"
+game="$(cd "$(dirname "$game")" && pwd)/$(basename "$game")"
+grep -q nn_setup "$game" || die "$game has no nn_setup hook (see README)"
+name=$(basename "$game" .cpp)
+out="$DIR/networks/$name"; mkdir -p "$out"
+# -Wno-return-type: the game's main() is renamed, so it loses main's implicit return 0
+CXXFLAGS_NN="-O3 -march=native -ffast-math -Wno-return-type"
+bin="$out/trainer"; w="$out/$name.weights"
+# always rebuild: a game can #include other files (the CPPCreations hooks do), so timestamps can't tell if it changed
+g++ -std=c++17 $CXXFLAGS_NN -DNN_AGENT -DGAME_FILE="\"$game\"" -I"$DIR" "$DIR/runner.cpp" -o "$bin" || die "compile failed"
+"$bin" train "$w" "$iters" || die "training failed"
+while true; do
+    printf "\n[r]un 100 games  [w]atch one  [s]ave  [t]rain more  [q]uit: "
+    read -r choice || exit 0
+    echo
+    case $choice in
+        r) "$bin" test "$w" 100 ;;
+        w) "$bin" watch "$w" 1 ;;
+        s)
+            src="$out/${name}_ai.cpp"
+            { echo '#define NN_EMBEDDED'; echo '#define NN_AGENT'
+              echo 'static const char* NN_WEIGHTS = R"NNW('; cat "$w"; echo ')NNW";'
+              echo "#define GAME_FILE \"$game\""; echo "#include \"$DIR/runner.cpp\""; } > "$src"
+            g++ -std=c++17 $CXXFLAGS_NN -I"$DIR" "$src" -o "$out/${name}_ai" || die "compile failed"
+            echo "saved: run $out/${name}_ai" ;;
+        t) printf "iterations: "; read -r n
+           if [[ "$n" =~ ^[0-9]+$ ]]; then "$bin" train "$w" "$n" || echo "training failed"; else echo "not a number"; fi ;;
+        q) exit 0 ;;
+    esac
+done

@@ -1,3 +1,4 @@
+#include <cstdlib>
 #include <iostream>
 #include <array>
 #include <string>
@@ -40,15 +41,10 @@ bool isValidPlayerMove(std::array<std::array<char, 7>, 6> &gameBoard, std::strin
     }
 
     int row = 0;
-    do {
-        char pieceAtPosition = gameBoard[row][column];
-        if (pieceAtPosition == '_') {
-            row++;
-        } else {
-            row--;
-            break;
-        }
-    } while (true);
+    while (row < 6 && gameBoard[row][column] == '_') {
+        row++;
+    }
+    row--;
     if (row == -1) {
         std::cout << "Column is Full" << std::endl;
         return false; 
@@ -204,18 +200,17 @@ std::map<std::string, int> getNextMoves(std::array<std::array<char, 7>, 6> &game
                                 if (!farLeftDiagonalInGrid && !farRightDiagonalInGrid) {
                                     continue;
                                 } else {
-                                    if (((!farLeftDiagonalInGrid || farLeftDiagonalInGrid && diagonals[i][-2].first != currentPieceType) && farRightDiagonalInGrid && diagonals[i][2].first == '_') || (farLeftDiagonalInGrid && diagonals[i][-2].first == '_' && (!farRightDiagonalInGrid || farRightDiagonalInGrid && diagonals[i][2].first != currentPieceType))) { // 3 pair connected with 1 opening
-                                        int useDif = ((!farLeftDiagonalInGrid || farLeftDiagonalInGrid && (diagonals[i][-2].first == 'N' || diagonals[i][-2].first == (currentPieceType == 'P' ? 'C' : 'P'))) ? 2 : -2);
-                                        std::array<int, 2> &position = diagonals[i][useDif].second;
-                                        //std::cout << "E3 Row: " << position[0] << ", Column: " << position[1] << ", OriginalRow: " << row << ", OriginalColumn: " << column << std::endl;
-                                        assignPointsToPosition(position[0], position[1], 100 * (currentPieceType == thisPieceType ? 10 : 1)  - 10);
-                                    
-                                    } else if (farLeftDiagonalInGrid && farRightDiagonalInGrid && diagonals[i][-2].first == diagonals[i][2].first && diagonals[i][-2].first == '_') { // 3 pair connected with 2 openings
+                                    if (farLeftDiagonalInGrid && farRightDiagonalInGrid && diagonals[i][-2].first == diagonals[i][2].first && diagonals[i][-2].first == '_') { // 3 pair connected with 2 openings
                                         std::array<int, 2> &farLeftPosition = diagonals[i][-2].second;
                                         std::array<int, 2> &farRightPosition = diagonals[i][2].second;
                                         //std::cout << "E4 Row: " << farLeftPosition[0] << ", Column: " << farLeftPosition[1] << ", Row: " << farRightPosition[0] << ", Column: " << farRightPosition[1] << std::endl;
                                         assignPointsToPosition(farLeftPosition[0], farLeftPosition[1], 100 * (currentPieceType == thisPieceType ? 10 : 1) - 10);
                                         assignPointsToPosition(farRightPosition[0], farRightPosition[1], 100 * (currentPieceType == thisPieceType ? 10 : 1)  - 10);
+                                    } else if (((!farLeftDiagonalInGrid || (farLeftDiagonalInGrid && diagonals[i][-2].first != currentPieceType)) && farRightDiagonalInGrid && diagonals[i][2].first == '_') || (farLeftDiagonalInGrid && diagonals[i][-2].first == '_' && (!farRightDiagonalInGrid || (farRightDiagonalInGrid && diagonals[i][2].first != currentPieceType)))) { // 3 pair connected with 1 opening
+                                        int useDif = ((!farLeftDiagonalInGrid || (farLeftDiagonalInGrid && (diagonals[i][-2].first == 'N' || diagonals[i][-2].first == (currentPieceType == 'P' ? 'C' : 'P')))) ? 2 : -2);
+                                        std::array<int, 2> &position = diagonals[i][useDif].second;
+                                        //std::cout << "E3 Row: " << position[0] << ", Column: " << position[1] << ", OriginalRow: " << row << ", OriginalColumn: " << column << std::endl;
+                                        assignPointsToPosition(position[0], position[1], 100 * (currentPieceType == thisPieceType ? 10 : 1)  - 10);
                                     }
                                 }
                             } else if (diagonals[i][-1].first == currentPieceType || diagonals[i][1].first == currentPieceType) { // 2 pair connected
@@ -311,7 +306,7 @@ std::map<std::string, int> getNextMoves(std::array<std::array<char, 7>, 6> &game
                 previousPieceType = currentPieceType;
             } else {
                 if (sameTypeCounter != 0) {
-                    assignPointsToPosition(row, column, std::pow(10, -1+sameTypeCounter) * ((currentPieceType == thisPieceType && sameTypeCounter == 3)  ? 10 : 1) );
+                    assignPointsToPosition(row, column, std::pow(10, -1+sameTypeCounter) * ((previousPieceType == thisPieceType && sameTypeCounter == 3)  ? 10 : 1) );
                 }
                 break;
             }
@@ -437,7 +432,7 @@ bool checkForWin(std::array<std::array<char, 7>, 6> &gameBoard, char currentPiec
         }
     }
 
-    for (int column = 0; column < 6; column++) {
+    for (int column = 0; column < 7; column++) {
         int matches = 0;
         for (int row = 5; row >= 0; row--) {
             matches = (gameBoard[row][column] == currentPieceType ? matches + 1 : 0);
@@ -489,7 +484,7 @@ int main() {
         bool validPlayerMove = false;
         do {
             std::string playerMove = "";
-            std::getline(std::cin, playerMove);
+            if (!std::getline(std::cin, playerMove)) std::exit(0); // input closed: stop instead of re-asking forever
             validPlayerMove = isValidPlayerMove(gameBoard, playerMove);
         } while (!validPlayerMove);
         bool playerWon = checkForWin(gameBoard, 'P');

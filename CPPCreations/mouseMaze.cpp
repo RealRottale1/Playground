@@ -65,13 +65,13 @@ std::vector<tile*> getNeighbors(int x, int y, std::map<int, std::array<tile, 10>
     std::vector<tile*> neighbors; // ask about
     for (int rep = 0; rep < 2; rep++) {
         const int change = (!rep ? -1 : 1);
-        if (y+change > -1 && y+change < 11) {
+        if (y+change > -1 && y+change < 10) {
             tile* neighbor = &tiledMaze[y+change][x];
             if (!neighbor->isWall) {
                 neighbors.push_back(neighbor);
             }
         }
-        if (x+change > -1 && x+change < 11) {
+        if (x+change > -1 && x+change < 10) {
             tile* neighbor = &tiledMaze[y][x+change];
             if (!neighbor->isWall) {
                 neighbors.push_back(neighbor);
@@ -79,7 +79,7 @@ std::vector<tile*> getNeighbors(int x, int y, std::map<int, std::array<tile, 10>
         }
         for (int rep2 = 0; rep2 < 2; rep2++) {
             const int change2 = (!rep2 ? -1 : 1);
-            if (y+change2 > -1 && y+change2 < 11 && x+change > -1 && x+change < 11) {
+            if (y+change2 > -1 && y+change2 < 10 && x+change > -1 && x+change < 10) {
                 tile* neighbor = &tiledMaze[y+change2][x+change];
                 if (!neighbor->isWall) {
                     neighbors.push_back(neighbor);
@@ -101,7 +101,7 @@ bool includesNeighbor(std::vector<tile*> &theSet, tile* neighbor) {
 }
 
 double heuristic(tile* pos0, tile* pos1) {
-    return std::abs(pos1->x - pos0->x) + std::abs(pos1->y - pos0->y);
+    return std::max(std::abs(pos1->x - pos0->x), std::abs(pos1->y - pos0->y)); // diagonal moves cost 1, so Manhattan distance would overestimate
 }
 
 std::deque<std::array<int, 2>> findPath(int sX, int sY, int eX, int eY) {

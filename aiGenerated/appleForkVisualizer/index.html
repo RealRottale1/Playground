@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple Fork Visualizer</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+  "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js"
+} }
+</script>
+</head>
+<body>
+<div id="panel">
+  <h1>🍎 Apple Fork Visualizer</h1>
+  <p class="sub">Recreates the "bouncy apple" trend: forks pushed into the bottom of a piece of fruit act as springy legs. Press down, let go, and it pops back up. Everything runs on real physics and real material values (SI units).</p>
+
+  <div class="card">
+    <h2>Presets</h2>
+    <div class="btns" id="presets"></div>
+  </div>
+
+  <div class="card">
+    <h2>Build <span id="counts" class="sub" style="margin:0;font-weight:400"></span></h2>
+    <div class="btns" style="align-items:center">
+      <button id="addFruit">+ Fruit</button><select id="newFruitType" title="Type for new fruits"></select>
+      <button id="addFork" class="primary">+ Fork</button><select id="newType" title="Material for new forks"></select>
+      <button id="addTray" title="Lay a styrofoam lunch tray on the highest fruit">+ Tray</button>
+      <button id="clearAll">Start over</button>
+    </div>
+    <p class="sub" style="margin-top:8px">Fruits are the <b>joints</b> and forks are the <b>sticks</b>. Use the tools at the top of the 3D view: <b>Connect</b> two fruits with a fork, push a fruit onto a fork's <b>handle</b>, and pick <b>where the finger presses</b>.</p>
+    <details class="info"><summary>Arrange evenly spaced legs…</summary>
+      <div id="arrangeRows"></div>
+      <button id="arrange">Apply to the selected fruit</button>
+    </details>
+    <h3>Fruits</h3>
+    <div id="fruitList"></div>
+    <h3>Forks</h3>
+    <div id="forkList"></div>
+    <h3 id="trayHead">Lunch trays</h3>
+    <div id="trayList"></div>
+    <p class="sub"><b>Around</b>: position around the fruit. <b>Placement</b>: height on the fruit (0° is the equator, −90° is the bottom). <b>Angle</b>: tilt down from pointing straight out of the skin. <b>Depth</b>: how far the tines go in. Heights and positions are measured from the first fruit.</p>
+  </div>
+
+  <div class="card">
+    <h2>Fruit properties</h2>
+    <div class="row"><span>Edit</span><select id="defType"></select><button id="defReset" title="Back to real values">Reset</button></div>
+    <div class="row"><span>Mass</span><input id="fMass" type="number" min="50" max="400" step="5"><span>g</span></div>
+    <div class="row"><span>Diameter</span><input id="fDiam" type="number" min="5" max="11" step="0.1"><span>cm</span></div>
+    <div class="row"><span>Crush strength</span><input id="fStrength" type="number" min="0.02" max="2" step="0.01"><span>MPa</span></div>
+    <div class="row"><span>Stiffness E</span><input id="fE" type="number" min="0.1" max="20" step="0.1"><span>MPa</span></div>
+    <div class="row"><span>Grip</span><input id="fGrip" type="number" min="0.1" max="10" step="0.1"><span>N/cm</span></div>
+    <div class="row"><span>Cut force</span><input id="fCut" type="number" min="0" max="30" step="0.5"><span>N</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Table &amp; drop</h2>
+    <div class="row"><span>Surface</span><select id="surfSel"></select><span id="muLbl"></span></div>
+    <div id="dropRow"></div>
+  </div>
+
+  <div class="card">
+    <h2>View</h2>
+    <label class="chk"><input type="checkbox" id="showStress" checked> Colour forks by stress <span id="heat"></span> 0 → breaking</label>
+    <label class="chk"><input type="checkbox" id="showForces" checked> Show table forces on each leg</label>
+    <label class="chk"><input type="checkbox" id="showFlesh" checked> Show flesh load around each hole</label>
+  </div>
+
+  <div class="card">
+    <h2>Design file</h2>
+    <div class="btns"><button id="exportBtn">Copy design</button><button id="importBtn">Paste design…</button></div>
+    <p class="sub" style="margin:6px 0 0">Your design is saved in this browser automatically.</p>
+  </div>
+
+  <details class="info card"><summary>Physics model and real-world values</summary>
+    <ul>
+      <li>Rigid-body engine (cannon-es) at a 1 ms step with real Coulomb friction (friction ≤ μ × actual normal force).</li>
+      <li><b>Fork springiness</b>: each fork is an elastic beam using Howell's pseudo-rigid-body model. The beam is clamped where it enters the fruit, with a torsion spring K = γ·K<sub>Θ</sub>·EI/L (γ = 0.85, K<sub>Θ</sub> = 2.65) placed 0.15·L from the clamp. Tip deflection is within about 1% of beam theory. Stiffness differs for the weak and strong bending directions and for twist.</li>
+      <li>Plastic fork (polystyrene, E ≈ 3.2 GPa): 16.5 cm, 3.5 g, effective EI ≈ 0.06 N·m² from its ribbed handle (about 1.4 cm of deflection per newton at the tip). It <b>snaps</b> at about 0.8 N·m (≈ 2.4% strain; polystyrene breaks at 2–3%).</li>
+      <li>Steel fork: 19 cm, 45 g, EI ≈ 3.1 N·m². It yields at about 5.6 N·m and then <b>stays bent</b>.</li>
+      <li><b>Flesh</b>: the tines sit in elastic flesh with rotational stiffness E·d³/3 (Winkler foundation), apple E ≈ 3 MPa, orange ≈ 1 MPa. The flesh crushes at M = σ·w·d²/4 (apple σ ≈ 0.30 MPa, orange ≈ 0.12 MPa); after that the fork tilts and stays tilted.</li>
+      <li>Sliding in the flesh: pull-out takes grip × depth (apple ≈ 2 N/cm); pushing deeper also takes a cut force (apple ≈ 6 N). A fork with less than 3 mm left inside falls out.</li>
+      <li>Damping comes from material loss factors (polystyrene 0.03, steel 0.002, flesh 0.15), applied as ζ = η/2 in each spring's own mode.</li>
+      <li>Feet use positional static friction: a foot stays put until the force needed reaches μN (a round friction cone), then it slides. With the feet stuck, the legs form a stiff truss, so a light touch barely moves the fruit. A firm push makes the feet skid outward, and that is when it acts like a spring.</li>
+      <li>Apple ≈ 180 g, Ø 7.8 cm. Orange ≈ 200 g, Ø 7.5 cm. Gravity 9.81 m/s². Friction: wood 0.35–0.4, glass 0.2–0.3, rubber mat 0.8–0.9.</li>
+      <li><b>Structures</b>: a fork whose handle is pushed into a second fruit is clamped at both ends (fixed-guided beam, two PRBM hinges at 0.075·L from each end). Fruits touching each other collide.</li>
+      <li><b>Styrofoam lunch tray</b> (expanded polystyrene): 26.4 × 21.6 cm, 2.5 cm deep, 12 g, three foam panels joined by seams that bend (E ≈ 60 MPa) and crack (≈ 1.5 MPa). A finger in the middle punches through the floor at about 10 N (clamped-plate theory); a fork poking up through the floor holds it until the foam tears. Friction ≈ 0.55 on fruit skin, 0.4 on forks.</li>
+      <li>The contact solver runs as WebAssembly (compiled from C in <code>solver/solver.c</code>), about 4× faster than plain JavaScript.</li>
+      <li>Not modeled: the fruit squashing, a tray bending smoothly (it kinks at its two seams), forks hitting each other, the curve of a real fork.</li>
+    </ul>
+  </details>
+</div>
+
+<div id="main">
+  <div id="tools" class="glass">
+    <button data-tool="select" title="1">☝ Select / move</button><button data-tool="fork" title="2">🍴 Add fork</button><button data-tool="connect" title="3">🔗 Connect</button><button data-tool="fruit" title="4">🍎 Add fruit</button><button data-tool="push" title="5">👇 Push point</button><button data-tool="tray" title="6">🍱 Add tray</button>
+    <div id="toolHint"></div>
+  </div>
+  <div id="hint" class="glass"><b>Drag</b> empty space to orbit · <b>right-drag</b> to pan · <b>scroll</b> to zoom · <b>W A S D</b> fly, <b>Q / E</b> down/up · keys <b>1–6</b> pick tools · hold <b>Space</b> to push</div>
+  <div id="toast" class="glass"></div>
+  <div id="hud" class="glass">
+    <div id="status">Editing</div>
+    <div id="info" class="sub" style="margin:0"></div>
+    <div id="spring" class="sub" style="margin:2px 0 0"></div>
+    <canvas id="graph"></canvas>
+    <div class="legend"><span><i style="background:#7aa2ff"></i>fruit height (cm)</span><span><i style="background:#ef4e4e"></i>push (N)</span><span><i style="background:#f0b429"></i>table force, all legs (N)</span></div>
+    <table><thead><tr><th>#</th><th title="Bending moment at the root of the fork, as a share of its breaking/yield moment">Fork stress</th><th title="Moment on the flesh around the hole, as a share of what crushes it">Flesh</th><th title="Force from the table on this leg">Table</th><th>State</th></tr></thead><tbody id="forkHud"></tbody></table>
+  </div>
+  <div id="pushbar" class="glass">
+    <button id="runBtn" class="primary">▶ Run</button>
+    <button id="resetBtn" title="Back to the editor (R)">↺ Reset</button>
+    <label>Push <input id="push" type="number" min="0" max="300" step="1" value="15"> N</label>
+    <button id="pushBtn" title="Hold the button or the space bar">⬇ Hold to push</button>
+    <select id="speed" title="Simulation speed"><option value="1">1×</option><option value="0.25">¼×</option><option value="0.05">1/20×</option></select>
+    <span id="clock" class="sub" style="margin:0;width:70px"></span><span id="slow" class="sub" style="margin:0"></span>
+  </div>
+</div>
+
+<script src="solver.wasm.js"></script>
+<script src="physics.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
