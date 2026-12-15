@@ -1,5 +1,7 @@
 use std::collections::HashSet;
 use std::collections::HashMap;
+use std::collections::BinaryHeap;
+use std::cmp::Reverse;
 
 struct Edge {
     n2: usize,
@@ -169,7 +171,7 @@ impl DFS {
         if let Some(node_connections) = graph_data.adjacency.get(&curr_id) {
             let depth = d + 1;
             for e in node_connections {
-                if e.dir != -1 {continue};
+                if e.dir == -1 {continue};
 
                 if e.n2 == end_id {
                     let mut path: Vec<usize> = vec![0; depth + 1];
@@ -200,6 +202,102 @@ impl DFS {
         return None;
     }
 } 
+
+struct DJK {
+    explored: HashSet<usize>,
+    connection_map: HashMap<usize, (Option<usize>, i64)>,
+}
+
+impl DJK {
+    pub fn new() -> Self {
+        return DJK {
+            explored: HashSet::new(),
+            connection_map: HashMap::new(),
+        };
+    }
+
+    pub fn priv_get_next_nodes(&mut self, graph_data: &Graph, node_id: usize) -> Option<Vec<(i64, usize)>> {
+        if let Some(&my_entry) = self.connection_map.get(&node_id) {
+            if let Some(node_connections) = graph_data.adjacency.get(&node_id) {
+                let mut return_vec: Vec<(i64, usize)> = Vec::new();
+                for e in node_connections {
+                    if e.dir == -1 {continue};
+                    if let Some(mut connection_entry) = self.connection_map.get_mut(&e.n2) {
+                        if my_entry.1 + e.weight < connection_entry.1 {
+                            connection_entry.1 = my_entry.1 + e.weight;
+                            connection_entry.0 = Some(node_id);
+                            return_vec.push((connection_entry.1, e.n2));
+                        }
+                    }
+                }
+                return Some(return_vec);
+            }
+        }
+        return None;
+    }
+
+    pub fn priv_construct_path(&self, start_id: usize, end_id: usize) -> Vec<usize> {
+        let mut return_vec: Vec<usize> = Vec::new();
+        let mut curr_id: usize = end_id;
+        loop {
+            if let Some(curr_data) = self.connection_map.get(&curr_id) {
+                if let Some(prev_id) = curr_data.0 {
+                    return_vec.push(curr_id);
+                    curr_id = prev_id;
+                    continue;
+                } else {
+                    return_vec.push(start_id);
+                }
+            }
+            return_vec.reverse();
+            return return_vec;
+        }
+    }
+
+    pub fn run(mut self, graph_data: &Graph, n1: &str, n2: &str) -> Option<Vec<String>> {
+        if let Some(n1_id) = graph_data.get_node_id(n1) && let Some(n2_id) = graph_data.get_node_id(n2) {
+            for (_, id) in &graph_data.nodes {
+                self.connection_map.insert(*id, (None, if *id == n1_id {0} else {i64::MAX}));
+            }
+
+            let mut connect_heap: BinaryHeap<Reverse<(i64, usize)>> = BinaryHeap::new();
+            connect_heap.push(Reverse((0, n1_id)));
+            loop {
+                if let Some(Reverse((_, node))) = connect_heap.pop() {
+                    if self.explored.contains(&node) {continue};
+                    self.explored.insert(node);
+                    if node == n2_id {
+                        return Some(graph_data.convert_to_names(self.priv_construct_path(n1_id, n2_id)));
+                    }
+                    if let Some(next_vec) = self.priv_get_next_nodes(&graph_data, node) {
+                        for entry in next_vec {
+                            connect_heap.push(Reverse(entry));
+                        }
+                    }
+                } else {
+                    break;
+                }
+            }
+        }
+        return None;
+    }
+}
+
+struct CLE {
+
+}
+
+impl CLE {
+    pub fn new() -> Self {
+        return CLE {
+            explored: HashSet::new(),
+            connection_map: HashMap::new(),
+        };
+    }
+    pub fn run(mut self, graph_data: &Graph) -> Option<Vec<String>> {
+        
+    }
+}
 
 fn main() {
     let mut test_graph = Graph::new();
