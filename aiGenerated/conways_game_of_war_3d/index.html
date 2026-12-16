@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Conway's Game of War 3D</title>
+<style>
+  :root { --bg: #1e1e1e; --panel: #252526; --head: #2d2d2d; --border: #3c3c3c; --input: #3c3c3c;
+          --text: #cccccc; --muted: #8c8c8c; --accent: #0e639c; --accent-h: #1177bb; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { display: grid; overflow: hidden; background: var(--bg); color: var(--text);
+         font: 12px/1.4 -apple-system, "Segoe UI", system-ui, sans-serif;
+         grid-template: "tool tool tool" 32px "left view right" 1fr "time time time" 112px "status status status" 22px / 260px 1fr 340px; }
+  .health { font-size: 11px; white-space: nowrap; }
+  .good { color: #6cbf6c; } .bad { color: #e06c6c; } .even { color: var(--muted); }
+  #toolbar { grid-area: tool; display: flex; align-items: center; gap: 4px; padding: 0 6px; background: var(--head); border-bottom: 1px solid var(--border); }
+  .sep { width: 1px; height: 18px; background: var(--border); margin: 0 8px; }
+  .spacer { flex: 1; }
+  aside { background: var(--panel); overflow-y: auto; min-height: 0; }
+  #left { grid-area: left; border-right: 1px solid var(--border); }
+  #right { grid-area: right; border-left: 1px solid var(--border); }
+  #viewport { grid-area: view; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+  #viewport canvas { display: block; }
+  #time { grid-area: time; background: var(--panel); border-top: 1px solid var(--border); min-width: 0; }
+  #status { grid-area: status; display: flex; gap: 18px; align-items: center; padding: 0 8px; background: var(--head); border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+  .head, summary.head { display: flex; align-items: center; justify-content: space-between; height: 22px; padding: 0 8px; background: var(--head);
+          font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #bbbbbb;
+          border-bottom: 1px solid var(--border); border-top: 1px solid var(--border); cursor: default; }
+  aside > .head:first-child, #time > .head { border-top: 0; }
+  summary.head { cursor: pointer; list-style: none; justify-content: flex-start; }
+  summary.head::before { content: "▸"; margin-right: 6px; }
+  details[open] > summary.head::before { content: "▾"; }
+  summary.head::-webkit-details-marker { display: none; }
+  .body { padding: 8px; }
+  .prop { display: grid; grid-template-columns: 84px 1fr 38px; align-items: center; gap: 6px; margin: 4px 0; }
+  .prop label { color: var(--muted); }
+  output { text-align: right; font-variant-numeric: tabular-nums; }
+  .row { display: flex; gap: 4px; align-items: center; }
+  button { background: #3a3d41; color: var(--text); border: 1px solid #4a4d51; border-radius: 0; padding: 0 10px; height: 24px; font: inherit; cursor: pointer; }
+  button:hover:not(:disabled) { background: #45494e; }
+  button:disabled { color: #666666; cursor: default; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; min-width: 76px; }
+  button.primary:hover { background: var(--accent-h); }
+  input[type=text], select { background: var(--input); color: var(--text); border: 1px solid var(--input); border-radius: 0; height: 24px; padding: 0 6px; font: inherit; min-width: 0; }
+  input[type=color] { width: 28px; height: 24px; padding: 1px; border: 1px solid var(--border); border-radius: 0; background: var(--input); flex: none; }
+  input[type=checkbox] { accent-color: var(--accent); margin: 0; }
+  input[type=range] { width: 100%; margin: 0; accent-color: var(--accent); }
+  :focus-visible { outline: 1px solid var(--accent); outline-offset: -1px; }
+  .sw { width: 10px; height: 10px; display: inline-block; flex: none; border: 1px solid rgba(0, 0, 0, .5); }
+  ul { list-style: none; margin: 0 0 6px; padding: 0; }
+  ul li { display: flex; align-items: center; gap: 6px; height: 22px; padding: 0 2px; }
+  .muted { color: var(--muted); }
+  #slice { display: block; margin: 6px 0; cursor: crosshair; touch-action: none; border: 1px solid var(--border); }
+  .bar { display: flex; height: 6px; background: var(--input); margin: 2px 0 8px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th { text-align: left; font-weight: 600; color: var(--muted); padding: 3px 4px; border-bottom: 1px solid var(--border); }
+  td { padding: 3px 4px; vertical-align: middle; }
+  th.num, td.num { text-align: right; }
+  tr.main td { border-top: 1px solid #2f2f2f; }
+  tr.dead td { color: #6b6b6b; }
+  tr.dead .name { text-decoration: line-through; }
+  .delta { margin-right: 8px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; }
+  #tlwrap { overflow-x: auto; overflow-y: hidden; padding: 6px 8px 0; }
+  #tl { display: block; cursor: ew-resize; touch-action: none; background: #1e1e1e; }
+</style>
+</head>
+<body>
+<div id="toolbar">
+  <button id="back" title="Step back" aria-label="Step back">⏮</button>
+  <button id="play" class="primary">▶ Start</button>
+  <button id="fwd" title="Step forward" aria-label="Step forward">⏭</button>
+  <button id="restart" title="Back to the state when you pressed Start">⟲ Reset to start</button>
+  <div class="sep"></div>
+  <label for="speed" class="muted">Turn</label>
+  <input id="speed" type="range" min="100" max="1500" step="50" value="400" style="width:110px">
+  <output id="speedVal" style="width:56px">400 ms</output>
+  <label class="row" title="Fade and merge transitions between turns"><input id="animate" type="checkbox" checked> Animations</label>
+  <div class="sep"></div>
+  <span class="muted">Generation</span>&nbsp;<b id="gen">0</b>
+  <div class="spacer"></div>
+  <button id="reseed">Randomize</button>
+  <button id="clear">Clear</button>
+</div>
+
+<aside id="left">
+  <div class="head">World</div>
+  <div class="body">
+    <div class="prop"><label for="size">Cubes / side</label><input id="size" type="range" min="4" max="40" value="16"><output id="sizeVal">16</output></div>
+    <div class="prop"><label for="dens">Seed density</label><input id="dens" type="range" min="1" max="60" value="20"><output id="densVal">20%</output></div>
+  </div>
+  <div class="head">Cell Types</div>
+  <div class="body">
+    <ul id="types"></ul>
+    <div class="row">
+      <input id="tname" type="text" placeholder="Name" aria-label="New type name" style="flex:1">
+      <input id="tcolor" type="color" value="#4caf50" aria-label="New type color">
+      <button id="add">Add</button>
+    </div>
+  </div>
+  <details id="editor">
+    <summary class="head">Layer Editor</summary>
+    <div class="body">
+      <div class="prop" style="grid-template-columns:84px 1fr"><label for="brush">Brush</label><select id="brush"></select></div>
+      <div class="prop" style="grid-template-columns:84px 24px 1fr 24px">
+        <label>Layer (Y)</label>
+        <button id="down" aria-label="Layer below" style="padding:0">▼</button>
+        <output id="yVal" style="text-align:center">0</output>
+        <button id="up" aria-label="Layer above" style="padding:0">▲</button>
+      </div>
+      <canvas id="slice" width="242" height="242" aria-label="Editable layer"></canvas>
+      <div class="muted">Click or drag to paint. Scroll over the grid to change layer.</div>
+    </div>
+  </details>
+</aside>
+
+<div id="viewport"></div>
+
+<aside id="right">
+  <div class="head">Board <span id="bgen" style="font-weight:400;text-transform:none"></span></div>
+  <div class="body">
+    <div id="boardEmpty" class="muted">Start the simulation to see the board.</div>
+    <div id="boardBody" hidden>
+      <div id="bar" class="bar"></div>
+      <table><thead><tr><th style="width:18px">#</th><th>Type</th><th class="num">Cells</th><th class="num">Share</th><th>Health</th></tr></thead><tbody id="rank"></tbody></table>
+    </div>
+  </div>
+</aside>
+
+<div id="time">
+  <div class="head">History <span class="muted" style="font-weight:400;text-transform:none">Drag to rewind / redo · yellow mark = edit</span></div>
+  <div id="tlwrap"><canvas id="tl" height="72" aria-label="History timeline"></canvas></div>
+</div>
+
+<div id="status">
+  <span id="stCells">0 cells</span><span id="stGrid"></span>
+  <span class="spacer"></span>
+  <span>Drag: rotate · Scroll: zoom · Idle 3 s: orbit</span>
+</div>
+
+<script src="sim.js"></script>
+<script type="importmap">{ "imports": {
+  "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const MAX = 40, HISTORY = 500, COLW = 4, IDLE_MS = 3000; // shortcut: history capped at 500 entries, raise if memory allows
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const types = [{ name: 'Red', color: '#d9534f' }, { name: 'Blue', color: '#4a90d9' }];
+// history entry: g = cells, own = last living occupant per cell (territory), net[a*k+b] = cells a took from b this step
+let n = 16, history = [], idx = 0, playing = false, started = false, sliceY = 0, stroke = null, anim = null;
+// startEntry = state when Start was pressed; editing mid-game loses it for the rest of this game (startLost)
+let startEntry = null, startLost = false, startSize = []; // startSize[type] = cells when Start was pressed (or when added)
+
+// --- 3D scene ---
+const view = $('viewport');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+renderer.setClearColor('#1a1a1a');
+view.append(renderer.domElement);
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(45, 1, 0.1, 1000);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.autoRotateSpeed = 0.8;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x444444, 1.3));
+const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(1, 2, 3); camera.add(sun); scene.add(camera);
+
+// Two instanced meshes: solid cells (incl. colour blends for takeovers) and fading cells (born / dying) with per-instance opacity.
+const geo = new THREE.BoxGeometry(1, 1, 1); // unit cube, sized per instance so touching same-type cells fuse
+const solid = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ roughness: .7 }), MAX ** 3);
+const fadeGeo = geo.clone(), alpha = new THREE.InstancedBufferAttribute(new Float32Array(MAX ** 3), 1);
+fadeGeo.setAttribute('instanceAlpha', alpha);
+const fadeMat = new THREE.MeshStandardMaterial({ roughness: .7, transparent: true, depthWrite: false });
+fadeMat.onBeforeCompile = s => {
+  s.vertexShader = 'attribute float instanceAlpha;\nvarying float vAlpha;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvAlpha = instanceAlpha;');
+  s.fragmentShader = 'varying float vAlpha;\n' + s.fragmentShader.replace('#include <opaque_fragment>', '#include <opaque_fragment>\ngl_FragColor.a *= vAlpha;');
+};
+const fade = new THREE.InstancedMesh(fadeGeo, fadeMat, MAX ** 3);
+for (const im of [solid, fade]) { im.setColorAt(0, new THREE.Color()); im.frustumCulled = false; scene.add(im); } // instances move; cached bounds would cull them
+let frame, sliceBox;
+const m = new THREE.Matrix4(), col = new THREE.Color();
+const outline = (h, color, opacity) => new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(n, h, n)),
+  new THREE.LineBasicMaterial({ color, transparent: true, opacity }));
+
+new ResizeObserver(() => {
+  renderer.setSize(view.clientWidth, view.clientHeight);
+  camera.aspect = view.clientWidth / view.clientHeight; camera.updateProjectionMatrix();
+}).observe(view);
+
+// Idle auto-rotate: any click, drag, scroll, key or input resets the timer.
+let lastInput = performance.now();
+const touch = () => { lastInput = performance.now(); };
+for (const ev of ['pointerdown', 'pointerup', 'wheel', 'keydown', 'input', 'change']) addEventListener(ev, touch, { capture: true, passive: true });
+addEventListener('pointermove', e => e.buttons && touch(), { capture: true, passive: true });
+
+renderer.setAnimationLoop(now => {
+  controls.autoRotate = now - lastInput > IDLE_MS;
+  // Back-to-back turns: the next turn starts exactly when the last one ends, so motion never pauses.
+  if (playing && (!anim || now - anim.t0 >= anim.dur)) {
+    const end = anim ? anim.t0 + anim.dur : now;
+    forward(now - end < +$('speed').value ? end : now); // fell far behind (hidden tab): restart the clock
+  }
+  if (anim) {
+    const t = Math.min(1, (now - anim.t0) / anim.dur);
+    if ($('animate').checked) renderCells(anim.from, anim.to, t); // linear, so consecutive turns join without easing stalls
+    if (t === 1 && !playing) anim = null;
+  }
+  controls.update(); renderer.render(scene, camera);
+});
+
+// Size cell i so each face reaches the cell boundary (fusing) where the face-neighbour is the same type,
+// else stops short leaving a gap. During a turn the reach blends from the old neighbours to the new ones.
+const GAP = 0.43;
+const pos = [0, 0, 0], size = [0, 0, 0];
+function place(from, to, i, a, b, p, h) {
+  const xyz = [Math.floor(i / (n * n)), Math.floor(i / n) % n, i % n], strides = [n * n, n, 1];
+  for (let ax = 0; ax < 3; ax++) {
+    const reach = dir => {
+      const c = xyz[ax] + dir; if (c < 0 || c >= n) return GAP;
+      const j = i + dir * strides[ax];
+      const was = a && from[j] === a ? 1 : 0, now = b && to[j] === b ? 1 : 0;
+      const link = !a ? now : !b ? was : was + (now - was) * p;
+      return GAP + (0.5 - GAP) * link;
+    };
+    const lo = reach(-1), hi = reach(1);
+    size[ax] = lo + hi; pos[ax] = xyz[ax] - h + (hi - lo) / 2;
+  }
+  m.makeScale(size[0], size[1], size[2]).setPosition(pos[0], pos[1], pos[2]);
+}
+
+function renderCells(from, to, p) {
+  const h = (n - 1) / 2, cols = types.map(t => new THREE.Color(t.color));
+  let s = 0, f = 0;
+  for (let i = 0; i < to.length; i++) {
+    const a = from ? from[i] : to[i], b = to[i];
+    if (!a && !b) continue;
+    place(from || to, to, i, a, b, p, h);
+    if (a && b) { // survived, or taken over: blend old colour into new
+      col.copy(cols[a - 1]); if (a !== b) col.lerp(cols[b - 1], p);
+      solid.setMatrixAt(s, m); solid.setColorAt(s++, col);
+    } else { // born fades in, dying fades out
+      fade.setMatrixAt(f, m); fade.setColorAt(f, cols[(a || b) - 1]); alpha.array[f++] = a ? 1 - p : p;
+    }
+  }
+  solid.count = s; fade.count = f;
+  for (const im of [solid, fade]) im.instanceMatrix.needsUpdate = im.instanceColor.needsUpdate = true;
+  alpha.needsUpdate = true;
+}
+
+// --- history ---
+const cur = () => history[idx];
+function countsOf(g) { const c = new Array(types.length + 1).fill(0); for (const v of g) c[v]++; return c; }
+const entry = (g, own, gen, net = null, edit = false) => ({ g, own, gen, net, edit, k: types.length + 1, counts: countsOf(g) });
+function push(e) {
+  history = history.slice(0, idx + 1); history.push(e); // editing in the past drops the old future
+  if (history.length > HISTORY) history.shift();
+  idx = history.length - 1;
+}
+function forward(t0 = performance.now()) {
+  const from = cur().g;
+  if (idx < history.length - 1) { idx++; return draw(from, t0); }
+  const c = cur(), g = step(c.g, n, types.length), own = c.own.slice(), k = types.length + 1, net = new Int32Array(k * k);
+  for (let i = 0; i < g.length; i++) {
+    if (own[i] && !c.counts[own[i]]) own[i] = 0; // a type that was already dead has no territory left to steal
+    const t = g[i];
+    if (t && t !== own[i]) { net[t * k + own[i]]++; net[own[i] * k + t]--; own[i] = t; }
+  }
+  push(entry(g, own, c.gen + 1, net)); draw(from, t0);
+}
+// Fill empty cells with the given types at the current density (split between them).
+function scatter(g, own, ids) {
+  const p = $('dens').value / 100;
+  for (let i = 0; i < g.length; i++) if (!g[i] && Math.random() < p) g[i] = own[i] = ids[Math.floor(Math.random() * ids.length)];
+}
+
+// --- drawing ---
+function draw(from = null, t0 = performance.now()) {
+  const e = cur(), alive = e.g.length - e.counts[0];
+  anim = from ? { from, to: e.g, t0, dur: +$('speed').value } : null;
+  renderCells(from, e.g, from && $('animate').checked ? 0 : 1); // anim still times the turn when animations are off
+  $('gen').textContent = e.gen + (e.edit ? ' (edited)' : '');
+  $('bgen').textContent = started ? `Gen ${e.gen}` : '';
+  $('back').disabled = idx === 0;
+  const s = history.indexOf(startEntry);
+  $('restart').disabled = s < 0 || s === idx;
+  $('restart').title = startLost ? 'Edited during the game: the start state is gone' : 'Back to the state when you pressed Start';
+  $('stCells').textContent = `${alive} cells`;
+  $('stGrid').textContent = `Grid ${n} × ${n} × ${n}`;
+  if (started) { drawBoard(e, alive); drawTimeline(); }
+  if ($('editor').open) drawSlice();
+}
+
+function drawBoard(e, alive) {
+  const pct = c => (alive ? 100 * c / alive : 0).toFixed(1) + '%';
+  const rows = types.map((t, i) => ({ id: i + 1, ...t, c: e.counts[i + 1] || 0 }));
+  $('bar').innerHTML = rows.filter(r => r.c).map(r => `<span title="${esc(r.name)} ${pct(r.c)}" style="width:${pct(r.c)};background:${r.color}"></span>`).join('');
+  $('rank').innerHTML = rows.sort((a, b) => b.c - a.c).map((r, pos) => {
+    let deltas = '';
+    if (e.net && r.id < e.k) for (let j = 1; j < e.k; j++) {
+      const v = e.net[r.id * e.k + j];
+      if (v && j !== r.id) deltas += `<span class="delta" style="color:${types[j - 1].color}" title="vs ${esc(types[j - 1].name)}">${v > 0 ? '+' : ''}${v}</span>`;
+    }
+    const dead = !r.c;
+    return `<tr class="main ${dead ? 'dead' : ''}"><td class="muted">${pos + 1}</td>
+      <td><span class="row"><span class="sw" style="background:${r.color}"></span><span class="name">${esc(r.name)}</span></span></td>
+      <td class="num">${r.c}</td><td class="num">${dead ? 'Dead' : pct(r.c)}</td><td class="health">${dead ? '' : health(r.id, e)}</td></tr>`
+      + (deltas ? `<tr class="${dead ? 'dead' : ''}"><td></td><td colspan="4">${deltas}</td></tr>` : '');
+  }).join('');
+}
+
+// Compare with the newest history entry at least 10 generations older: ±15% = good / bad, else balanced.
+// Re-judged every 10 generations: the label shown at gen g compares gen ⌊g/10⌋·10 with the 10 generations before it.
+function health(id, e) {
+  const c = Math.floor(e.gen / 10) * 10;
+  const at = gen => { // latest entry of that generation (after any edits), looking back from the current point
+    for (let j = idx; j >= 0; j--) if (history[j].gen <= gen) return history[j].gen === gen ? history[j] : null;
+    return null;
+  };
+  const after = at(c), before = c >= 10 && at(c - 10);
+  if (!after || !before || c - 10 < (types[id - 1].addedAt || 0)) return '<span class="even">—</span>'; // no full window since it existed
+  const was = before.counts[id] || 0, now = after.counts[id] || 0, start = startSize[id] || 0;
+  const change = was ? (now - was) / was : 1; // from nothing to something counts as growth
+  const tip = `title="Gen ${c - 10} → ${c}: ${was} → ${now} cells (started with ${start}). Next check at gen ${c + 10}."`;
+  // Compared with the starting size, these override the 10-generation trend.
+  if (start && now < 0.3 * start) return `<span class="bad" ${tip}>✖ Near extinct</span>`;
+  if (start && now >= 1.3 * start) return `<span class="good" ${tip}>★ Thriving</span>`;
+  if (change >= 0.15) return `<span class="good" ${tip}>▲ Good</span>`;
+  if (change <= -0.15) return `<span class="bad" ${tip}>▼ Bad</span>`;
+  return `<span class="even" ${tip}>● Balanced</span>`;
+}
+
+function drawTimeline() {
+  const tl = $('tl'), ctx = tl.getContext('2d'), H = tl.height, wrap = $('tlwrap');
+  tl.width = history.length * COLW;
+  history.forEach((e, x) => {
+    const alive = e.g.length - e.counts[0];
+    let y = H;
+    for (let j = 1; alive && j < e.counts.length; j++) {
+      const hh = H * e.counts[j] / alive;
+      ctx.fillStyle = types[j - 1].color; ctx.fillRect(x * COLW, y - hh, COLW, hh); y -= hh;
+    }
+    if (e.edit) { ctx.fillStyle = '#e5c07b'; ctx.fillRect(x * COLW, 0, COLW, 4); }
+  });
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(idx * COLW, 0, 2, H);
+  const cx = idx * COLW; // keep cursor in view; older entries overflow left and are reached by scrolling back
+  if (cx < wrap.scrollLeft || cx > wrap.scrollLeft + wrap.clientWidth - 20) wrap.scrollLeft = cx - wrap.clientWidth + 40;
+}
+
+function drawSlice() {
+  const sl = $('slice'), ctx = sl.getContext('2d'), g = cur().g, cs = sl.width / n;
+  ctx.fillStyle = '#1e1e1e'; ctx.fillRect(0, 0, sl.width, sl.height);
+  for (let x = 0; x < n; x++) for (let z = 0; z < n; z++) {
+    const t = g[(x * n + sliceY) * n + z];
+    ctx.fillStyle = t ? types[t - 1].color : '#2d2d2d';
+    ctx.fillRect(x * cs + 0.5, z * cs + 0.5, cs - 1, cs - 1);
+  }
+}
+
+function refreshTypes() {
+  $('types').innerHTML = types.map(t => `<li><span class="sw" style="background:${t.color}"></span>${esc(t.name)}</li>`).join('');
+  const b = $('brush').value;
+  $('brush').innerHTML = types.map((t, i) => `<option value="${i + 1}">${esc(t.name)}</option>`).join('') + '<option value="0">Eraser</option>';
+  if (b) $('brush').value = b;
+}
+
+// --- controls ---
+function setStarted(v) {
+  started = v;
+  $('boardEmpty').hidden = v; $('boardBody').hidden = !v;
+  if (!v) { $('tl').width = 0; }
+}
+function reset(empty = false) {
+  pause();
+  n = +$('size').value;
+  const g = new Uint8Array(n ** 3), own = new Uint8Array(n ** 3);
+  if (!empty) scatter(g, own, types.map((_, i) => i + 1));
+  history = [entry(g, own, 0)]; idx = 0;
+  camera.position.set(n * 1.5, n * 1.2, n * 1.9); controls.target.set(0, 0, 0);
+  scene.remove(frame, sliceBox);
+  scene.add(frame = outline(n, 0x6a6a6a, 0.6), sliceBox = outline(1, 0xe5c07b, 0.9));
+  sliceBox.visible = $('editor').open;
+  setSlice(Math.min(sliceY, n - 1));
+  setStarted(false);
+  startEntry = null; startLost = false; startSize = [];
+  $('play').textContent = '▶ Start';
+  draw();
+}
+function setSlice(y) {
+  sliceY = ((y % n) + n) % n; // wrap: above the top layer comes the bottom one
+  $('yVal').textContent = sliceY;
+  sliceBox.position.y = sliceY - (n - 1) / 2;
+  if ($('editor').open) drawSlice();
+}
+function pause() { playing = false; $('play').textContent = '▶ Resume'; }
+function play() {
+  setStarted(true);
+  if (!startEntry && !startLost) { startEntry = cur(); startSize = startEntry.counts.slice(); }
+  playing = true; $('play').textContent = '❚❚ Pause';
+  if (anim) { drawBoard(cur(), cur().g.length - cur().counts[0]); drawTimeline(); } else draw();
+}
+
+$('play').onclick = () => playing ? pause() : play();
+$('back').onclick = () => { pause(); if (idx > 0) { const from = cur().g; idx--; draw(from); } };
+$('fwd').onclick = () => { pause(); forward(); };
+$('restart').onclick = () => { pause(); const s = history.indexOf(startEntry); if (s >= 0) { idx = s; draw(); } };
+// Editing at the start state is just setup (Start re-records it); editing anywhere else mid-game loses it.
+function noteEdit() {
+  if (startEntry && cur() !== startEntry) startLost = true;
+  startEntry = null;
+}
+$('reseed').onclick = () => reset();
+$('animate').onchange = () => { if (!$('animate').checked) renderCells(null, cur().g, 1); };
+$('clear').onclick = () => reset(true);
+$('size').oninput = e => { $('sizeVal').textContent = e.target.value; reset(); };
+$('dens').oninput = e => { $('densVal').textContent = e.target.value + '%'; };
+$('speed').oninput = e => { $('speedVal').textContent = e.target.value + ' ms'; };
+$('tname').onkeydown = e => { if (e.key === 'Enter') $('add').click(); }; // returning false here would cancel every keystroke
+$('add').onclick = () => {
+  const name = $('tname').value.trim();
+  if (!name) return $('tname').focus();
+  if (types.length >= 255) return alert('Max 255 types');
+  types.push({ name, color: $('tcolor').value, addedAt: cur().gen });
+  $('tname').value = '';
+  refreshTypes();
+  const c = cur(), g = c.g.slice(), own = c.own.slice();
+  scatter(g, own, [types.length]); // new type joins in empty space as an edit entry
+  noteEdit();
+  push(entry(g, own, c.gen, null, true));
+  startSize[types.length] = cur().counts[types.length]; // a type added mid-game starts at its added size
+  draw(c.g);
+};
+
+// Timeline scrubbing
+const scrub = e => {
+  if (!e.buttons) return;
+  pause();
+  idx = Math.max(0, Math.min(history.length - 1, Math.floor(e.offsetX / COLW)));
+  draw();
+};
+$('tl').onpointerdown = e => { $('tl').setPointerCapture(e.pointerId); scrub(e); };
+$('tl').onpointermove = scrub;
+
+// Layer editor: one drag stroke = one history entry
+const sl = $('slice');
+function paint(e) {
+  if (!e.buttons) return;
+  const cs = sl.width / n, x = Math.floor(e.offsetX / cs), z = Math.floor(e.offsetY / cs);
+  if (x < 0 || z < 0 || x >= n || z >= n) return;
+  if (!stroke) { pause(); noteEdit(); const c = cur(); stroke = entry(c.g.slice(), c.own.slice(), c.gen, null, true); push(stroke); }
+  const i = (x * n + sliceY) * n + z, b = +$('brush').value;
+  if (stroke.g[i] === b) return;
+  stroke.g[i] = stroke.own[i] = b;
+  stroke.counts = countsOf(stroke.g);
+  draw();
+}
+sl.onpointerdown = e => { sl.setPointerCapture(e.pointerId); stroke = null; paint(e); };
+sl.onpointermove = paint;
+sl.onpointerup = () => { stroke = null; };
+let wheelAcc = 0; // trackpads send many small deltas; step one layer per ~60px
+sl.addEventListener('wheel', e => {
+  e.preventDefault();
+  wheelAcc += e.deltaY;
+  if (Math.abs(wheelAcc) >= 60) { setSlice(sliceY + (wheelAcc < 0 ? 1 : -1)); wheelAcc = 0; }
+}, { passive: false });
+$('up').onclick = () => setSlice(sliceY + 1);
+$('down').onclick = () => setSlice(sliceY - 1);
+$('editor').ontoggle = () => { sliceBox.visible = $('editor').open; if ($('editor').open) { pause(); drawSlice(); } };
+
+refreshTypes();
+reset();
+</script>
+</body>
+</html>
