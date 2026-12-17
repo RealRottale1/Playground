@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Match</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="topBar" class="panel">
+        <div id="goal">
+            <span class="label">Goal</span>
+            <span id="goalIcon"></span>
+            <span id="goalName"></span>
+        </div>
+        <div id="moveCounter"><span class="label">Moves</span> <span id="moveCount">0</span></div>
+        <div id="controls">
+            <button id="undoButton" class="mc-button">Undo</button>
+            <button id="solutionButton" class="mc-button">See Solution</button>
+            <button id="skipButton" class="mc-button" title="Skip to a different goal">Skip</button>
+        </div>
+    </header>
+
+    <div id="tabRow">
+        <nav id="tabs"></nav>
+        <button id="bookButton" title="Recipe Book: show every possible move">
+            <img src="textures/gui/button.png" alt="Recipe Book">
+        </button>
+    </div>
+
+    <main id="mainPanel" class="panel">
+        <!-- Recipe book off: build moves by dragging items into the station -->
+        <section id="stationView">
+            <p id="stationHint" class="hint"></p>
+            <div id="station"></div>
+        </section>
+        <!-- Recipe book on: list of every move for the tab -->
+        <section id="bookView" hidden>
+            <div id="bookSacrifice" hidden></div>
+            <div id="movesGrid"></div>
+            <p id="movesEmpty" class="hint" hidden>No moves of this type use anything in your inventory.</p>
+        </section>
+    </main>
+
+    <footer id="inventoryPanel" class="panel">
+        <div class="panel-title">Inventory</div>
+        <div id="inventoryGrid"></div>
+    </footer>
+
+    <!-- Rules (shown on load) -->
+    <div id="rulesOverlay" class="overlay">
+        <div class="dialog panel">
+            <h1>Minecraft Match</h1>
+            <ol class="rules">
+                <li>Given your starting inventory, reach the goal item.</li>
+                <li>You can <b>craft</b> like normal and use the <b>furnace</b> like normal (no fuel needed).
+                    You can also <b>uncraft</b> an item using the uncrafting table. Lastly you can use the <b>alchemy</b> table to swap one item for another in a recipie.
+                    Simply lay out the recipe missing one tile and that tile is free, but you must <b>sacrifice</b> one extra
+                    item of your choice to complete the transformation.</li>
+            </ol>
+            <p class="hint">Drag items from your inventory into the station, or click an item and then
+                click a slot. The green recipe book shows every possible move, but true OG's don't need it.</p>
+            <p class="hint">The fewer moves is better. Notch will also try to beat your route when finished.</p>
+            <p id="loadError" class="error" hidden></p>
+            <button id="startButton" class="mc-button" disabled>Loading…</button>
+        </div>
+    </div>
+
+    <!-- Notch thinking -->
+    <div id="thinkingOverlay" class="overlay" hidden>
+        <div class="dialog panel"><p>Notch is working out the fastest route…</p></div>
+    </div>
+
+    <!-- Solution / results (advancement style) -->
+    <div id="resultOverlay" class="overlay" hidden>
+        <div class="dialog panel wide">
+            <h2 id="resultTitle"></h2>
+            <p id="resultSummary"></p>
+            <div id="resultRows"></div>
+            <button id="playAgainButton" class="mc-button">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Achievement toasts (bottom right) -->
+    <div id="toasts" aria-live="polite"></div>
+
+    <script src="textures.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
