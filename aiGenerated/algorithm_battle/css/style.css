@@ -1,0 +1,100 @@
+/* Same look as conways_game_of_war_3d. */
+:root { --bg: #1e1e1e; --panel: #252526; --head: #2d2d2d; --border: #3c3c3c; --input: #3c3c3c;
+        --text: #cccccc; --muted: #8c8c8c; --accent: #0e639c; --accent-h: #1177bb; }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: grid; overflow: hidden; background: var(--bg); color: var(--text);
+       font: 12px/1.4 -apple-system, "Segoe UI", system-ui, sans-serif;
+       grid-template: "tool tool tool" 32px "left view right" 1fr "time time time" 112px "status status status" 22px / 260px 1fr 290px; }
+#toolbar { grid-area: tool; display: flex; align-items: center; gap: 4px; padding: 0 6px; background: var(--head); border-bottom: 1px solid var(--border); }
+.sep { width: 1px; height: 18px; background: var(--border); margin: 0 8px; }
+.spacer { flex: 1; }
+aside { background: var(--panel); overflow-y: auto; min-height: 0; }
+#left { grid-area: left; border-right: 1px solid var(--border); }
+#right { grid-area: right; border-left: 1px solid var(--border); }
+#viewport { grid-area: view; position: relative; min-width: 0; min-height: 0; overflow: hidden; background: #1a1a1a; }
+#time { grid-area: time; background: var(--panel); border-top: 1px solid var(--border); min-width: 0; }
+#statusbar { grid-area: status; display: flex; gap: 18px; align-items: center; padding: 0 8px; background: var(--head); border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+.head { display: flex; align-items: center; justify-content: space-between; height: 22px; padding: 0 8px; background: var(--head);
+        font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #bbbbbb;
+        border-bottom: 1px solid var(--border); border-top: 1px solid var(--border); cursor: default; }
+aside > .head:first-child, #time > .head { border-top: 0; }
+.body { padding: 8px; }
+.prop { display: grid; grid-template-columns: 84px 1fr 48px; align-items: center; gap: 6px; margin: 4px 0; }
+.prop label { color: var(--muted); }
+output { text-align: right; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 4px; align-items: center; }
+button { background: #3a3d41; color: var(--text); border: 1px solid #4a4d51; border-radius: 0; padding: 0 10px; height: 24px; font: inherit; cursor: pointer; }
+button:hover:not(:disabled) { background: #45494e; }
+button:disabled { color: #666666; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #ffffff; min-width: 76px; }
+button.primary:hover { background: var(--accent-h); }
+input[type=text], input[type=number], select { background: var(--input); color: var(--text); border: 1px solid var(--input); border-radius: 0; height: 24px; padding: 0 6px; font: inherit; min-width: 0; }
+input[type=color] { width: 28px; height: 22px; padding: 1px; border: 1px solid var(--border); border-radius: 0; background: var(--input); flex: none; cursor: pointer; }
+input[type=checkbox] { accent-color: var(--accent); margin: 0; }
+input[type=range] { width: 100%; margin: 0; accent-color: var(--accent); }
+:focus-visible { outline: 1px solid var(--accent); outline-offset: -1px; }
+select:disabled, input:disabled { color: #666666; }
+.sw { width: 10px; height: 10px; display: inline-block; flex: none; border: 1px solid rgba(0, 0, 0, .5); }
+ul { list-style: none; margin: 0 0 6px; padding: 0; }
+ul li { display: flex; align-items: center; gap: 6px; min-height: 22px; padding: 0 2px; }
+.muted { color: var(--muted); }
+.bar { display: flex; height: 6px; background: var(--input); margin: 2px 0 8px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; color: var(--muted); padding: 3px 4px; border-bottom: 1px solid var(--border); }
+td { padding: 3px 4px; vertical-align: middle; }
+th.num, td.num { text-align: right; }
+tr.main td { border-top: 1px solid #2f2f2f; }
+tr.dead td { color: #6b6b6b; }
+tr.dead .name { text-decoration: line-through; }
+tr.hot td { background: #2a2d2e; }
+tr.win .name { color: #e5c07b; }
+#tlwrap { overflow-x: auto; overflow-y: hidden; padding: 6px 8px 0; }
+#tl { display: block; cursor: ew-resize; touch-action: none; background: #1e1e1e; }
+
+/* Algorithm list: scrollable, one row per algorithm with its description underneath. */
+#algoList, #weaponList { max-height: 300px; overflow-y: auto; margin: 6px 0; border: 1px solid var(--border); background: var(--bg); }
+ul.pick li { display: block; padding: 5px 7px; cursor: pointer; border-bottom: 1px solid #2a2a2a; }
+ul.pick li:hover { background: #2a2d2e; }
+ul.pick li.sel { background: #04395e; outline: 1px solid var(--accent); outline-offset: -1px; }
+ul.pick .aname { font-weight: 600; }
+ul.pick .adesc { color: var(--muted); font-size: 11px; }
+
+/* Teams: drag rows between team groups */
+#teamList { margin-top: 6px; }
+#teamList li { gap: 6px; }
+#teamList li.team { margin-top: 6px; font-weight: 600; border-bottom: 1px solid var(--border); }
+#teamList li.member { padding-left: 14px; cursor: grab; }
+#teamList li.member.empty { cursor: default; color: var(--muted); font-style: italic; }
+#teamList li.drop { background: #04395e; }
+#teamList li.dragging { opacity: .4; }
+#teamList .tname, #teamList .uname { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#teamList input[type=color] { width: 20px; height: 18px; }
+#teamList button { height: 18px; padding: 0 6px; }
+.grip { width: 20px; text-align: center; color: var(--muted); }
+
+/* Board view */
+#board { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
+#board.dragging { cursor: grabbing; }
+#banner { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); padding: 4px 12px; background: var(--head);
+          border: 1px solid #e5c07b; color: #e5c07b; font-weight: 600; pointer-events: none; white-space: nowrap; }
+#tooltip { position: absolute; pointer-events: none; background: var(--head); border: 1px solid var(--border);
+           padding: 4px 8px; font-size: 11px; white-space: nowrap; z-index: 2; }
+[hidden] { display: none !important; }
+
+/* Panel tabs (same strip style as section heads) */
+.tabs { display: flex; height: 26px; background: var(--head); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 1; }
+.tab { height: 26px; background: transparent; border: 0; border-bottom: 2px solid transparent; padding: 0 12px;
+       font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.tab:hover:not(:disabled) { background: transparent; color: var(--text); }
+.tab.on { color: #ffffff; border-bottom-color: var(--accent); }
+.tab[data-ltab=weapons] { color: #e06c6c; }
+.tab[data-ltab=weapons].on { color: #ffffff; border-bottom-color: #e06c6c; }
+#board.aim { cursor: crosshair; }
+
+/* Team names are edited in place */
+#teamList input.tname { min-width: 0; background: transparent; border: 1px solid transparent; color: inherit; font: inherit; font-weight: 600; padding: 0 3px; border-radius: 2px; }
+#teamList input.tname:hover { border-color: var(--border); }
+#teamList input.tname:focus { border-color: var(--accent); background: #1e1e1e; outline: none; }
+#rank tr { position: relative; background: var(--panel, #252526); }
+.ice { margin-left: 6px; color: #9ad9ff; font-size: 11px; }

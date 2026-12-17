@@ -1,0 +1,66 @@
+A webpage application that simulates the algorithm battles seen on instagram.
+
+Rules.
+A user can select from a list of algorithms to place on a board.
+Every turn each algorithm can take no more than 1 empty tile as specified by their algorithm.
+If a tile is already taken it cannot be re-taken. If an algorithm has no more tiles to take it stops.
+The winning algorithm is the one that secures the most tiles.
+
+Algorithms:
+BFS - Bredth first search spread.
+DFS - Depth first search spread.
+BFS bidirectional - Picks an avilable empty spot on the board and preforms BFS on both ends (1 move per tick so either the start xor the end can move at a given time). If it detects a path between the start and end is no longer possible it selects a new end position.
+Right Maze Runner - Walks in a straight line. If it can't move in its direction it turns 90 degrees to the right and trys to move in that direction. If it is stuck it goes back until it can move. This simulates the algorithm used to solve simple labyrinths
+Left Maze Runner - Near exact same as right maze runner but instead turns 90 degrees left
+Random - From all empty cells it touches it picks a random one to take.
+Recursive - Similar to how a recursive tree works. It generates the recursive path that branches out it multiple other branches. If a branch gets cut off by another cell type it should return and go to the next branch. This gives the allusion of lightning/tree structure.
+Prism - Shoots off in a random direction and continues in that direction until it hits something it cant take like another cell or a border. When it hits this it changes its angle similar to how pong works. So keep track of the x and y direction if it hits a wall at x=-1 x becomes x=1 like in pong. If it gets trapped it just moves back down itself until it finds a place to move from there it picks a random direction and begins again.
+Langtons Ant - picks the next open cell according to langtons ant. cells wont turn off nor on but rather the algorithm just picks the next cell that isnt on to turn on. If it gets cut of it ends.
+RRT - Picks a random empty spot on the board and moves towards it. If it gets cut off such that no way to it exists it picks a different random spot to move to.
+Hunter - Spreads out towards other cell types blocking them from growing any more.
+IDS - Unsure how this works but I found it and it looks cool.
+Morton Scan
+A*
+Ridge Seeker
+Six Rays
+Bit reverse
+lookahead
+
+Style:
+You can select from different borders/grid layouts. You have circle (uses squares), square (uses squares), triangle (uses triangles), and hexagon (uses hexagons)
+The last 10 new cells for each cell type will be colored lighter so they glow.
+When the simulation ends allow the user to hover over the algorithm types. It will outline the cells and show what rank it got and how many spots it got along with the name of the algorithm.
+The winning algorithm will glow.
+You can add more algorithms while the game is running but you cannot change the grid type.
+You can pause and reset. 
+At the bottom as the game progresses a bar percentage bar will track what cells have the highest percentage. So if a cell takes up 25% of the board it is represented as 25% of the bar. Dragging the bar back allows you to rewind and moving it forward allows you to go back to before you rewinded. Include empty space in the percentage bar as well.
+Each algorithm you can select from should have a description. It should be stored in a scrollable list layout that is easy to use.
+Add a team selector which allows you to assign multiple different algorithms to a shared team this means they wont fight each other if they are on the same team.
+Allow the user to rotate the board 
+
+
+1. Add a setting option called size dictates order which makes it so the the cell type with the most cells plays first. Set it to true by default. If it is false then it simply picks a random order to go in.
+2. If a algorithm backtracks it cost nothing so long as it is not changing cells. 1 cell change cost 1 turn always.
+3. Default is optimal as it would result in drastic differences between the grid types.
+4. No, an algorithm like Bidirectional BFS can place a cell at a location it does not currently touch. This may be overpowered but thats just the nature of certain algorithms. I mainly just want this to be a fun learning program for those who do not understand algorithms so giving representation is important.
+5. Yes you click where the algorithm should be placed. If every cell placed is its own meaning even if you place 2 BFS they will attack each others land claims. The only way they wont is if you make them teams from which the color of the team members are unifomr to signify the team.
+6. The board size will of course have a hard and soft cap on size such that it cant be too small nor too big but the user will be able to change the size with a slider and number input.  Likewise a speed slider will also be needed.
+7. The game ends when no algorithm left on the board has any valid move left. This does not inherintly mean every empty cell is taken just that no more moves can be done.
+8. Are we serius? if I team a BFS and DFS togther the BFS can use the tiles discovered in DFS. They litteraly share everything. They glow as one because they are one their rank and scores are togther because they are one.
+9. Yes make it work for all grid types like you mentioned.
+10. As specified if bidirectional BFS meet they pick a new end point and keep going.
+11. Maze runner is a random direction.
+12. The default you gave is good.
+13. When you hit a corner of course both x and y flip. It should pick a nicer angle.
+14. yes but just to ensure you understand it calculates the next cell it has not already claimed that follow the ant rule to claim. So behind the hood in its brain it simulates the actual on off stuff but does not move until it find a cell that it hasnt claimed that the ant rules say it should claim next and if it gets cut off it just stops.
+15. Yes
+16. The whole point of a hunter is to choke of the enemy. KEY WORD HERE ENEMY WHY WOULD IT FUCKING ATTACK ITS TEAMATE ITS NOT A TEAMATE IF YOU FUCKING ATTACK IT.
+17. Yes
+18. All of those assumptions are correct. I would also like to see an algorithm that basicly combines everything so its the best algorithm it predicts the moves of the other cells and counters it so it usually ends up wining a good amount of the time.
+19. No it is only as I mention 4 types to choose from.
+20. When you create a new unit it picks a random unchosen color but you can manually change the color. Teams always share the same color
+21. Both as I fucking mentioned.
+22. Yes you should cap the history so if it goes off the screen length it is deleted in a short while (so you can still rewind it if you want but its close to being gone)
+23. It is purely visual and it should not be snaps nor steps. It should be free to rotate the amount the user rotates the board.
+24. When a game is going clicking restart sets it to before you clicked play. From there the reset button becomes clear. Clicking it now wipes the whole board. Also switching board types wipes everything.
+25. It should not need a server to run. It should not be all stored in an html. CSS goes in the CSS file, JS in the JS files, and html in the html files. Condencining it all into one file is just plain stupid. I dont need a link as I can publish it myself.

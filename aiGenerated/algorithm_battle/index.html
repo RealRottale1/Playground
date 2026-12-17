@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Algorithm Battle</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="toolbar">
+  <button id="back" title="Step back" aria-label="Step back">⏮</button>
+  <button id="playBtn" class="primary">▶ Start</button>
+  <button id="fwd" title="Step forward" aria-label="Step forward">⏭</button>
+  <button id="resetBtn">Clear</button>
+  <div class="sep"></div>
+  <label for="speed" class="muted">Speed</label>
+  <input id="speed" type="range" min="0" max="100" value="45" style="width:110px">
+  <output id="speedOut" style="width:80px"></output>
+  <label class="row" title="Biggest team moves first; off = random order"><input id="sizeOrder" type="checkbox" checked> Size dictates order</label>
+  <div class="sep"></div>
+  <label for="zoom" class="muted">Zoom</label>
+  <input id="zoom" type="range" min="0" max="100" step="0.5" value="0" style="width:110px">
+  <output id="zoomOut" style="width:44px">100%</output>
+  <button id="fit" title="Zoom out and re-centre the board">Fit</button>
+  <div class="sep"></div>
+  <span class="muted">Turn</span>&nbsp;<b id="turn">0</b>
+  <div class="spacer"></div>
+  <span id="status" class="muted" role="status"></span>
+  <div class="sep"></div>
+  <label class="row" title="Shuffle also picks a random board shape and size"><input id="shuffleBoard" type="checkbox" checked> Board too</label>
+  <button id="shuffle" title="Wipe and place a random set of algorithms at random spots">🎲 Shuffle</button>
+</div>
+
+<aside id="left">
+  <div class="tabs" role="tablist" aria-label="Left panel">
+    <button class="tab on" role="tab" data-ltab="setup">Setup</button>
+    <button class="tab" role="tab" data-ltab="weapons" hidden>Weapons</button>
+  </div>
+  <div id="ltab-setup">
+    <div class="head">Board</div>
+    <div class="body">
+      <div class="prop"><label for="gridType">Shape</label><select id="gridType"></select><span></span></div>
+      <div class="prop"><label for="sizeNum">Size</label><input id="sizeRange" type="range" value="40" aria-label="Board size slider"><input id="sizeNum" type="number" value="40"></div>
+      <div class="muted">Changing shape or size wipes the board. Locked while running.</div>
+    </div>
+    <div class="head">Algorithms</div>
+    <div class="body">
+      <input id="algoSearch" type="text" placeholder="Filter…" aria-label="Filter algorithms" style="width:100%">
+      <ul id="algoList" class="pick"></ul>
+      <div class="prop" style="grid-template-columns:84px 1fr"><label for="placeTeam">Place on</label><select id="placeTeam"></select></div>
+      <div class="muted">Click an empty tile to place <b id="placing"></b>.</div>
+    </div>
+  </div>
+  <div id="ltab-weapons" hidden>
+    <div class="head">Weapons</div>
+    <div class="body">
+      <ul id="weaponList" class="pick">
+        <li data-weapon="bomb" class="sel"><div class="aname">💣 Bomb</div><div class="adesc">Click a tile to drop it. It counts down 10 turns, flashes, then explodes and destroys every tile in its blast radius.</div></li>
+        <li data-weapon="laser"><div class="aname">🔦 Laser</div><div class="adesc">Drag a line across the board. The beam burns along the line from where you started, destroying every tile it cuts through.</div></li>
+        <li data-weapon="wall"><div class="aname">🧱 Wall</div><div class="adesc">Drag a line to build a wall. It crushes what is under it, and nobody can take or break it for the rest of the game.</div></li>
+        <li data-weapon="bolt"><div class="aname">⚡ Lightning</div><div class="adesc">Click anywhere. Crooked strands fork outward from the strike and destroy every algorithm tile they cross. Walls stop them.</div></li>
+        <li data-weapon="freeze"><div class="aname">❄️ Freeze</div><div class="adesc">Click an algorithm's tile to freeze its whole team. A frozen team skips its turns until the ice melts.</div></li>
+      </ul>
+      <div class="prop" data-for="bomb"><label for="bombR">Blast radius</label><input id="bombR" type="range" min="1" max="15" value="4"><output for="bombR">4</output></div>
+      <div class="prop" data-for="laser" hidden><label for="laserW">Laser width</label><input id="laserW" type="range" min="1" max="10" value="2"><output for="laserW">2</output></div>
+      <div class="prop" data-for="wall" hidden><label for="wallW">Wall width</label><input id="wallW" type="range" min="1" max="6" value="1"><output for="wallW">1</output></div>
+      <div class="prop" data-for="bolt" hidden><label for="boltN">Bolt size</label><input id="boltN" type="range" min="10" max="300" value="80"><output for="boltN">80</output></div>
+      <div class="prop" data-for="freeze" hidden><label for="freezeT">Freeze turns</label><input id="freezeT" type="range" min="2" max="100" value="20"><output for="freezeT">20</output></div>
+      <div class="muted">Sizes are in tiles. Right-drag or Shift-drag still rotates the board; switch to Setup to drag it around.</div>
+    </div>
+  </div>
+</aside>
+
+<div id="viewport">
+  <canvas id="board"></canvas>
+  <div id="banner" hidden></div>
+  <div id="tooltip" hidden></div>
+</div>
+
+<aside id="right">
+  <div class="tabs" role="tablist" aria-label="Right panel">
+    <button class="tab on" role="tab" data-rtab="teams">Teams</button>
+    <button class="tab" role="tab" data-rtab="board">Board <span id="bturn" class="muted"></span></button>
+  </div>
+  <div id="rtab-teams">
+    <div class="body">
+      <div class="row">
+        <input id="tname" type="text" placeholder="Team name" aria-label="New team name" style="flex:1">
+        <input id="tcolor" type="color" value="#e6194b" aria-label="New team colour">
+        <button id="addTeam">Add team</button>
+      </div>
+      <ul id="teamList"></ul>
+      <div class="muted">Drag an algorithm onto a team to join it; drag it to Solo to leave.</div>
+    </div>
+  </div>
+  <div id="rtab-board" hidden>
+    <div class="body">
+      <div id="boardEmpty" class="muted">Start the simulation to see the board.</div>
+      <div id="boardBody" hidden>
+        <div id="bar" class="bar"></div>
+        <table><thead><tr><th style="width:18px">#</th><th>Type</th><th class="num">Tiles</th><th class="num">Share</th></tr></thead><tbody id="rank"></tbody></table>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<div id="time">
+  <div class="head">History <span class="muted" style="font-weight:400;text-transform:none">Drag to rewind / redo · yellow mark = edit</span></div>
+  <div id="tlwrap"><canvas id="tl" height="72" aria-label="History timeline"></canvas></div>
+</div>
+
+<div id="statusbar">
+  <span id="stTiles">0 tiles</span><span id="stGrid"></span>
+  <span class="spacer"></span>
+  <span>Click: place · Drag: move · Right-drag / Shift-drag: rotate · Scroll / pinch: zoom · Space: play/pause</span>
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/grid.js"></script>
+<script src="js/algorithms.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
