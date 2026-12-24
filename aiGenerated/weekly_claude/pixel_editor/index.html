@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Editor</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <details id="fileMenu">
+    <summary>File</summary>
+    <div class="menu">
+      <button data-do="new">New drawing</button>
+      <button data-do="open" title="Cmd+O">Open project</button>
+      <button data-do="save" title="Save a project file that keeps your layers (Cmd+S)">Save project</button>
+      <button data-do="import">Import image as layer</button>
+    </div>
+  </details>
+  <button data-do="resize">Canvas size</button>
+  <button data-do="export">Download</button>
+  <button data-do="undo" title="Undo (Cmd+Z)">↶ Undo</button>
+  <button data-do="redo" title="Redo (Cmd+Shift+Z)">↷ Redo</button>
+  <input id="docName" type="text" aria-label="Drawing name" title="Drawing name" maxlength="80" spellcheck="false">
+</header>
+
+<nav id="tools" aria-label="Tools"><h2>Tools</h2><div id="toolGrid"></div></nav>
+
+<div id="options">
+  <strong id="toolName"></strong>
+  <label title="Copy your edits left to right (X)"><input type="checkbox" data-opt="mirrorX">Mirror X</label>
+  <label title="Copy your edits top to bottom (Y)"><input type="checkbox" data-opt="mirrorY">Mirror Y</label>
+  <label title="Show the pixel grid (G)"><input type="checkbox" id="grid">Grid</label>
+  <label data-for="box circle"><input type="checkbox" data-opt="center">Center</label>
+  <label data-for="box circle"><input type="checkbox" data-opt="fill">Fill</label>
+  <label data-for="swap"><input type="checkbox" data-opt="swapAll">Swap all</label>
+  <label data-for="blend" title="Cover the whole layer, on top of what is already drawn, instead of only the area you click"><input type="checkbox" data-opt="wholeLayer">Whole layer</label>
+  <span data-for="select lasso">
+    <button data-do="flipX" data-sel>Flip X</button>
+    <button data-do="flipY" data-sel>Flip Y</button>
+    <button data-do="copy" data-sel title="Cmd+C">Copy</button>
+    <button data-do="cut" data-sel title="Cmd+X">Cut</button>
+    <button data-do="paste" title="Cmd+V">Paste</button>
+    <button data-do="delete" data-sel title="Delete">Delete</button>
+  </span>
+</div>
+
+<aside id="sliders">
+  <div id="sizeBox">
+    <label for="sizeNum">Size</label>
+    <input id="sizeNum" type="number" min="1" max="512" data-num="size">
+    <input type="range" min="1" max="64" data-num="size" aria-label="Size" title="Size ( [ and ] )">
+  </div>
+  <div id="opacityBox">
+    <span>Opacity</span><output class="opacityOut"></output>
+    <input type="range" min="1" max="100" data-num="opacity" aria-label="Opacity">
+  </div>
+</aside>
+
+<main><canvas id="stage" aria-label="Drawing canvas"></canvas></main>
+
+<aside id="panel">
+  <section>
+    <h2>Zoom <output id="zoomOut"></output></h2>
+    <div class="row">
+      <button data-do="zoomOut" title="Zoom out (-)">−</button>
+      <input id="zoom" type="range" min="0" max="1000" aria-label="Zoom">
+      <button data-do="zoomIn" title="Zoom in (+)">+</button>
+      <button data-do="fit" title="Fit in window (0)">Fit</button>
+    </div>
+  </section>
+  <section id="layersBox">
+    <h2>Layers <span id="layerCount"></span></h2>
+    <ul id="layers"></ul>
+    <label class="row"><output id="layerOpacityOut"></output><input id="layerOpacity" type="range" min="0" max="100" aria-label="Layer opacity"></label>
+    <div class="buttons">
+      <button data-do="addLayer" title="Add a layer">Add</button>
+      <button data-do="copyLayer" title="Duplicate the selected layers">Duplicate</button>
+      <button data-do="deleteLayer" title="Delete the selected layers">Delete</button>
+      <button data-do="mergeUp" title="Merge with the layer above, or merge the selected layers">Merge up</button>
+      <button data-do="mergeDown" title="Merge with the layer below, or merge the selected layers">Merge down</button>
+      <button data-do="renameLayer" title="Or double-click the name">Rename</button>
+      <button data-do="mergeAllUp" title="Merge with every layer above">All up</button>
+      <button data-do="mergeAllDown" title="Merge with every layer below">All down</button>
+    </div>
+  </section>
+  <section>
+    <h2>Color</h2>
+    <div class="row">
+      <input id="color" type="color" aria-label="Color">
+      <input type="range" min="1" max="100" data-num="opacity" aria-label="Color opacity"><output class="opacityOut"></output>
+    </div>
+    <h3>Recent</h3><div id="recent" class="swatches"></div>
+    <h3>Saved <button data-do="saveColor" id="saveColor">+ Save color</button></h3>
+    <div id="saved" class="swatches"></div>
+  </section>
+  <footer><span id="info"></span><span id="autosave"></span></footer>
+</aside>
+
+<dialog id="sizeDialog" aria-labelledby="sizeTitle">
+  <form method="dialog">
+    <h2 id="sizeTitle"></h2>
+    <div class="row">
+      <label>Width <input id="newW" type="number" min="1" max="16384" step="1" required></label>
+      <label>Height <input id="newH" type="number" min="1" max="16384" step="1" required></label>
+    </div>
+    <label><input id="lockSize" type="checkbox">Symmetrical (width = height)</label>
+    <fieldset id="resizeMode">
+      <label><input type="radio" name="mode" value="crop" checked>Crop or add space (pixels stay the same)</label>
+      <label><input type="radio" name="mode" value="scale">Scale the drawing</label>
+      <div id="anchorRow">Keep the drawing at <div id="anchor"></div></div>
+    </fieldset>
+    <p id="sizeWarn" role="alert"></p>
+    <div class="row end"><button type="button" data-close>Cancel</button><button id="sizeOk" class="primary" value="ok"></button></div>
+  </form>
+</dialog>
+
+<dialog id="exportDialog" aria-labelledby="exportTitle">
+  <form method="dialog">
+    <h2 id="exportTitle">Download image</h2>
+    <div class="row">
+      <label>Format <select id="format"><option value="png">PNG</option><option value="jpg">JPEG</option><option value="webp">WEBP</option><option value="bmp">BMP</option><option value="svg">SVG</option></select></label>
+      <label>Scale <select id="scale"><option>1</option><option>2</option><option>4</option><option>8</option><option>16</option><option>32</option></select></label>
+    </div>
+    <p id="exportInfo"></p>
+    <div class="row end"><button type="button" data-close>Cancel</button><button class="primary" value="ok">Download</button></div>
+  </form>
+</dialog>
+
+<div id="toast" role="status"></div>
+<input id="openFile" type="file" accept=".pixel" hidden>
+<input id="imageFile" type="file" accept="image/*" hidden>
+
+<script src="js/core.js"></script>
+<script src="js/files.js"></script>
+<script src="js/view.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

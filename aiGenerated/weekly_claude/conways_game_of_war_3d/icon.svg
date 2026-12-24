@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 2x2x2 board of red and blue cells, seen from a corner; each face is a 2x2 square skewed into place -->
+  <path d="M16 1 L29 8.5 V23.5 L16 31 L3 23.5 V8.5 Z" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="matrix(6 3.5 -6 3.5 16 2)">
+    <path d="M.05 .05h.9v.9h-.9z M1.05 1.05h.9v.9h-.9z" fill="#f07b77"/>
+    <path d="M1.05 .05h.9v.9h-.9z M.05 1.05h.9v.9h-.9z" fill="#73b1f2"/>
+  </g>
+  <g transform="matrix(6 3.5 0 7 4 9)">
+    <path d="M1.05 .05h.9v.9h-.9z M.05 1.05h.9v.9h-.9z" fill="#d9534f"/>
+    <path d="M.05 .05h.9v.9h-.9z M1.05 1.05h.9v.9h-.9z" fill="#4a90d9"/>
+  </g>
+  <g transform="matrix(6 -3.5 0 7 16 16)">
+    <path d="M.05 .05h.9v.9h-.9z M1.05 1.05h.9v.9h-.9z" fill="#a33a37"/>
+    <path d="M1.05 .05h.9v.9h-.9z M.05 1.05h.9v.9h-.9z" fill="#2f69a6"/>
+  </g>
+</svg>
