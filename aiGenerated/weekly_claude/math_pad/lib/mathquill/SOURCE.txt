@@ -1,0 +1,5 @@
+MathQuill v0.10.1 (unmodified), licence MPL-2.0 (see LICENSE)
+Source: https://github.com/mathquill/mathquill
+Commit: 1cbc1c4128ec87db3733bc99965522f7d62cde75
+Built with: npm ci --ignore-scripts && make font css js
+Only the woff2 copy of the Symbola font is kept; every current browser uses that one.

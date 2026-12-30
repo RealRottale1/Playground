@@ -1,0 +1,28 @@
+:root { --row: 48px; --margin: 56px; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; color: #000; font: 16px system-ui, sans-serif; }
+header { background: #000; color: #fff; padding: 8px 16px; }
+h1 { margin: 0; font-size: 18px; }
+
+/* The two red lines run down the whole page. */
+main {
+  flex: 1; display: flex; flex-direction: column;
+  background: linear-gradient(90deg, #e00000 1px, transparent 1px 4px, #e00000 4px 5px, transparent 5px) var(--margin) 0 no-repeat #fff59d;
+}
+#blank {
+  flex: 1; min-height: calc(var(--row) * 3); cursor: text;
+  background: repeating-linear-gradient(transparent 0 calc(var(--row) - 1px), #000 calc(var(--row) - 1px) var(--row));
+}
+
+.line { display: flex; align-items: center; min-height: var(--row); border-bottom: 1px solid #000; cursor: text; }
+.number { flex: none; width: var(--margin); text-align: center; }
+.answer { flex: none; padding: 4px 8px 4px 16px; }
+.line button { flex: none; height: 28px; min-width: 28px; margin-right: 8px; border: 1px solid #000; background: none; color: inherit; font: inherit; line-height: 1; cursor: pointer; }
+.line .remove { border: 0; font-size: 22px; }
+
+/* MathQuill: no box around the input, and a scroll bar on lines that do not fit. */
+.line .mq-editable-field { flex: 1; min-width: 0; align-self: stretch; display: flex; align-items: center; margin-left: 12px; border: 0; box-shadow: none; font-size: 22px; }
+.line .mq-editable-field .mq-root-block { overflow-x: auto; overflow-y: hidden; padding: 4px 2px; }
+.answer .mq-math-mode { font-size: 22px; }
+.mq-root-block::-webkit-scrollbar { height: 10px; }
+.mq-root-block::-webkit-scrollbar-thumb { background: #000; border: 3px solid #fff59d; }
